@@ -1,0 +1,128 @@
+# DEMO catalogue for the synthetic samples, tests and eval. Not valid for real filings.
+# Year-aware casilla catalogue and aliases for Modelo 100 (IRPF).
+# NOTE: codes/labels below are a simplified, illustrative mapping used by the synthetic samples.
+# Verify against the AEAT form for each tax year before using with real filings.
+# Casilla drift: an alias may map to different casillas over time (`from`/`to`, inclusive, null=open).
+# rules for the simplified synthetic model
+reconcile:
+  - savings_base_composition
+  - general_base_matches_net_work_income
+  - net_tax_not_above_gross_tax
+  - result_equals_net_tax_minus_withholdings
+
+casillas:
+  "0003": {label: "Ingresos íntegros del trabajo", section: trabajo}
+  "0022": {label: "Rendimiento neto reducido del trabajo", section: trabajo}
+  "0025": {label: "Rendimiento neto reducido del trabajo (renumerada)", section: trabajo}
+  "0596": {label: "Retenciones e ingresos a cuenta", section: retenciones}
+  "0027": {label: "Intereses de cuentas y depósitos (CDs)", section: capital_mobiliario}
+  "0029": {label: "Cupones de bonos (corporativos y soberanos)", section: capital_mobiliario}
+  "0033": {label: "Rendimiento de Letras del Tesoro", section: capital_mobiliario}
+  "0338": {label: "Ganancias/pérdidas patrimoniales: acciones", section: ganancias_patrimoniales}
+  "0347": {label: "Ganancias/pérdidas patrimoniales: futuros y derivados", section: ganancias_patrimoniales}
+  "0435": {label: "Base imponible general", section: liquidacion}
+  "0460": {label: "Base imponible del ahorro", section: liquidacion}
+  "0595": {label: "Cuota íntegra", section: liquidacion}
+  "0610": {label: "Cuota líquida", section: liquidacion}
+  "0695": {label: "Cuota diferencial (resultado)", section: liquidacion}
+  "0030": {label: "Dividendos", section: capital_mobiliario}
+  "0422": {label: "Suma de ganancias patrimoniales", section: ganancias_patrimoniales}
+  "0423": {label: "Suma de pérdidas patrimoniales", section: ganancias_patrimoniales}
+  "0424": {label: "Saldo neto de ganancias y pérdidas", section: ganancias_patrimoniales}
+  "0054": {label: "Reducción por planes de pensiones", section: prevision_social}
+  "0511": {label: "Mínimo personal estatal", section: minimos}
+  "0041": {label: "Rendimientos del capital mobiliario del ahorro", section: capital_mobiliario}
+  "0013": {label: "Cotizaciones a la Seguridad Social", section: trabajo}
+  "0038": {label: "Rendimiento neto del capital mobiliario", section: capital_mobiliario}
+  "0597": {label: "Retenciones del capital mobiliario", section: retenciones}
+  "0603": {label: "Retenciones de ganancias patrimoniales", section: retenciones}
+
+aliases:
+  social_security:
+    terms: ["cotizaciones a la seguridad social", "social security"]
+    maps: [{casilla: "0013", from: 2015, to: null}]
+  capital_income_savings_net:
+    terms: ["rendimiento neto del capital mobiliario", "net capital income"]
+    maps: [{casilla: "0038", from: 2015, to: null}]
+  capital_withholding:
+    terms: ["retenciones del capital mobiliario", "capital income withholding"]
+    maps: [{casilla: "0597", from: 2015, to: null}]
+  capital_gains_withholding:
+    terms: ["retenciones de ganancias patrimoniales", "capital gains withholding"]
+    maps: [{casilla: "0603", from: 2015, to: null}]
+  capital_income_savings:
+    terms: ["rendimientos del capital mobiliario del ahorro", "savings capital income"]
+    maps: [{casilla: "0041", from: 2015, to: null}]
+  dividend_income:
+    terms: ["dividendos", "dividends"]
+    maps: [{casilla: "0030", from: 2015, to: null}]
+  savings_gains_sum:
+    terms: ["total savings gains"]
+    maps: [{casilla: "0422", from: 2015, to: null}]
+  savings_losses_sum:
+    terms: ["total savings losses", "capital losses"]
+    maps: [{casilla: "0423", from: 2015, to: null}]
+  capital_gains_savings:
+    terms: ["ganancias patrimoniales del ahorro", "savings capital gains"]
+    maps: [{casilla: "0424", from: 2015, to: null}]
+  pension_reduction:
+    terms: ["planes de pensiones", "pension reduction"]
+    maps: [{casilla: "0054", from: 2015, to: null}]
+  personal_minimum_state:
+    terms: ["mínimo personal estatal", "state personal minimum"]
+    maps: [{casilla: "0511", from: 2015, to: null}]
+  work_income_gross:
+    terms: ["ingresos del trabajo", "salario", "sueldo", "salary", "work income", "wages", "rendimientos del trabajo"]
+    maps: [{casilla: "0003", from: 2015, to: null}]
+  work_net_income:
+    terms: ["rendimiento neto del trabajo", "net work income", "net salary"]
+    maps:
+      - {casilla: "0022", from: 2015, to: 2022}
+      - {casilla: "0025", from: 2023, to: null}   # drift example
+  work_net_income_reduced:
+    terms: ["rendimiento neto reducido del trabajo", "rendimiento neto reducido", "reduced net work income", "reduced net salary"]
+    maps:
+      - {casilla: "0022", from: 2015, to: 2022}
+      - {casilla: "0025", from: 2023, to: null}
+  salary_withholding:
+    terms: ["retenciones del trabajo", "retenciones por rendimientos del trabajo", "salary withholding", "salary withholdings", "withholding on salary"]
+    maps: [{casilla: "0596", from: 2015, to: null}]
+  withholdings_total:
+    terms: ["retenciones", "withholdings", "withheld tax"]
+    maps: [{casilla: "0596", from: 2015, to: null}]
+  cd_interest:
+    terms: ["intereses", "depositos", "depósitos", "cd", "cds", "certificados de deposito", "time deposits", "interest"]
+    maps: [{casilla: "0027", from: 2015, to: null}]
+  bond_income:
+    terms: ["bonos", "bonds", "cupones", "coupons"]
+    maps: [{casilla: "0029", from: 2015, to: null}]
+  tbill_income:
+    terms: ["letras del tesoro", "treasury bills", "t-bills", "tbills", "letras"]
+    maps: [{casilla: "0033", from: 2015, to: null}]
+  equities_gain:
+    terms: ["acciones", "equities", "stocks", "shares"]
+    maps: [{casilla: "0338", from: 2015, to: null}]
+  futures_result:
+    terms: ["futuros", "futures", "derivados", "derivatives"]
+    maps: [{casilla: "0347", from: 2015, to: null}]
+  base_general:
+    terms: ["base imponible general", "general base"]
+    maps: [{casilla: "0435", from: 2015, to: null}]
+  base_ahorro:
+    terms: ["base imponible del ahorro", "savings base", "base del ahorro"]
+    maps: [{casilla: "0460", from: 2015, to: null}]
+  cuota_integra:
+    terms: ["cuota integra", "cuota íntegra", "gross tax"]
+    maps: [{casilla: "0595", from: 2015, to: null}]
+  cuota_liquida:
+    terms: ["cuota liquida", "cuota líquida", "net tax"]
+    maps: [{casilla: "0610", from: 2015, to: null}]
+  cuota_diferencial:
+    terms: ["cuota diferencial", "resultado", "result", "refund", "devolucion", "devolución", "balance due"]
+    maps: [{casilla: "0695", from: 2015, to: null}]
+  # Deliberately ambiguous alias: demonstrates `ambiguous` status.
+  cuota:
+    terms: ["cuota", "tax due"]
+    maps:
+      - {casilla: "0595", from: 2015, to: null}
+      - {casilla: "0610", from: 2015, to: null}

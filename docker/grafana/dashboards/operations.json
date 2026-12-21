@@ -1,0 +1,692 @@
+{
+  "uid": "operations",
+  "id": null,
+  "title": "Operations",
+  "tags": [
+    "rag-tax"
+  ],
+  "editable": false,
+  "schemaVersion": 41,
+  "graphTooltip": 1,
+  "timezone": "utc",
+  "time": {
+    "from": "2012-01-01T00:00:00Z",
+    "to": "now"
+  },
+  "timepicker": {
+    "hidden": true
+  },
+  "links": [
+    {
+      "type": "dashboards",
+      "title": "Dashboards",
+      "tags": [
+        "rag-tax"
+      ],
+      "asDropdown": true,
+      "includeVars": false,
+      "keepTime": true,
+      "targetBlank": false
+    }
+  ],
+  "templating": {
+    "list": []
+  },
+  "panels": [
+    {
+      "type": "stat",
+      "title": "",
+      "datasource": {
+        "type": "frser-sqlite-datasource",
+        "uid": "rag_tax"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 2
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "frser-sqlite-datasource",
+            "uid": "rag_tax"
+          },
+          "refId": "A",
+          "queryText": "SELECT dataset FROM meta",
+          "rawQueryText": "SELECT dataset FROM meta",
+          "queryType": "table"
+        }
+      ],
+      "options": {
+        "reduceOptions": {
+          "values": false,
+          "calcs": [
+            "last"
+          ],
+          "fields": "/^dataset$/"
+        },
+        "graphMode": "none",
+        "colorMode": "background",
+        "textMode": "value",
+        "justifyMode": "center",
+        "orientation": "auto",
+        "text": {
+          "valueSize": 22
+        }
+      },
+      "fieldConfig": {
+        "defaults": {
+          "mappings": [
+            {
+              "type": "value",
+              "options": {
+                "synthetic": {
+                  "text": "SYNTHETIC SAMPLE DATA",
+                  "color": "#8a70ea",
+                  "index": 0
+                },
+                "real": {
+                  "text": " ",
+                  "color": "transparent",
+                  "index": 1
+                }
+              }
+            }
+          ]
+        },
+        "overrides": []
+      },
+      "transparent": true,
+      "id": 1
+    },
+    {
+      "type": "barchart",
+      "title": "Questions per day, by mode",
+      "datasource": {
+        "type": "frser-sqlite-datasource",
+        "uid": "rag_tax"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 2,
+        "w": 16,
+        "h": 8
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "frser-sqlite-datasource",
+            "uid": "rag_tax"
+          },
+          "refId": "A",
+          "queryText": "SELECT date(ts) AS day, SUM(mode = 'local') AS local, SUM(mode = 'public') AS public FROM runs GROUP BY date(ts) ORDER BY day",
+          "rawQueryText": "SELECT date(ts) AS day, SUM(mode = 'local') AS local, SUM(mode = 'public') AS public FROM runs GROUP BY date(ts) ORDER BY day",
+          "queryType": "table"
+        }
+      ],
+      "options": {
+        "xField": "day",
+        "stacking": "normal",
+        "showValue": "never",
+        "barWidth": 0.7,
+        "groupWidth": 0.75,
+        "barRadius": 0.05,
+        "xTickLabelSpacing": 0,
+        "legend": {
+          "showLegend": true,
+          "placement": "bottom",
+          "displayMode": "list"
+        },
+        "tooltip": {
+          "mode": "multi"
+        }
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "decimals": 0,
+          "custom": {
+            "fillOpacity": 90,
+            "lineWidth": 0
+          }
+        },
+        "overrides": [
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "day"
+            },
+            "properties": [
+              {
+                "id": "unit",
+                "value": "string"
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "local"
+            },
+            "properties": [
+              {
+                "id": "color",
+                "value": {
+                  "mode": "fixed",
+                  "fixedColor": "#257de0"
+                }
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "public"
+            },
+            "properties": [
+              {
+                "id": "color",
+                "value": {
+                  "mode": "fixed",
+                  "fixedColor": "#e76624"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "id": 2
+    },
+    {
+      "type": "stat",
+      "title": "Response time",
+      "datasource": {
+        "type": "frser-sqlite-datasource",
+        "uid": "rag_tax"
+      },
+      "gridPos": {
+        "x": 16,
+        "y": 2,
+        "w": 8,
+        "h": 8
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "frser-sqlite-datasource",
+            "uid": "rag_tax"
+          },
+          "refId": "A",
+          "queryText": "SELECT (SELECT latency_ms FROM runs ORDER BY latency_ms LIMIT 1 OFFSET (SELECT CAST((COUNT(*) - 1) * 0.5 AS INT) FROM runs)) AS \"p50\", (SELECT latency_ms FROM runs ORDER BY latency_ms LIMIT 1 OFFSET (SELECT CAST((COUNT(*) - 1) * 0.95 AS INT) FROM runs)) AS \"p95\"",
+          "rawQueryText": "SELECT (SELECT latency_ms FROM runs ORDER BY latency_ms LIMIT 1 OFFSET (SELECT CAST((COUNT(*) - 1) * 0.5 AS INT) FROM runs)) AS \"p50\", (SELECT latency_ms FROM runs ORDER BY latency_ms LIMIT 1 OFFSET (SELECT CAST((COUNT(*) - 1) * 0.95 AS INT) FROM runs)) AS \"p95\"",
+          "queryType": "table"
+        }
+      ],
+      "options": {
+        "reduceOptions": {
+          "values": false,
+          "calcs": [
+            "last"
+          ],
+          "fields": "/^p(50|95)$/"
+        },
+        "graphMode": "none",
+        "colorMode": "value",
+        "textMode": "value_and_name",
+        "justifyMode": "center",
+        "orientation": "auto"
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "ms",
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "#8a70ea"
+          }
+        },
+        "overrides": []
+      },
+      "id": 3
+    },
+    {
+      "type": "trend",
+      "title": "Response time of each run, oldest first",
+      "datasource": {
+        "type": "frser-sqlite-datasource",
+        "uid": "rag_tax"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 10,
+        "w": 24,
+        "h": 8
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "frser-sqlite-datasource",
+            "uid": "rag_tax"
+          },
+          "refId": "A",
+          "queryText": "SELECT rowid AS run, latency_ms FROM runs ORDER BY rowid",
+          "rawQueryText": "SELECT rowid AS run, latency_ms FROM runs ORDER BY rowid",
+          "queryType": "table"
+        }
+      ],
+      "options": {
+        "xField": "run",
+        "legend": {
+          "showLegend": false
+        },
+        "tooltip": {
+          "mode": "single"
+        }
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "ms",
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "#8a70ea"
+          },
+          "custom": {
+            "drawStyle": "bars",
+            "fillOpacity": 70,
+            "lineWidth": 1,
+            "showPoints": "never",
+            "spanNulls": false
+          }
+        },
+        "overrides": [
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "run"
+            },
+            "properties": [
+              {
+                "id": "unit",
+                "value": "string"
+              }
+            ]
+          }
+        ]
+      },
+      "id": 4
+    },
+    {
+      "type": "barchart",
+      "title": "Outcomes",
+      "datasource": {
+        "type": "frser-sqlite-datasource",
+        "uid": "rag_tax"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 18,
+        "w": 8,
+        "h": 8
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "frser-sqlite-datasource",
+            "uid": "rag_tax"
+          },
+          "refId": "A",
+          "queryText": "SELECT CAST(status AS TEXT) AS \"status\", COUNT(*) AS runs FROM runs GROUP BY status ORDER BY status",
+          "rawQueryText": "SELECT CAST(status AS TEXT) AS \"status\", COUNT(*) AS runs FROM runs GROUP BY status ORDER BY status",
+          "queryType": "table"
+        }
+      ],
+      "options": {
+        "xField": "status",
+        "stacking": "none",
+        "showValue": "auto",
+        "barWidth": 0.7,
+        "groupWidth": 0.75,
+        "barRadius": 0.05,
+        "xTickLabelSpacing": 0,
+        "legend": {
+          "showLegend": false,
+          "placement": "bottom",
+          "displayMode": "list"
+        },
+        "tooltip": {
+          "mode": "single"
+        }
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "decimals": 0,
+          "custom": {
+            "fillOpacity": 90,
+            "lineWidth": 0
+          },
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "#257de0"
+          }
+        },
+        "overrides": [
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "status"
+            },
+            "properties": [
+              {
+                "id": "unit",
+                "value": "string"
+              }
+            ]
+          }
+        ]
+      },
+      "id": 5
+    },
+    {
+      "type": "barchart",
+      "title": "Models used",
+      "datasource": {
+        "type": "frser-sqlite-datasource",
+        "uid": "rag_tax"
+      },
+      "gridPos": {
+        "x": 8,
+        "y": 18,
+        "w": 8,
+        "h": 8
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "frser-sqlite-datasource",
+            "uid": "rag_tax"
+          },
+          "refId": "A",
+          "queryText": "SELECT CAST(model AS TEXT) AS \"model\", COUNT(*) AS runs FROM runs GROUP BY model ORDER BY model",
+          "rawQueryText": "SELECT CAST(model AS TEXT) AS \"model\", COUNT(*) AS runs FROM runs GROUP BY model ORDER BY model",
+          "queryType": "table"
+        }
+      ],
+      "options": {
+        "xField": "model",
+        "stacking": "none",
+        "showValue": "auto",
+        "barWidth": 0.7,
+        "groupWidth": 0.75,
+        "barRadius": 0.05,
+        "xTickLabelSpacing": 0,
+        "legend": {
+          "showLegend": false,
+          "placement": "bottom",
+          "displayMode": "list"
+        },
+        "tooltip": {
+          "mode": "single"
+        }
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "decimals": 0,
+          "custom": {
+            "fillOpacity": 90,
+            "lineWidth": 0
+          },
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "#257de0"
+          }
+        },
+        "overrides": [
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "model"
+            },
+            "properties": [
+              {
+                "id": "unit",
+                "value": "string"
+              }
+            ]
+          }
+        ]
+      },
+      "id": 6
+    },
+    {
+      "type": "barchart",
+      "title": "Tool calls per run",
+      "datasource": {
+        "type": "frser-sqlite-datasource",
+        "uid": "rag_tax"
+      },
+      "gridPos": {
+        "x": 16,
+        "y": 18,
+        "w": 8,
+        "h": 8
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "frser-sqlite-datasource",
+            "uid": "rag_tax"
+          },
+          "refId": "A",
+          "queryText": "SELECT CAST(tool_calls AS TEXT) AS \"tool_calls\", COUNT(*) AS runs FROM runs GROUP BY tool_calls ORDER BY tool_calls",
+          "rawQueryText": "SELECT CAST(tool_calls AS TEXT) AS \"tool_calls\", COUNT(*) AS runs FROM runs GROUP BY tool_calls ORDER BY tool_calls",
+          "queryType": "table"
+        }
+      ],
+      "options": {
+        "xField": "tool_calls",
+        "stacking": "none",
+        "showValue": "auto",
+        "barWidth": 0.7,
+        "groupWidth": 0.75,
+        "barRadius": 0.05,
+        "xTickLabelSpacing": 0,
+        "legend": {
+          "showLegend": false,
+          "placement": "bottom",
+          "displayMode": "list"
+        },
+        "tooltip": {
+          "mode": "single"
+        }
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "decimals": 0,
+          "custom": {
+            "fillOpacity": 90,
+            "lineWidth": 0
+          },
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "#257de0"
+          }
+        },
+        "overrides": [
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "tool_calls"
+            },
+            "properties": [
+              {
+                "id": "unit",
+                "value": "string"
+              }
+            ]
+          }
+        ]
+      },
+      "id": 7
+    },
+    {
+      "type": "table",
+      "title": "Data health: reconciliation",
+      "datasource": {
+        "type": "frser-sqlite-datasource",
+        "uid": "rag_tax"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 26,
+        "w": 16,
+        "h": 10
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "frser-sqlite-datasource",
+            "uid": "rag_tax"
+          },
+          "refId": "A",
+          "queryText": "SELECT year AS Year, rule AS \"Check\", result AS Result FROM checks ORDER BY year DESC, rule",
+          "rawQueryText": "SELECT year AS Year, rule AS \"Check\", result AS Result FROM checks ORDER BY year DESC, rule",
+          "queryType": "table"
+        }
+      ],
+      "options": {
+        "showHeader": true,
+        "cellHeight": "sm"
+      },
+      "fieldConfig": {
+        "defaults": {
+          "custom": {
+            "align": "auto",
+            "filterable": true
+          }
+        },
+        "overrides": [
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "Result"
+            },
+            "properties": [
+              {
+                "id": "custom.cellOptions",
+                "value": {
+                  "type": "color-background"
+                }
+              },
+              {
+                "id": "mappings",
+                "value": [
+                  {
+                    "type": "value",
+                    "options": {
+                      "pass": {
+                        "color": "#00a888",
+                        "index": 0
+                      },
+                      "fail": {
+                        "color": "#e5484d",
+                        "index": 1
+                      },
+                      "skipped": {
+                        "color": "#8e8e8e",
+                        "index": 2
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "id": 8
+    },
+    {
+      "type": "table",
+      "title": "Last export",
+      "datasource": {
+        "type": "frser-sqlite-datasource",
+        "uid": "rag_tax"
+      },
+      "gridPos": {
+        "x": 16,
+        "y": 26,
+        "w": 8,
+        "h": 10
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "frser-sqlite-datasource",
+            "uid": "rag_tax"
+          },
+          "refId": "A",
+          "queryText": "SELECT exported_at AS \"Exported (UTC)\", schema_version AS \"Ledger schema\", dataset AS Data FROM meta",
+          "rawQueryText": "SELECT exported_at AS \"Exported (UTC)\", schema_version AS \"Ledger schema\", dataset AS Data FROM meta",
+          "queryType": "table"
+        }
+      ],
+      "options": {
+        "showHeader": true,
+        "cellHeight": "sm"
+      },
+      "fieldConfig": {
+        "defaults": {
+          "custom": {
+            "align": "auto",
+            "filterable": true
+          }
+        },
+        "overrides": []
+      },
+      "id": 9
+    },
+    {
+      "type": "table",
+      "title": "Runs per day, by model",
+      "datasource": {
+        "type": "frser-sqlite-datasource",
+        "uid": "rag_tax"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 36,
+        "w": 24,
+        "h": 8
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "frser-sqlite-datasource",
+            "uid": "rag_tax"
+          },
+          "refId": "A",
+          "queryText": "SELECT date(ts) AS Day, model AS Model, COUNT(*) AS Runs FROM runs GROUP BY date(ts), model ORDER BY date(ts) DESC, model",
+          "rawQueryText": "SELECT date(ts) AS Day, model AS Model, COUNT(*) AS Runs FROM runs GROUP BY date(ts), model ORDER BY date(ts) DESC, model",
+          "queryType": "table"
+        }
+      ],
+      "options": {
+        "showHeader": true,
+        "cellHeight": "sm"
+      },
+      "fieldConfig": {
+        "defaults": {
+          "custom": {
+            "align": "auto",
+            "filterable": true
+          }
+        },
+        "overrides": []
+      },
+      "id": 10
+    }
+  ]
+}

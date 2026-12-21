@@ -1,0 +1,107 @@
+# Qdrant and Grafana are the default stack. Ollama only starts with: --profile local-llm (make up-local)
+# The chat page also has a container; the CLI, MCP server and ingestion run on the host via `uv run`.
+services:
+  qdrant:
+    image: qdrant/qdrant:latest
+    ports:
+      - "127.0.0.1:6333:6333"
+      - "127.0.0.1:6334:6334"
+    volumes:
+      - ../data/qdrant_storage:/qdrant/storage
+    environment:
+      - QDRANT__TELEMETRY_DISABLED=true
+    mem_limit: 1536m
+    restart: unless-stopped
+
+  grafana:
+    image: grafana/grafana:13.4.0
+    ports:
+      - "127.0.0.1:3000:3000"
+    volumes:
+      - type: bind               # the chart export only, never the ledger
+        source: ../outputs/charts
+        target: /var/lib/rag_tax
+        read_only: true
+        bind:
+          create_host_path: false  # Docker would create it owned by root; make creates it
+      - ./grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./grafana/dashboards${CHARTS_SUFFIX-}:/etc/grafana/dashboards:ro
+      - grafana_data:/var/lib/grafana
+    environment:
+      - GF_PLUGINS_PREINSTALL_SYNC=frser-sqlite-datasource@4.1.3
+      - GF_AUTH_ANONYMOUS_ENABLED=true
+      - GF_AUTH_ANONYMOUS_ORG_ROLE=Viewer
+      - GF_AUTH_DISABLE_LOGIN_FORM=true
+      - GF_AUTH_BASIC_ENABLED=false
+      - GF_ANALYTICS_REPORTING_ENABLED=false
+      - GF_ANALYTICS_CHECK_FOR_UPDATES=false
+      - GF_ANALYTICS_CHECK_FOR_PLUGIN_UPDATES=false
+      - GF_NEWS_NEWS_FEED_ENABLED=false
+      - GF_SECURITY_DISABLE_GRAVATAR=true
+      - GF_DASHBOARDS_DEFAULT_HOME_DASHBOARD_PATH=/etc/grafana/dashboards/at-a-glance.json
+      - GF_PANELS_DISABLE_SANITIZE_HTML=true   # for the Ask panel's frame; viewers cannot edit dashboards
+    mem_limit: 512m
+    restart: unless-stopped
+
+  chat:
+    image: renta-radar-app
+    build: &app-build
+      context: ..
+      dockerfile: docker/app/Dockerfile
+    ports:
+      - "127.0.0.1:8000:8000"
+    user: "${CHAT_UID:-1000}:${CHAT_GID:-1000}"   # files it writes stay yours
+    volumes:
+      - ../data:/app/data            # ledger, run log, model cache
+      - ../config:/app/config:ro
+    environment:
+      - RAG_TAX_CHAT_HOST=0.0.0.0    # inside the container; the port above is local only
+      - RAG_TAX_CHAT_PROFILE=${CHAT_PROFILE-default}
+      - RAG_TAX_CHAT_LANG=${CHAT_LANG-en}
+      - GEMINI_API_KEY=${GEMINI_API_KEY-}
+      - OLLAMA_API_BASE=http://ollama:11434
+      - QDRANT_URL=http://qdrant:6333
+      - HOME=/tmp
+      - LITELLM_LOCAL_MODEL_COST_MAP=True   # no price list fetched at start
+      - HF_HUB_DISABLE_TELEMETRY=1
+    mem_limit: 2g
+    restart: unless-stopped
+
+  app:                           # one command and gone: ./renta-radar.sh ingest | charts | ask | doctor ...
+    image: renta-radar-app
+    build: *app-build
+    profiles: ["tools"]
+    entrypoint: ["/app/.venv/bin/python", "-m", "src.client.cli"]
+    user: "${CHAT_UID:-1000}:${CHAT_GID:-1000}"
+    depends_on: [qdrant]
+    volumes:
+      - ../data:/app/data            # filings, ledger, model cache
+      - ../outputs:/app/outputs      # chart export
+      - ../config:/app/config:ro
+      - ../examples:/app/examples:ro
+      - ../tests/eval_queries.json:/app/tests/eval_queries.json:ro
+    environment:
+      - RAG_TAX_MODE=${RAG_TAX_MODE-local}
+      - GEMINI_API_KEY=${GEMINI_API_KEY-}
+      - OLLAMA_API_BASE=http://ollama:11434
+      - QDRANT_URL=http://qdrant:6333
+      - HOME=/tmp
+      - LITELLM_LOCAL_MODEL_COST_MAP=True
+      - HF_HUB_DISABLE_TELEMETRY=1
+    mem_limit: 3g
+
+  ollama:
+    image: ollama/ollama:latest
+    profiles: ["local-llm"]
+    ports:
+      - "127.0.0.1:11434:11434"
+    volumes:
+      - ../data/ollama_models:/root/.ollama
+    environment:
+      - OLLAMA_KEEP_ALIVE=5m
+      - OLLAMA_NUM_PARALLEL=1
+    mem_limit: 7g
+    restart: unless-stopped
+
+volumes:
+  grafana_data:

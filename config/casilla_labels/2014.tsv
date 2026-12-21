@@ -1,0 +1,859 @@
+001	Rdto. Trabajo - Retribuciones dinerarias. Importe íntegro
+002	Rdto. Trabajo - Retribuciones en especie - Valoracion
+003	Rdto. Trabajo - Retribuciones en especie - Ingresos a cuenta
+004	Rdto. Trabajo - Retribuciones en especie - Ingresos a cuenta repercutidos
+005	Rdto. Trabajo - Retribuciones en especie - Importe íntegro
+006	Rdto. Trabajo - Contribuciones Planes Pensiones y Mutualidades Previsión Social
+007	Rdto. Trabajo - Contribuciones empresariales a seguros colectivos dependencia. Imputado al contribuyente
+008	Rdto. Trabajo - Aportaciones al patrimonio protegido de discapacitados - Importe
+009	Rdto. Trabajo - Reducciones
+010	Rdto. Trabajo - Total ingresos íntegros computables
+011	Rdto. Trabajo - Cotizaciones Seguridad Social/Mutual. grales. funcionarios/cotiz. colegios huerfanos
+012	Rdto. Trabajo - Cuotas satisfechas a sindicatos
+013	Rdto. Trabajo - Cuotas a colegios profesionales
+014	Rdto. Trabajo - Gastos defensa jurídica derivados litigios con empleador
+015	Rdto. Trabajo - Total gastos deducibles
+016	Rdto. Trabajo - Rendimiento neto
+017	Rdto Trabajo - Reducción obtención rendimientos de trabajo Cuantía aplicable con carácter general / Rdto. Trabajo - Reducción obtención rendimientos de trabajo. Cuantía aplicable con carácter general
+018	Rdto. Trabajo - Reducción obtención rendimientos de trabajo. Incremento trabajadores activos > 65 años
+019	Rdto. Trabajo - Reducción obtención rendimientos de trabajo. Incremento contribuyentes desempleados con traslado de residencia
+020	Rdto. Trabajo - Reducción obtención rendimientos de trabajo. Reducción adicional para trabajadores activos discapacitados
+021	Rdto. Trabajo - Rendimiento neto reducido
+022	Rdto.cap.mob.- Base imponible ahorro - Intereses de cuentas, depósitos y activos financieros
+023	Rdto.cap.mob.- Base imponible ahorro - Intereses de activos financieros con derecho a bonificación
+024	Rdto.cap.mob.- Base imponible ahorro - Dividendos y demás rendimientos por participación fondos propios entidades
+025	Rdto.cap.mob.- Base imponible ahorro - Rdtos. transmisión o amortización de Letras del Tesoro
+026	Rdto.cap.mob.- Base imponible ahorro - Rdtos. transmisión, amortización o reembolso otros activos financieros
+027	Rdto.cap.mob.- Base imponible ahorro - Rdtos. contratos seguro vida o invalidez y operaciones capitalización
+028	Rdto.cap.mob.- Base imponible ahorro - Rdtos. Procedentes de rentas que tengan por causa la imposición de capitales
+029	Rdto.cap.mob.- Base imponible ahorro - Rdtos. derivados de valores de deuda subordinada o participaciones preferentes. Importe positivo
+030	Rdto.cap.mob.- Base imponible ahorro - Rdtos. derivados de valores de deuda subordinada o participaciones preferentes. Importe negativo
+031	Rdto.cap.mob.- Base imponible ahorro - Total ingresos íntegros
+032	Rdto.cap.mob.- Base imponible ahorro - Gastos fiscalmente deducibles
+033	Rdto.cap.mob.- Base imponible ahorro - Rendimiento neto
+034	Rdto.cap.mob.- Base imponible ahorro - Reducción rendimientos determinados contratos de seguro
+035	Rdto.cap.mob.- Base imponible ahorro - Rendimiento neto reducido
+036	Rdto.cap.mob.- Base imponible general - Rendimientos arrendamiento bienes muebles, negocios, minas, subarrendamientos
+037	Rdto.cap.mob.- Base imponible general - Rendimientos prestación asistencia técnica, salvo actividad económica
+038	Rdto.cap.mob.- Base imponible general - Rendimientos propiedad intelectual contribuyente no autor
+039	Rdto.cap.mob.- Base imponible general - Rendimientos propiedad industrial no afecta a actividad económica
+040	Rdto.cap.mob.- Base imponible general - Otros rendimientos del capital mobiliario a integrar en base imponible general
+041	Rdto.cap.mob.- Base imponible general - Total ingresos íntegros
+042	Rdto.cap.mob.- Base imponible general - Gastos fiscalmente deducibles
+043	Rdto.cap.mob.- Base imponible general - Rendimiento neto
+044	Rdto.cap.mob.- Base imponible general - Reducciones de rendimientos generados en más de 2 años u obtenidos de forma irregular
+045	Rdto.cap.mob.- Base imponible general - Rendimiento neto reducido
+050	Bienes inmuebles no afectos. Relación inmuebles y rentas. Inmueble 1. Contribuyente "0" a "9"
+053	Bienes inmuebles no afectos. Relación inmuebles y rentas. Inmueble 1. Naturaleza
+054	Bienes inmuebles no afectos. Relación inmuebles y rentas. Inmueble 1. Uso o destino. Clave
+055	Bienes inmuebles no afectos. Relación inmuebles y rentas. Inmueble 1. Situación "0", "1", "2", "3" o "4"
+056	Bienes inmuebles no afectos. Relación inmuebles y rentas. Inmueble 1. Referencia catastral
+058	Bienes inmuebles no afectos. Relación inmuebles y rentas. Inmueble 1. A disposición. Número de días
+059	Bienes inmuebles no afectos. Relación inmuebles y rentas. Inmueble 1. A disposición. Renta imputada
+060	Bienes inmuebles no afectos. Relación inmuebles y rentas. Inmueble 1. Arrendado o cedido. Ingresos íntegros computables
+061	Bienes inmuebles no afectos. Relación inmuebles y rentas. Inmueble 1. Arrendado o cedido. Gastos deducibles. Intereses. Importe pendiente
+062	Bienes inmuebles no afectos Relación inmuebles y rentas Inmueble 1 Arrendado o cedido Gastos deducibles Intereses Importe / Bienes inmuebles no afectos. Relación inmuebles y rentas. Inmueble 1. Arrendado o cedido. Gastos deducibles. Interes
+063	Bienes inmuebles no afectos. Relación inmuebles y rentas. Inmueble 1. Arrendado o cedido. Gastos deducibles. Intereses. Pendiente deducir
+064	Bienes inmuebles no afectos. Relación inmuebles y rentas. Inmueble 1. Arrendado o cedido. Gastos deducibles. Otros gastos deducibles
+065	Bienes inmuebles no afectos. Relación inmuebles y rentas. Inmueble 1. Arrendado o cedido. Rendimiento neto / Bienes inmuebles no afectos Relación inmuebles y rentas Inmueble 3 Arrendado o cedido Rendimiento neto (065)62 502 13 N C Bienes in
+066	Bienes inmuebles no afectos. Relación inmuebles y rentas. Inmueble 1. Arrendado o cedido. Reducción por arrendamiento destinado a vivienda
+067	Bienes inmuebles no afectos. Relación inmuebles y rentas. Inmueble 1. Arrendado o cedido. Reducción rendimientos más de 2 años
+068	Bienes inmuebles no afectos. Relación inmuebles y rentas. Inmueble 1. Arrendado o cedido. Rendimiento mínimo computable parentesco
+069	Bienes inmuebles no afectos. Relación inmuebles y rentas. Inmueble 1. Arrendado o cedido. Rendimiento neto reducido
+070	Bienes inmuebles no afectos. Rentas totales . Suma de rentas inmobiliarias imputadas
+071	Bienes inmuebles no afectos. Rentas totales . Suma rendimientos netos reducidos del capital inmobiliario
+072	Bienes inmuebles no afectos. Bienes inmuebles arrendados o cedidos. Inmueble 1. Contribuyente "0" a "9"
+073	Bienes inmuebles no afectos. Bienes inmuebles arrendados o cedidos. Inmueble 1. Nº Identificación fiscal entidad
+075	Bienes inmuebles no afectos. Bienes inmuebles arrendados o cedidos. Inmueble 1. Naturaleza
+076	Bienes inmuebles no afectos. Bienes inmuebles arrendados o cedidos. Inmueble 1. Situación "0", "1", "2", "3" o "4"
+077	Bienes inmuebles no afectos. Bienes inmuebles arrendados o cedidos. Inmueble 1. Referencia catastral
+078	Bienes inmuebles no afectos. Bienes inmuebles arrendados o cedidos. Inmueble 1. No Residente
+079	Bienes inmuebles urbanos afectos. Inmueble 1. Contribuyente "0" a "9"
+081	Bienes inmuebles urbanos afectos Inmueble 3 Porcentaje usufructo (3 enteros y 2 decimales) (081) *105 815 5 Num C Bienes inmuebles urbanos afectos. Inmueble 3. Porcentaje usufructo (3 enteros y 2 decimales)
+082	Bienes inmuebles urbanos afectos. Inmueble 1. Naturaleza (clave)
+083	Bienes inmuebles urbanos afectos. Inmueble 1. Situación "0", "1", "2", "3" o "4"
+084	Bienes inmuebles urbanos afectos. Inmueble 1. Referencia catastral
+086	Rdto.actv.econ.est.directa - Actividad y rdto. obtenido - Actv.realizada - Actividad 1- Contribuyente "0" a "9"
+087	Rdto.actv.econ.est.directa - Actividad y rdto. obtenido - Actv.realizada - Actividad 1- Tipo actividad. Clave (Blanco o de "1" a "5") / Rdto.actv.econ.est.directa - Actividad y rdto. obtenido - Actv.realizada - Actividad 2- Tipo actividad.C
+091	Rdto.actv.econ.est.directa - Actividad y rdto. obtenido - Actv.realizada - Actividad 1- Criterio cobros/pagos. "1" o cero
+092	Rdto.actv.econ.est.directa - Actividad y rdto. obtenido - Ingresos íntegros - Actividad 1- Explotación
+093	Rdto.actv.econ.est.directa - Actividad y rdto. obtenido - Ingresos íntegros - Actividad 1- Otros ingresos
+094	Rdto.actv.econ.est.directa - Actividad y rdto. obtenido - Ingresos íntegros - Actividad 1- Autoconsumo bienes/servicios
+095	Rdto.actv.econ.est.directa - Actividad y rdto. obtenido - Ingresos íntegros - Actividad 1- Transmisión elementos patrimoniales: exceso amortización deducida
+096	Rdto.actv.econ.est.directa - Actividad y rdto. obtenido - Ingresos íntegros - Actividad 1- Total ingresos computables
+097	Rdto.actv.econ.est.directa - Actividad y rdto. obtenido - Gastos - Actividad 1- Consumos de explotación
+098	Rdto.actv.econ.est.directa - Actividad y rdto. obtenido - Gastos - Actividad 1- Sueldos y salarios
+099	Rdto.actv.econ.est.directa - Actividad y rdto. obtenido - Gastos - Actividad 1- Seguridad Social
+100	Devengo - Fecha de finalización del período impositivo (fallecimiento 2014) (DDMMAAAA) o cero / Rdto.actv.econ.est.directa - Actividad y rdto. obtenido - Gastos - Actividad 1- Otros gastos de personal
+101	Rdto.actv.econ.est.directa - Actividad y rdto. obtenido - Gastos - Actividad 1- Arrendamientos y cánones
+102	Rdto.actv.econ.est.directa - Actividad y rdto. obtenido - Gastos - Actividad 1- Reparación y conservación
+103	Rdto.actv.econ.est.directa - Actividad y rdto. obtenido - Gastos - Actividad 1- Servicios profesionales independientes
+104	Rdto.actv.econ.est.directa - Actividad y rdto. obtenido - Gastos - Actividad 1- Otros servicios exteriores
+105	Asignación tributaria a la Iglesia Católica. "X" o blanco / Rdto.actv.econ.est.directa - Actividad y rdto. obtenido - Gastos - Actividad 1- Tributos fiscalmente deducibles
+106	Asignación de cantidades a actividades de interés general consideradas de interés social. "X" o blanco / Rdto.actv.econ.est.directa - Actividad y rdto. obtenido - Gastos - Actividad 1- Gastos financieros
+107	Rdto.actv.econ.est.directa - Actividad y rdto. obtenido - Gastos - Actividad 1- Amortizaciones
+108	Rdto.actv.econ.est.directa - Actividad y rdto. obtenido - Gastos - Actividad 1- Pérdidas por deterioro
+109	Rdto.actv.econ.est.directa - Actividad y rdto. obtenido - Gastos - Actividad 1- Mecenazgo (convenios)
+110	Rdto.actv.econ.est.directa - Actividad y rdto. obtenido - Gastos - Actividad 1- Mecenazgo (gastos)
+111	Borrador Declaración o datos fiscales 2015. Obtener tributación individual. "1" o cero / Rdto.actv.econ.est.directa - Actividad y rdto. obtenido - Gastos - Actividad 1- Otros conceptos fiscalmente deducibles
+112	Rdto.actv.econ.est.directa - Actividad y rdto. obtenido - Gastos - Actividad 1- Suma / Rdto.actv.econ.est.directa - Actividad y rdto. obtenido - Gastos - Actividad 2- Suma de gastos
+113	Rdto.actv.econ.est.directa - Actividad y rdto. obtenido - Gastos - Actividad 1- Modalidad Normal - Provisiones
+114	Rdto.actv.econ.est.directa - Actividad y rdto. obtenido - Gastos - Actividad 1- Modalidad Normal - Total gastos deducibles
+115	Rdto.actv.econ.est.directa - Actividad y rdto. obtenido - Gastos - Actividad 1- Modalidad Simplificada - Diferencia
+116	Rdto.actv.econ.est.directa - Actividad y rdto. obtenido - Gastos - Actividad 1- Modalidad Simplificada - Provisiones deduc./gastos difícil justif
+117	Rdto.actv.econ.est.directa - Actividad y rdto. obtenido - Gastos - Actividad 1- Modalidad Simplificada - Total gastos deducibles
+118	Rdto.actv.econ.est.directa - Actividad y rdto. obtenido - Rdto. neto y rdto. neto reduc. - Actividad 1- Rdto. neto
+119	Rdto.actv.econ.est.directa - Actividad y rdto. obtenido - Rdto. neto y rdto. neto reduc. - Actividad 1- Reducciones
+120	Declaración complementaria - Si es complementaria en supuestos distintos "1" o cero / Rdto.actv.econ.est.directa - Actividad y rdto. obtenido - Rdto. neto y rdto. neto reduc.- Actividad -1- Rdto. neto reducido
+121	Declaración complementaria - Si es complementaria por atrasos de rendimientos del trabajo. "1" o cero / Rdto.actv.econ.est.directa - Rdto.neto reducido total en estimación directa - Suma de rendimientos netos reducidos
+122	Declaración complementaria - Si es complementaria por haberse producido alguna de las circunstancias previstas. "1" o cero / Rdto.actv.econ.est.directa - Rdto.neto reducido total en estimación directa - Reducción ejercicio determinadas acti
+123	Declaración complementaria - Si es complementaria a devolver. "1" o cero / Rdto.actv.econ.est.directa - Rdto.neto reducido total en estimación directa - Reducción inicio actividad económica
+124	Declaración complementaria - Si es complementaria por traslado de residencia a otro Estado miembro, "1" o cero / Rdto.actv.econ.est.directa - Rdto.neto reducido total en estimación directa - Reducción por mantenimiento o creación de empleo
+125	Rdto.actv.econ.est.directa - Rdto.neto reducido total en estimación directa - Rendimiento neto reducido total
+128	Rdtos.activ.económ.est.objetiva - Act. realiz./rdtos. obtenidos - Activ. 1ª - Criterio cobros/pagos: "1" ó "0"
+129	Rdtos.activ.económ.est.objetiva - Act. realiz./rdtos. obtenidos - Activ. 1ª - Rdto. neto previo (suma)
+130	Rdtos.activ.económ.est.objetiva - Act. realiz./rdtos. obtenidos - Activ. 1ª - Minorizaciones por incentivos al empleo
+131	Rdtos.activ.económ.est.objetiva - Act. realiz./rdtos. obtenidos - Activ. 1ª - Minorizaciones por incentivos a la inversion
+132	Rdtos.activ.económ.est.objetiva - Act. realiz./rdtos. obtenidos - Activ. 1ª - Rdto. neto minorado
+138	Rdtos.activ.económ.est.objetiva - Act. realiz./rdtos. obtenidos - Activ. 1ª - Rdto. neto de módulos
+139	Rdtos.activ.económ.est.objetiva - Act. realiz./rdtos. obtenidos - Activ. 1ª - Reducción de carácter general
+140	Rdtos.activ.económ.est.objetiva - Act. realiz./rdtos. obtenidos - Activ. 1ª - Reducción para actividades económicas desarrolladas en el término municipal de Lorca
+141	Rdtos.activ.económ.est.objetiva - Act. realiz./rdtos. obtenidos - Activ. 1ª - Gastos extraordinarios circunstancias excepcionales
+142	Rdtos.activ.económ.est.objetiva - Act. realiz./rdtos. obtenidos - Activ. 1ª - Otras percepciones empresariales
+143	Rdtos.activ.económ.est.objetiva - Act. realiz./rdtos. obtenidos - Activ. 1ª -Rendimiento neto actividad
+144	Rdtos.activ.económ.est.objetiva - Act. realiz./rdtos. obtenidos - Activ. 1ª - Reducción art. 32.1 Ley del Impuesto
+145	Rdtos.activ.económ.est.objetiva - Act. realiz./rdtos. obtenidos - Activ. 1ª - Rendimiento neto reducido
+148	Rdtos.activ.económ.est.objetiva - Rendimiento neto reducido total de las actividades económicas - Suma rendimientos netos reducidos
+149	Rdtos.activ.económ.est.objetiva - Rendimiento neto reducido total de las actividades económicas - Reducción por mantenimiento o creación de empleo
+150	Rdtos.activ.económ.est.objetiva - Rendimiento neto reducido total de las actividades económicas
+151	Rdtos. agríc.ganad.y forest. est. objetiva -Act. realiz./rdtos- Activ 1ª - Contribuyente titular de actividad: de "0" a "9"
+152	Rdtos. agríc.ganad.y forest. est. objetiva -Act. realiz./rdtos- Activ 1ª - Clave actividad: de "0" a "9"
+153	Rdtos. agríc.ganad.y forest. est. objetiva -Act. realiz./rdtos- Activ 1ª - Criterio cobros/pagos: "1" ó "0"
+154	Rdtos. agríc.ganad.y forest. est. objetiva -Act. realiz./rdtos- Activ 1ª - Total ingresos íntegros
+155	Rdtos. agríc.ganad.y forest. est. objetiva -Act. realiz./rdtos- Activ 1ª - Rendimiento neto previo (suma)
+156	Rdtos. agríc.ganad.y forest. est. objetiva -Act. realiz./rdtos- Activ 1ª - Reducciones
+157	Rdtos. agríc.ganad.y forest. est. objetiva -Act. realiz./rdtos- Activ 1ª - Amortización inmovilizado / Rdtos. agríc.ganad.y forest. est. objetiva -Act. realiz./rdtos- Activ 2ª - Amortizacion inmovilizado
+158	Rdtos. agríc.ganad.y forest. est. objetiva -Act. realiz./rdtos- Activ 1ª - Rdto. neto minorado
+165	Rdtos agríc ganad y forest est objetiva -Act realiz /rdtos- Activ 1ª - Ind correct -Determinadas actividades forestales (2 enteros y 2 decimales) (165) *62 465 4 Num C Rdtos. agríc.ganad.y forest. est. objetiva -Act. realiz./rdtos- Activ 1 
+166	Rdtos. agríc.ganad.y forest. est. objetiva -Act. realiz./rdtos- Activ 1ª - Rdto. neto de módulos
+167	Rdtos. agríc.ganad.y forest. est. objetiva -Act. realiz./rdtos- Activ 1ª - Reducción carácter general
+168	Rdtos. agríc.ganad.y forest. est. objetiva -Act. realiz./rdtos- Activ 1ª - Diferencia
+169	Rdtos. agríc.ganad.y forest. est. objetiva -Act. realiz./rdtos- Activ 1ª - Reducción agricultores jóvenes
+170	Rdtos. agríc.ganad.y forest. est. objetiva -Act. realiz./rdtos- Activ 1ª - Gastos extraordinarios por circunstancias excepcionales
+171	Rdtos. agríc.ganad.y forest. est. objetiva -Act. realiz./rdtos- Activ 1ª - Rendimiento neto
+172	Rdtos. agríc.ganad.y forest. est. objetiva -Act. realiz./rdtos- Activ 1ª - Reducciones rendimientos generados más 2 años o forma irregular
+173	Rdtos. agríc.ganad.y forest. est. objetiva -Act. realiz./rdtos- Activ 1ª - Rendimiento neto reducido
+178	Rdtos. agríc.ganad.y forest. est. objetiva - Rendimiento neto reducido total actividades agrícolas - Suma rendimientos netos reducidos
+179	Rdtos. agríc.ganad.y forest. est. objetiva - Rendimiento neto reducido total actividades agrícolas - Reducción por mantenimiento o creación de empleo
+180	Rdtos. agríc.ganad.y forest. est. objetiva - Rendimiento neto reducido total actividades agrícolas - Rendimiento neto reducido total
+181	Regs. especiales - Régimen atribución rentas - Entidad 1 - Entidades y contribuyentes partícipes - Contribuyente "0" a "9"
+182	Regs. especiales - Régimen atribución rentas - Entidad 1 - Entidades y contribuyentes partícipes - NIF Entidad
+183	Regs. especiales - Régimen atribución rentas - Entidad 1 - Entidades y contribuyentes partícipes - Si ha consignado NIF de otro país / Regs. especiales - Régimen atribución rentas - Entidad 2 - Entidades y contribuyentes partícipes - Si ha 
+185	Regs. especiales - Régimen atribución rentas - Entidad 1 - Rdtos. capital mobiliario. - Rdto. integrar base imponible general - Rdto. neto atribuido
+186	Regs. especiales - Régimen atribución rentas - Entidad 1 - Rdtos. capital mobiliario. - Rdto. integrar base imponible general - Reducciones y minoraciones
+187	Regs. especiales - Régimen atribución rentas - Entidad 1 - Rdtos. capital mobiliario. - Rdto. integrar base imponible general - Rdto. neto computable
+188	Regs. especiales - Régimen atribución rentas - Entidad 1 - Rdtos. capital mobiliario. - Rdtos. integrar base imponible ahorro . Rdto. neto atribuido por la entidad
+189	Regs. especiales - Régimen atribución rentas - Entidad 1 - Rdtos. capital mobiliario. - Rdtos. integrar base imponible ahorro. Rdto. deuda subordinada o preferentes. Positivo
+190	Regs. especiales - Régimen atribución rentas - Entidad 1 - Rdtos. capital mobiliario. - Rdtos. integrar base imponible ahorro. Rdto. deuda subordinada o preferentes. Negativo
+191	Regs. especiales - Régimen atribución rentas - Entidad 1 - Rdtos. capital inmobiliario - Rdto. neto atribuido
+192	Regs. especiales - Régimen atribución rentas - Entidad 1 - Rdtos. capital inmobiliario - Reducciones y minoraciones
+193	Regs especiales Régimen atribución rentas Entidad 1 Rdtos capital inmobiliario Rdto neto computable / Regs. especiales - Régimen atribución rentas - Entidad 1 - Rdtos. capital inmobiliario - Rdto. neto computable
+194	Regs. especiales - Régimen atribución rentas - Entidad 1 - Rdtos. actividades económicas - Rdto. neto atribuido
+195	Regs. especiales - Régimen atribución rentas - Entidad 1 - Rdtos. actividades económicas - Reducciones y minoraciones
+196	Regs. especiales - Régimen atribución rentas - Entidad 1 - Rdtos. actividades económicas - Rdto. neto computable
+197	Regs. especiales - Régimen atribución rentas - Entidad 1 - Atribución ganancias y pérdidas - No derivadas transmisión y derivadas transmisión elementos patrimoniales período generación igual o inferior a un año (B.I.general) - Ganancias no 
+198	Regs. especiales - Régimen atribución rentas - Entidad 1 - Atribución ganancias y pérdidas - No derivadas transmisión y derivadas transmisión elementos patrimoniales período generación igual o inferior a un año (B.I.general) - Ganancias der
+199	Regs. especiales - Régimen atribución rentas - Entidad 1 - Atribución ganancias y pérdidas - No derivadas transmisión y derivadas transmisión elementos patrimoniales período generación igual o inferior a un año (B.I.general) - Pérdidas atri
+201	Regs. especiales - Régimen atribución rentas - Entidad 1 - Atribución ganancias y pérdidas - Derivadas transmisión elementos patrimoniales período generación superior a un año (a integrar B.I. ahorro) - Ganancias atribuidas por la entidad
+202	Regs. especiales - Régimen atribución rentas - Entidad 1 - Atribución ganancias y pérdidas - Derivadas transmisión elementos patrimoniales período generación superior a un año (a integrar B.I. ahorro) - Ganancias transmisión valores por deu
+203	Regs. especiales - Régimen atribución rentas - Entidad 1 - Atribución ganancias y pérdidas - Derivadas transmisión elementos patrimoniales período generación superior a un año (a integrar B.I. ahorro) - Pérdidas atribuidas por la entidad
+204	Regs. especiales - Régimen atribución rentas - Entidad 1 - Atribución ganancias y pérdidas - Derivadas transmisión elementos patrimoniales período generación superior a un año (a integrar B.I. ahorro) - Pérdidas transmisión valores por deud
+205	Regs. especiales - Régimen atribución rentas - Entidad 1 - Retenciones e ingresos a cuenta. - Retenciones e ingresos a cuenta atribuidos por la entidad
+210	Regs. especiales - Régimen atribución rentas - Total - Rdtos. capital mobiliario - Rdto. integrar base imponible general - Total rdto. neto computable
+211	Regs. especiales - Régimen atribución rentas - Total - Rdtos. capital mobiliario - Rdto. integrar base imponible ahorro - Total rdto. neto atribuido por la entidad
+212	Regs. especiales - Régimen atribución rentas - Rdtos. capital mobiliario. - Rdtos. integrar base imponible ahorro. Total Rdto. deuda subordinada o preferentes. Positivo
+213	Regs. especiales - Régimen atribución rentas - Rdtos. capital mobiliario. - Rdtos. integrar base imponible ahorro. Total Rdto. deuda subordinada o preferentes. Negativo
+214	Regs. especiales - Régimen atribución rentas - Total - Rdtos. capital inmobiliario - Total rdto. neto computable
+215	Regs. especiales - Régimen atribución rentas - Total - Rdtos. actividades económicas - Total rdto. neto computable
+220	Regs. especiales - Régimen atribución rentas - Total - Atribución ganancias y pérdidas - Derivadas transmisión - Total ganancias atribuidas por la entidad
+222	Regs. especiales - Régimen atribución rentas - Total - Atribución ganancias y pérdidas - Derivadas transmisión - Total pérdidas atribuidas por la entidad
+225	Regs. especiales - Agrupac., ute - Entidad 1- Entidades y contribuyentes socios. Contribuyente "0" a "9"
+226	Regs. especiales - Agrupac., ute - Entidad 1- Entidades y contribuyentes socios. N.I.F. Entidad
+227	Regs. especiales - Agrupac., ute - Entidad 1- Entidades y contribuyentes socios. Criterio imputación temporal. Clave (blanco, "1" ó "2")
+228	Regs. especiales - Agrupac., ute - Entidad 1- Imput. base impon. y deduc. - Base imponible imputada / Regs especiales Agrupac ute Entidad 2 Imput base impon y deduc Base imponible imputada (228)81 865 13 N C Regs. especiales - Agrupac., ute
+229	Regs. especiales - Agrupac., ute - Entidad 1- Imput. base impon. y deduc. - Deduc. invers. empres
+230	Regs. especiales - Agrupac., ute - Entidad 1- Imput. base impon. y deduc. - Deduc. creación empleo
+231	Regs. especiales - Agrupac., ute - Entidad 1- Imput. base impon. y deduc. - Deduc. rentas Ceuta/Melilla
+232	Regs. especiales - Agrupac., ute - Entidad 1- Imput. base impon. y deduc. - Deduc. doble impos. internac
+233	Regs. especiales - Agrupac., ute - Entidad 1- Imput. Ret.e.ingresos cta. - Retenc. e ingresos a cta. imputados
+235	Regs. especiales - Agrupac., ute - Total base imponible imputada
+236	Regs. especiales - Imputac. rentas reg. transp. fiscal internacional - Entidad 1 - Contribuyente "0" a "9"
+237	Regs. especiales - Imputac. rentas reg. transp. fiscal internacional - Entidad 1 - Denominación entidad no residente
+238	Regs. especiales - Imputac. rentas reg. transp. fiscal internacional - Entidad 1 - Criterio imput. temporal. Clave (blanco, "1" ó "2")
+239	Regs. especiales - Imputac. rentas reg. transp. fiscal internacional - Entidad 1 - Importe imputación
+240	Regs. especiales - Imputac. rentas reg. transp. fiscal internacional - Total importe de la imputación
+241	Regs. especiales - Imputac. rentas derechos imagen - Contribuyente que debe efectuar la imputacion. "0" a "9"
+242	Regs. especiales - Imputac. rentas derechos imagen - NIF o denominación persona/entidad cesionaria derechos imagen
+243	Regs. especiales - Imputac. rentas derechos imagen - NIF o denominación persona/entidad relación laboral
+244	Regs. especiales - Imputac. rentas derechos imagen - Cantidad a imputar
+245	Regs. especiales - Imputac.rentas I. I.Colectiva paraísos fiscales - I. I. C. 1 - Contribuyente "0" a "9"
+246	Regs. especiales - Imputac.rentas I. I.Colectiva paraísos fiscales - I. I. C. 1 - Denominación Institución
+247	Regs. especiales - Imputac.rentas I. I.Colectiva paraísos fiscales - I. I. C. 1 - Importe imputación
+250	Regs. especiales - Imputac.rentas I. I.Colectiva paraísos fiscales - Total importe de la imputación
+251	Ganancias/pérdidas patrimoniales no derivan transmisión - Premios en juegos, rifas - En metálico - Importe
+252	Ganancias/pérdidas patrimoniales no derivan transmisión - Premios en juegos, rifas - En especie - Valoración
+253	Ganancias/pérdidas patrimoniales no derivan transmisión - Premios en juegos, rifas - En especie - Ingresos a cuenta
+254	Ganancias/pérdidas patrimoniales no derivan transmisión - Premios en juegos, rifas - En especie - Ingresos a cuenta repercutidos
+255	Ganancias/pérdidas patrimoniales no derivan transmisión - Premios en juegos, rifas - En especie - Importe computable
+256	Ganancias/pérdidas patrimoniales no derivan transmisión - Premios en juegos, rifas - Pérdidas patrimoniales derivadas de estos juegos
+257	Ganancias/pérdidas patrimoniales no derivan transmisión - Premios en juegos, rifas - Ganancias patrimoniales netas
+258	Ganancias/pérdidas patrimoniales no derivan transmisión - Premios concursos o combinaciones aleatorias con fines publicitarios - En metálico - Importe
+259	Ganancias/pérdidas patrimoniales no derivan transmisión - Premios concursos o combinaciones aleatorias con fines publicitarios - En especie - Valoración
+260	Ganancias/pérdidas patrimoniales no derivan transmisión - Premios concursos o combinaciones aleatorias con fines publicitarios - En especie - Ingresos a cuenta
+261	Ganancias/pérdidas patrimoniales no derivan transmisión - Premios concursos o combinaciones aleatorias con fines publicitarios - En especie - Ingresos a cuenta repercutidos
+262	Ganancias/pérdidas patrimoniales no derivan transmisión - Premios concursos o combinaciones aleatorias con fines publicitarios - En especie - Importe computable
+263	Ganancias/pérdidas patrimoniales no derivan transmisión - Otras Ganancias/pérdidas - Subvenciones/ayudas adquisión/rehabilitación vivienda habitual
+264	Ganancias/pérdidas patrimoniales no derivan transmisión - Otras Ganancias/pérdidas - Ganancias patrimoniales vecinos, aprovechamientos forestales
+265	Ganancias/pérdidas patrimoniales no derivan transmisión - Otras Ganancias/pérdidas - Renta básica emancipación
+266	Ganancias/pérdidas patrimoniales no derivan transmisión - Otras Ganancias/pérdidas - Importe ganancias
+267	Ganancias/pérdidas patrimoniales no derivan transmisión - Otras Ganancias/pérdidas - Importe pérdidas
+268	Ganancias/pérdidas patrim. deriv. transmisión adquirido con un año o menos de antelación a fecha transmisión - Inst. inv. colectiva - Sociedad/Fondo 1 - Contribuyente "0" a "9"
+269	Ganancias/pérdidas patrim. deriv. transmisión adquirido con un año o menos de antelación a fecha transmisión - Inst. inv. colectiva - Sociedad/Fondo 1 - N.I.F
+270	Ganancias/pérdidas patrim. deriv. transmisión adquirido con un año o menos de antelación a fecha transmisión - Inst. inv. colectiva - Sociedad/Fondo 1 - Resultados positivos - Ganancias
+271	Ganancias/pérdidas patrim. deriv. transmisión adquirido con un año o menos de antelación a fecha transmisión - Inst. inv. colectiva - Sociedad/Fondo 1 - Resultados negativos - Pérdidas
+274	Ganancias/pérdidas patrim. deriv. transmisión adquirido con un año o menos de antelación a fecha transmisión - Inst. inv. colectiva - Totales - Total ganancias netas
+275	Ganancias/pérdidas patrim. deriv. transmisión adquirido con un año o menos de antelación a fecha transmisión - Inst. inv. colectiva - Totales - Total pérdidas netas
+276	Ganancias/pérdidas patrim. deriv. transmisión adquirido con un año o menos de antelación a fecha transmisión - Mercados oficiales - Entidad 1 - Contribuyente "0" a "9"
+277	Ganancias/pérdidas patrim. deriv. transmisión adquirido con un año o menos de antelación a fecha transmisión - Mercados oficiales - Entidad 1 - Denominación valores
+278	Ganancias/pérdidas patrim. deriv. transmisión adquirido con un año o menos de antelación a fecha transmisión - Mercados oficiales - Entidad 1 - Importe global
+279	Ganancias/pérdidas patrim. deriv. transmisión adquirido con un año o menos de antelación a fecha transmisión - Mercados oficiales - Entidad 1 - Valor adquisición global
+280	Ganancias/pérdidas patrim. deriv. transmisión adquirido con un año o menos de antelación a fecha transmisión - Mercados oficiales - Entidad 1 - Resultados - Ganancias. Importe obtenido
+281	Ganancias/pérdidas patrim. deriv. transmisión adquirido con un año o menos de antelación a fecha transmisión - Mercados oficiales - Entidad 1 - Resultados - Pérdidas. Importe obtenido
+282	Ganancias/pérdidas patrim. deriv. transmisión adquirido con un año o menos de antelación a fecha transmisión - Mercados oficiales - Entidad 1 - Resultados - Pérdidas. Importe computable
+284	Ganancias/pérdidas patrim. deriv. transmisión adquirido con un año o menos de antelación a fecha transmisión - Mercados oficiales - Totales - Ganancias. Importe obtenido
+285	Ganancias/pérdidas patrim. deriv. transmisión adquirido con un año o menos de antelación a fecha transmisión - Mercados oficiales - Totales - Pérdidas. Importe computable
+286	Ganancias/pérdidas patrim. deriv. transmisión adquirido con un año o menos de antelación a fecha transmisión - Otros elementos - Elemento 1 - Contribuyente "0" a "9"
+287	Ganancias/pérdidas patrim. deriv. transmisión adquirido con un año o menos de antelación a fecha transmisión - Otros elementos - Elemento 1 - Imput. temporal: Operaciones a plazos o aplazado. "1" ó "0"
+288	Ganancias/pérdidas patrim. deriv. transmisión adquirido con un año o menos de antelación a fecha transmisión - Otros elementos - Elemento 1 - Tipo elemento. Clave "0" a "7"
+289	Ganancias/pérdidas patrim. deriv. transmisión adquirido con un año o menos de antelación a fecha transmisión - Otros elementos - Elemento 1 - Inmuebles. Situación. Clave "0" a "4"
+290	Ganancias/pérdidas patrim. deriv. transmisión adquirido con un año o menos de antelación a fecha transmisión - Otros elementos - Elemento 1 - Inmuebles. Situación. Ref. catastral
+291	Ganancias/pérdidas patrim. deriv. transmisión adquirido con un año o menos de antelación a fecha transmisión - Otros elementos - Elemento 1 - Fecha transmisión
+292	Ganancias/pérdidas patrim. deriv. transmisión adquirido con un año o menos de antelación a fecha transmisión - Otros elementos - Elemento 1 - Fecha adquisición
+293	Ganancias/pérdidas patrim. deriv. transmisión adquirido con un año o menos de antelación a fecha transmisión - Otros elementos - Elemento 1 - Valor transmisión
+294	Ganancias/pérdidas patrim. deriv. transmisión adquirido con un año o menos de antelación a fecha transmisión - Otros elementos - Elemento 1 - Valor adquisición
+295	Ganancias/pérdidas patrim deriv transmisión adquirido con un año o menos de antelación a fecha transmisión Otros elementos Elemento 1 Diferencia negativa Pérdida obtenida (295)71 722 13 N C Ganancias/pérdidas patrim. deriv. transmisión adqu
+296	Ganancias/pérdidas patrim. deriv. transmisión adquirido con un año o menos de antelación a fecha transmisión - Otros elementos - Elemento 1 - Diferencia negativa - Pérdida imputable
+297	Ganancias/pérdidas patrim. deriv. transmisión adquirido con un año o menos de antelación a fecha transmisión - Otros elementos - Elemento 1 - Diferencia positiva - Ganancia obtenida
+299	Ganancias/pérdidas patrim. deriv. transmisión adquirido con un año o menos de antelación a fecha transmisión - Otros elementos - Elemento 1 - No afectos - Ganancia exenta reinversión viv. habitual
+300	Ganancias/pérdidas patrim. deriv. transmisión adquirido con un año o menos de antelación a fecha transmisión - Otros elementos - Elemento 1 - No afectos - Ganancia no exenta
+301	Ganancias/pérdidas patrim. deriv. transmisión adquirido con un año o menos de antelación a fecha transmisión - Otros elementos - Elemento 1 - No afectos - Ganancia no exenta imputable
+302	Ganancias/pérdidas patrim. deriv. transmisión adquirido con un año o menos de antelación a fecha transmisión - Otros elementos - Elemento 1 - Afectos - Reducción (licencia autotaxis)
+303	Ganancias/pérdidas patrim. deriv. transmisión adquirido con un año o menos de antelación a fecha transmisión - Otros elementos - Elemento 1 - Afectos - Ganancia reducida
+304	Ganancias/pérdidas patrim. deriv. transmisión adquirido con un año o menos de antelación a fecha transmisión - Otros elementos - Elemento 1 - Afectos - Ganancia patrimonial reducida no exenta imputable
+308	Ganancias/pérdidas patrim. deriv. transmisión adquirido con un año o menos de antelación a fecha transmisión - Otros elementos - Totales - Total pérdida imputable
+309	Ganancias/pérdidas patrim. deriv. transmisión adquirido con un año o menos de antelación a fecha transmisión - Otros elementos - Totales - No afectos - Total ganancia no exenta imputable
+310	Ganancias/pérdidas patrim. deriv. transmisión adquirido con un año o menos de antelación a fecha transmisión - Otros elementos - Totales - Afectos - Total ganancia reducida imputable
+311	Ganancias/pérdidas patrim. deriv. transmisión adquirido más de un año de antelación fecha transmisión - Inst. inv. colectiva - Sociedad/Fondo 1 - Contribuyente "0" a "9"
+312	Ganancias/pérdidas patrim. deriv. transmisión adquirido más de un año de antelación fecha transmisión - Inst. inv. colectiva - Sociedad/Fondo 1 - N.I.F
+313	Ganancias/pérdidas patrim. deriv. transmisión adquirido más de un año de antelación fecha transmisión - Inst. inv. colectiva - Sociedad/Fondo 1 - Resultados positivos - Ganancias
+314	Ganancias/pérdidas patrim. deriv. transmisión adquirido más de un año de antelación fecha transmisión - Inst. inv. colectiva - Sociedad/Fondo 1 - Resultados negativos - Pérdidas
+315	Ganancias/pérdidas patrim. deriv. transmisión adquirido más de un año de antelación fecha transmisión - Inst. inv. colectiva - Totales - Total ganancias netas
+316	Ganancias/pérdidas patrim. deriv. transmisión adquirido más de un año de antelación fecha transmisión - Inst. inv. colectiva - Totales - Total pérdidas netas
+317	Ganancias/pérdidas patrim. deriv. transmisión acciones - Mercados oficiales - Entidad 1 - Contribuyente "0" a "9"
+318	Ganancias/pérdidas patrim. deriv. transmisión acciones - Mercados oficiales - Entidad 1 - Denominación valores
+319	Ganancias/pérdidas patrim. deriv. transmisión acciones - Mercados oficiales - Entidad 1 - Importe global
+320	Ganancias/pérdidas patrim. deriv. transmisión acciones - Mercados oficiales - Entidad 1 - Valor adquisición global
+321	Ganancias/pérdidas patrim. deriv. transmisión acciones - Mercados oficiales - Entidad 1 - Resultados - Ganancias. Importe obtenido
+322	Ganancias/pérdidas patrim. deriv. transmisión acciones - Mercados oficiales - Entidad 1 - Resultados - Ganancias. Importe computable
+323	Ganancias/pérdidas patrim. deriv. transmisión acciones - Mercados oficiales - Entidad 1 - Resultados - Pérdidas. Importe obtenido
+324	Ganancias/pérdidas patrim. deriv. transmisión acciones - Mercados oficiales - Entidad 1 - Resultados - Pérdidas. Importe computable / Ganancias/pérdidas patrim. deriv. transmisión acciones - Mercados oficiales - Entidad 2 - Resultados - Pér
+325	Ganancias/pérdidas patrim. deriv. transmisión acciones - Mercados oficiales - Totales - Ganancias. Importe computable
+326	Ganancias/pérdidas patrim. deriv. transmisión acciones - Mercados oficiales - Totales - Pérdidas. Importe computable
+327	Ganancias/pérdidas patrim. deriv. transmisión valores deuda subordinada o participaciones preferentes - Entidad 1 - Contribuyente "0" a "9"
+328	Ganancias/pérdidas patrim. deriv. transmisión valores deuda subordinada o participaciones preferentes - Entidad 1 - Denominación valores
+329	Ganancias/pérdidas patrim. deriv. transmisión valores deuda subordinada o participaciones preferentes - Entidad 1 - Importe global
+330	Ganancias/pérdidas patrim. deriv. transmisión valores deuda subordinada o participaciones preferentes - Entidad 1 - Valor adquisición global
+331	Ganancias/pérdidas patrim. deriv. transmisión valores deuda subordinada o participaciones preferentes - Entidad 1 - Resultados - Ganancias. Importe obtenido y computable
+332	Ganancias/pérdidas patrim. deriv. transmisión valores deuda subordinada o participaciones preferentes - Entidad 1 - Resultados - Pérdidas. Importe obtenido
+333	Ganancias/pérdidas patrim. deriv. transmisión valores deuda subordinada o participaciones preferentes - Entidad 1 - Resultados - Pérdidas. Importe computable / Ganancias/pérdidas patrim. deriv. transmisión valores deuda subordinada o partic
+335	Ganancias/pérdidas patrim. deriv. transmisión valores deuda subordinada o participaciones preferentes - Totales - Ganancias. Importe computable
+336	Ganancias/pérdidas patrim. deriv. transmisión valores deuda subordinada o participaciones preferentes - Totales - Pérdidas. Importe computable
+337	Ganancias/pérdidas patrim. deriv. transmisión - Otros elementos - Elemento 1 - Contribuyente "0" a "9"
+338	Ganancias/pérdidas patrim. deriv. transmisión - Otros elementos - Elemento 1 - Imput. temporal: Operaciones a plazos o aplazado. "1" ó "0"
+339	Ganancias/pérdidas patrim. deriv. transmisión - Otros elementos - Elemento 1 - Tipo elemento. Clave "0" a "7"
+340	Ganancias/pérdidas patrim. deriv. transmisión - Otros elementos - Elemento 1 - Inmuebles. Situación. Clave "0" a "4"
+341	Ganancias/pérdidas patrim. deriv. transmisión - Otros elementos - Elemento 1 - Inmuebles. Situación. Ref. catastral
+342	Ganancias/pérdidas patrim. deriv. transmisión - Otros elementos - Elemento 1 - Fecha transmisión
+343	Ganancias/pérdidas patrim. deriv. transmisión - Otros elementos - Elemento 1 - Fecha adquisición (343)78 793 8 Num C Ganancias/pérdidas patrim. deriv. transmisión - Otros elementos - Elemento 1 - Fecha adquisición / Ganancias/pérdidas patri
+344	Ganancias/pérdidas patrim. deriv. transmisión - Otros elementos - Elemento 1 - Valor transmisión
+345	Ganancias/pérdidas patrim. deriv. transmisión - Otros elementos - Elemento 1 - Valor adquisición
+346	Ganancias/pérdidas patrim. deriv. transmisión - Otros elementos - Elemento 1 - Diferencia negativa - Pérdida obtenida
+347	Ganancias/pérdidas patrim. deriv. transmisión - Otros elementos - Elemento 1 - Diferencia negativa - Pérdida imputable
+348	Ganancias/pérdidas patrim. deriv. transmisión - Otros elementos - Elemento 1 - Diferencia positiva - Ganancia obtenida
+349	Ganancias/pérdidas patrim. deriv. transmisión - Otros elementos - Elemento 1 - No afectos - Parte ganancia susceptible reducción
+350	Ganancias/pérdidas patrim. deriv. transmisión - Otros elementos - Elemento 1 - No afectos - Años permanencia hasta 31-12-94
+351	Ganancias/pérdidas patrim. deriv. transmisión - Otros elementos - Elemento 1 - No afectos - Reducción aplicable
+352	Ganancias/pérdidas patrim. deriv. transmisión - Otros elementos - Elemento 1 - No afectos - Ganancia reducida
+353	Ganancias/pérdidas patrim. deriv. transmisión - Otros elementos - Elemento 1 - No afectos - Ganancia exenta 50 por 100
+354	Ganancias/pérdidas patrim. deriv. transmisión - Otros elementos - Elemento 1 - No afectos - Ganancia exenta reinversión viv. habitual
+355	Ganancias/pérdidas patrim. deriv. transmisión - Otros elementos - Elemento 1 - No afectos - Ganancia reducida no exenta
+356	Ganancias/pérdidas patrim. deriv. transmisión - Otros elementos - Elemento 1 - No afectos - Ganancia reducida no exenta imputable
+357	Ganancias/pérdidas patrim. deriv. transmisión - Otros elementos - Elemento 1 - Afectos - Reducción (licencia autotaxis)
+358	Ganancias/pérdidas patrim. deriv. transmisión - Otros elementos - Elemento 1 - Afectos - Ganancia reducida
+359	Ganancias/pérdidas patrim. deriv. transmisión - Otros elementos - Elemento 1 - Afectos - Ganancia exenta 50 por 100
+360	Ganancias/pérdidas patrim. deriv. transmisión - Otros elementos - Elemento 1 - Afectos - Ganancia patrimonial reducida no exenta
+361	Ganancias/pérdidas patrim. deriv. transmisión - Otros elementos - Elemento 1 - Afectos - Ganancia patrimonial reducida no exenta imputable
+363	Ganancias/pérdidas patrim. deriv. transmisión - Otros elementos - Totales - Total pérdida imputable
+364	Ganancias/pérdidas patrim. deriv. transmisión - Otros elementos - Totales - No afectos - Total ganancia reducida no exenta imputable
+365	Ganancias/pérdidas patrim. deriv. transmisión - Otros elementos - Totales - Afectos - Total ganancia reducida imputable
+370	Ganancias/pérdidas patrim. deriv. transmisión (BI ahorro) - Imputación 2014 ejercicios anteriores - Ganancia 1 - Contribuyente "0" a "9"
+371	Ganancias/pérdidas patrim. deriv. transmisión (BI ahorro) - Imputación 2014 ejercicios anteriores - Ganancia 1 - Importe ganancia
+372	Ganancias/pérdidas patrim. deriv. transmisión (BI ahorro) - Imputación 2014 ejercicios anteriores - Total ganancias
+373	Ganancias/pérdidas patrim. deriv. transmisión (BI ahorro) - Imputación 2014 ejercicios anteriores - Pérdida 1 - Contribuyente "0" a "9" / G i / é did t i d i t i ió (BI h ) I t ió 2014 j i i t i Pé did 3 C t ib t "0" "9"
+374	Ganancias/pérdidas patrim. deriv. transmisión (BI ahorro) - Imputación 2014 ejercicios anteriores - Pérdida 1 - Importe pérdida
+375	Ganancias/pérdidas patrim. deriv. transmisión (BI ahorro) - Imputación 2014 ejercicios anteriores - Pérdida 1 - Importe pérdidas por transmisión deuda subordinada o preferentes
+376	Ganancias/pérdidas patrim. deriv. transmisión (BI ahorro) - Imputación 2014 ejercicios anteriores - Total pérdidas
+377	Ganancias/pérdidas patrim. deriv. transmisión (BI ahorro) - Imputación 2014 ejercicios anteriores - Total pérdidas por transmisión deuda subordinada o preferentes
+378	Ganancias/pérdidas patrim. deriv. transmisión (BI general) - Imputación 2014 diferimiento por reinversión - Ganancia 1 - Contribuyente "0" a "9"
+379	Ganancias/pérdidas patrim. deriv. transmisión (BI general) - Imputación 2014 diferimiento por reinversión - Ganancia 1 - Importe ganancia
+380	Ganancias/pérdidas patrim. deriv. transmisión (BI general) - Imputación 2014 diferimiento por reinversión - Total ganancia
+381	Ganancias/pérdidas patrim. deriv. transmisión (BI general) - Imputación 2014 ganancias/pérdidas ejercicios anteriores - Ganancia 1 - Contribuyente "0" a "9"
+382	Ganancias/pérdidas patrim. deriv. transmisión (BI general) - Imputación 2014 ganancias/pérdidas ejercicios anteriores - Ganancia 1 - Importe Ganancia
+383	Ganancias/pérdidas patrim. deriv. transmisión (BI general) - Imputación 2014 ganancias/pérdidas ejercicios anteriores - Total ganancia
+384	Ganancias/pérdidas patrim. deriv. transmisión (BI general) - Imputación 2014 ganancias/pérdidas ejercicios anteriores - Pérdida 1 - Contribuyente "0" a "9"
+385	Ganancias/pérdidas patrim. deriv. transmisión (BI general) - Imputación 2014 ganancias/pérdidas ejercicios anteriores - Pérdida 1 - Importe pérdida
+386	Ganancias/pérdidas patrim. deriv. transmisión (BI general) - Imputación 2014 ganancias/pérdidas ejercicios anteriores - Total pérdida
+387	Exención por reinversión ganancia patrimonial 2014 transmisión vivienda habitual - Importe transmisión susceptible reinversión
+388	Exención por reinversión ganancia patrimonial 2014 transmisión vivienda habitual - Ganancia patrimonial consecuencia transmisión
+389	Exención por reinversión ganancia patrimonial 2014 transmisión vivienda habitual - Importe reinvertido hasta 31-12-2014 adquisición nueva vivienda
+390	Exención por reinversión ganancia patrimonial 2014 transmisión vivienda habitual - Importe se compromete reinvertir 2 años siguientes
+391	Exención por reinversión ganancia patrimonial 2014 transmisión vivienda habitual - Ganancia patrimonial exenta por reinversión
+392	Opción régimen especial fusiones, escisiones y canje valores entidades no residentes en España - Contribuyente1 "0" a "9"
+393	Opción régimen especial fusiones, escisiones y canje valores entidades no residentes en España - Número de operaciones1
+394	Opción régimen especial fusiones, escisiones y canje valores entidades no residentes en España - Contribuyente2 "0" a "9"
+395	Opción régimen especial fusiones, escisiones y canje valores entidades no residentes en España - Número de operaciones2
+396	Integración/compensación ganancias/pérdidas patrimoniales imputables 2014 - A integrar en base imponible general - Suma ganancias
+397	Integración/compensación ganancias/pérdidas patrimoniales imputables 2014 - A integrar base imponible general - Suma pérdidas
+398	Integración/compensación ganancias/pérdidas patrimoniales imputables 2014 - A integrar base imponible general - Saldo neto - Diferencia positiva / Base imponible general y base imponible ahorro - BI general - Saldo neto positivo ganancias/p
+399	Integración/compensación ganancias/pérdidas patrimoniales imputables 2014 - A integrar base imponible general - Saldo neto - Diferencia negativa
+400	Integración/compensación ganancias/pérdidas patrimoniales imputables 2014 - A integrar base imponible ahorro - Suma ganancias
+401	Integración/compensación ganancias/pérdidas patrimoniales imputables 2014 - A integrar base imponible ahorro - Suma pérdidas
+402	Integración/compensación ganancias/pérdidas patrimoniales imputables 2014 - A integrar base imponible ahorro - Saldo neto positivo / Base imponible general y base imponible ahorro - BI ahorro - Saldo neto positivo ganancias/pérdidas 2014
+405	Integración/compensación ganancias/pérdidas patrimoniales imputables 2014 - A integrar base imponible ahorro - Saldo neto negativo ganancias y pérdidas imputables a 2014
+406	Integración/compensación ganancias/pérdidas patrimoniales imputables 2014 - A integrar base imponible ahorro - Saldo neto negativo de pérdidas por transmisión valores a compensar con rdtos. capital mobiliario
+415	Base imponible general y base imponible ahorro - Integración y compensación rdtos. capital mobiliario (B.I. ahorro) - Saldo neto positivo rdto. capital mobiliario imputable a 2014 / Base imponible general y base imponible ahorro - BI ahorro
+416	Base imponible general y base imponible ahorro - Integración y compensación rdtos. capital mobiliario (B.I. ahorro) - Saldo neto negativo rdtos. capital mobiliario imputable a 2014
+419	Base imponible general y base imponible ahorro - BI general - Resto saldos netos negativos rdtos.capital mobiliario 2010-2013 derivados de valores de deuda subordinada o preferentes
+420	Base imponible general y base imponible ahorro - BI general - Resto saldos netos negativos ganancias/pérdidas 2010-2013 derivados de transmisión valores de deuda subordinada o preferentes
+421	Base imponible general y base imponible ahorro - BI general - Resto saldos netos negativos rdtos.capital mobiliario derivados de valores de deuda subordinada o preferentes
+422	Base imponible general y base imponible ahorro - BI general - Resto saldos netos negativos ganancias/pérdidas derivados de transmisión valores de deuda subordinada o preferentes
+423	Base imponible general y base imponible ahorro - BI general - Saldos netos negativos ganancias/pérdidas 2010-2013 pendientes de compensación
+425	Base imponible general y base imponible ahorro - BI general - Compensaciones - Saldos netos negativos ganancias/pérdidas 2010-2012
+426	Base imponible general y base imponible ahorro - BI general - Compensaciones - Saldo neto negativo ganancias/pérdidas 2013
+427	Base imponible general y base imponible ahorro - BI general - Compensaciones - Saldo neto negativo ganancias/pérdidas 2014
+430	Base imponible general y base imponible ahorro - BI general - Base imponible general / Base liquidable general/base liquidable ahorro - Determinación base general - Base imponible general
+432	Base imponible general y base imponible ahorro - BI ahorro - Compensaciones - Saldos netos negativos ganancias/pérdidas que no deriven transmisión de deuda subordinada o preferentes 2010-2013
+434	Base imponible general y base imponible ahorro - BI ahorro - Compensaciones - Resto saldos netos negativos rdtos.capital mobiliario de deuda subordinada o preferentes 2010-2013
+435	Base imponible general y base imponible ahorro - BI ahorro - Compensaciones - Saldo neto negativo rdtos.capital mobiliario derivado de valores de deuda subordinada o preferentes
+437	Base imponible general y base imponible ahorro - BI ahorro - Compensaciones - Saldos netos negativos rdtos.capital mobiliario que no deriven de deuda subordinada o preferentes 2010-2013
+438	Base imponible general y base imponible ahorro - BI ahorro - Compensaciones - Saldos netos negativos rdtos.capital mobiliario que deriven de deuda subordinada o preferentes 2010-2013
+439	Base imponible general y base imponible ahorro - BI ahorro - Compensaciones - Resto saldos netos negativos ganancias/pérdidas de transmisión valores de deuda subordinada o preferentes 2010-2013
+445	Base imponible general y base imponible ahorro - BI ahorro - Base imponible del ahorro / Base liquidable general/base liquidable ahorro (continuación) - Determinación base ahorro - Base imponible ahorro
+446	Base imponible general y base imponible ahorro - Importes pendientes compensar 4 ejercicios siguientes - Saldo neto negativo ganancias/pérdidas 2014 B.I general
+451	Reducciones base imponible - Reducción por tributación conjunta - Reducción unidad familiar tributación conjunta
+452	Reducciones base imponible - Aportaciones sistemas previsión social - Régimen general - Contribuyente 1 "0" a "9"
+453	Reducciones base imponible - Aportaciones sistemas previsión social - Régimen general - Excesos pendientes reducir 2009 a 2013 1
+454	Reducciones base imponible - Aportaciones sistemas previsión social - Régimen general - Excesos pendientes reducir 2013 de contribuciones a seguros colectivos de dependencia 1
+455	Reducciones base imponible - Aportaciones sistemas previsión social - Régimen general - Aportaciones 2014 1
+456	Reducciones base imponible - Aportaciones sistemas previsión social - Régimen general - Contribuciones seguros colectivos de dependencia 1
+457	Reducciones base imponible - Aportaciones sistemas previsión social - Régimen general - Importes con derecho a reducción 1
+458	Reducciones base imponible - Aportaciones sistemas previsión social - Régimen general - Total derecho reducción
+459	Reducciones base imponible - Aportaciones sistemas previsión social - Aportaciones cónyuge del contribuyente - Total derecho reducción
+460	Reducciones base imponible - Aportaciones a favor personas con discapacidad - Contribuyente 1 "0" a "9" / Reducciones base imponible - Aportaciones a favor personas con discapacidad - Contribuyente 1 0 a 9
+461	Reducciones base imponible - Aportaciones a favor personas con discapacidad - NIF persona con discapacidad 1
+462	Reducciones base imponible - Aportaciones a favor personas con discapacidad - Excesos pendientes reducir 1
+463	Reducciones base imponible - Aportaciones a favor personas con discapacidad - Aportaciones 2014 propia persona discapacidad 1
+464	Reducciones base imponible - Aportaciones a favor personas con discapacidad - Aportaciones 2014 parientes o tutores 1
+465	Reducciones base imponible - Aportaciones a favor personas con discapacidad - Total con derecho a reducción
+466	Reducciones base imponible - Aportaciones patrimonios protegidos personas discapacidad - Contribuyente 1 "0" a "9"
+467	Reducciones base imponible - Aportaciones patrimonios protegidos personas discapacidad - NIF persona discapacidad 1
+468	Reducciones base imponible - Aportaciones patrimonios protegidos personas discapacidad - Excesos pendientes reducir 1
+469	Reducciones base imponible - Aportaciones patrimonios protegidos personas discapacidad - Aportaciones 2014 1
+470	Reducciones base imponible - Aportaciones patrimonios protegidos personas discapacidad - Total con derecho a reducción
+471	Reducciones base imponible - Pensiones compensatorias a cónyuge y anualidades alimentos, excepto hijos - Contribuyente 1 "0" a "9"
+472	Reducciones base imponible - Pensiones compensatorias a cónyuge y anualidades alimentos, excepto hijos - NIF persona recibe pensión/anualidad 1
+473	Reducciones base imponible - Pensiones compensatorias a cónyuge y anualidades alimentos, excepto hijos - Si no tiene NIF Nº identificación en país residencia 1
+474	Reducciones base imponible - Pensiones compensatorias a cónyuge y anualidades alimentos, excepto hijos - Importe pensión/anualidad decisión judicial 1
+475	Reducciones base imponible - Pensiones compensatorias a cónyuge y anualidades alimentos, excepto hijos - Total derecho reducción
+476	Reducciones base imponible - Aportaciones mutualidad previsión social deportistas profesionales - Contribuyente 1 "0" a "9"
+477	Reducciones base imponible - Aportaciones mutualidad previsión social deportistas profesionales - Excesos pendientes reducir 2009-2013 1
+478	Reducciones base imponible - Aportaciones mutualidad previsión social deportistas profesionales - Aportaciones y contribuciones 2014 1
+479	Reducciones base imponible - Aportaciones mutualidad previsión social deportistas profesionales - Total con derecho a reducción
+480	Base liquidable general/base liquidable ahorro - Determinación base general - Reducciones base imponible general - Tributación conjunta
+481	Base liquidable general/base liquidable ahorro - Determinación base general - Reducciones base imponible general - Aportaciones previsión social (régimen general)
+482	Base liquidable general/base liquidable ahorro - Determinación base general - Reducciones base imponible general - Aportaciones previsión social cónyuge
+483	Base liquidable general/base liquidable ahorro - Determinación base general - Reducciones base imponible general - Aportaciones previsión social personas discapacidad
+484	Base liquidable general/base liquidable ahorro - Determinación base general - Reducciones base imponible general - Aportaciones patrimonios protegidos personas discapacidad
+485	Base liquidable general/base liquidable ahorro - Determinación base general - Reducciones base imponible general - Pensiones compensatorias/anualidades alimentos
+486	Base liquidable general/base liquidable ahorro - Determinación base general - Reducciones base imponible general - Cuotas afiliación y demás aportaciones
+487	Base liquidable general/base liquidable ahorro - Determinación base general - Reducciones base imponible general - Aportaciones mutualidades prev. soc. deportistas profesionales
+488	Base liquidable general/base liquidable ahorro - Determinación base general - Base liquidable general
+489	Base liquidable general/base liquidable ahorro - Determinación base general - Compensación bases liquidables generales negativas
+490	Base liquidable general/base liquidable ahorro - Determinación base general - Base liquidable general sometida a gravamen
+491	Base liquidable general/base liquidable ahorro (continuación) - Determinación base ahorro - Remanente reducciones no aplicadas - Reducción tributación conjunta
+492	Base liquidable general/base liquidable ahorro (continuación) - Determinación base ahorro - Remanente reducciones no aplicadas - Reducción pensiones comp./anualidades alimentos
+493	Base liquidable general/base liquidable ahorro (continuación) - Determinación base ahorro - Cuotas de afiliación y demás aportaciones
+495	Base liquidable general/base liquidable ahorro (continuación)- Determinación base ahorro - Base liquidable del ahorro
+496	Reducciones base imponible no aplicadas - Exceso aportaciones sistemas previsión social (régimen general) - Contribuyente 1 "0" a "9"
+497	Reducciones base imponible no aplicadas - Exceso aportaciones sistemas previsión social (régimen general) - Aportaciones/contribuciones 2014 1
+498	Reducciones base imponible no aplicadas - Exceso aportaciones sistemas previsión social (régimen general) - Contribuciones 2014 a seguros colectivos dependencia no aplicadas 1
+499	Reducciones base imponible no aplicadas - Exceso aportaciones sistemas previsión a favor personas discapacidad - Contribuyente 1 "0" a "9"
+500	Reducciones base imponible no aplicadas - Exceso aportaciones sistemas previsión a favor personas discapacidad - Aportaciones 2014 no aplicadas 1
+501	Reducciones base imponible no aplicadas - Exceso aportaciones patrimonios protegidos personas discapacidad - Contribuyente 1 "0" a "9"
+502	Reducciones base imponible no aplicadas - Exceso aportaciones patrimonios protegidos personas discapacidad - Aportaciones 2014 no aplicadas 1
+503	Reducciones base imponible no aplicadas - Exceso aportaciones mutualidad previsión deportistas profesionales - Contribuyente 1 "0" a "9"
+504	Reducciones base imponible no aplicadas - Exceso aportaciones mutualidad previsión deportistas profesionales - Aportaciones 2014 no aplicadas 1
+505	Adecuación impuesto circunstancias personales y familiares: mínimo personal y familiar - Mínimo contribuyente - Importe
+506	Adecuación impuesto circunstancias personales y familiares: mínimo personal y familiar - Mínimo contribuyente - Importe cálculo gravamen autonómico
+507	Adecuación impuesto circunstancias personales y familiares: mínimo personal y familiar - Mínimo descendientes - Importe
+508	Adecuación impuesto circunstancias personales y familiares: mínimo personal y familiar - Mínimo descendientes - Importe cálculo gravamen autonómico
+509	Adecuación impuesto circunstancias personales y familiares: mínimo personal y familiar - Mínimo ascendientes - Importe
+510	Adecuación impuesto circunstancias personales y familiares: mínimo personal y familiar - Mínimo ascendientes - Importe cálculo gravamen autonómico
+511	Adecuación impuesto circunstancias personales y familiares: mínimo personal y familiar - Mínimo discapacidad - Importe
+512	Adecuación impuesto circunstancias personales y familiares: mínimo personal y familiar - Mínimo discapacidad - Importe cálculo gravamen autonómico
+515	Adecuación impuesto circunstancias personales y familiares: mínimo personal y familiar - Mínimo personal y familiar
+516	Adecuación impuesto circunstancias personales y familiares: mínimo personal y familiar - Importe total cálculo gravamen autonómico
+517	Adecuación impuesto circunstancias personales y familiares: mínimo personal y familiar - Importe mínimo personal/familiar base liquidable general - gravamen estatal
+518	Adecuación impuesto circunstancias personales y familiares: mínimo personal y familiar - Importe mínimo personal/familiar base liquidable ahorro - gravamen estatal
+519	Adecuación impuesto circunstancias personales y familiares: mínimo personal y familiar - Importe mínimo personal/familiar base liquidable general - gravamen autonómico
+520	Adecuación impuesto circunstancias personales y familiares: mínimo personal y familiar - Importe mínimo personal/familiar base liquidable ahorro - gravamen autonómico
+521	Datos adicionales - Rentas exentas salvo para determinar gravamen base liquidable ahorro
+522	Datos adicionales - Rentas exentas salvo para determinar gravamen base liquidable general
+523	Datos adicionales - Anualidades para alimentos a favor de los hijos. Importe
+524	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Gravamen base liquidable general - Aplicación escala general y autonómica del Impuesto importe casilla 490 - Parte estatal
+525	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Gravamen base liquidable general - Aplicación escala general y autonómica del Impuesto importe casilla 490 - Parte autonómica
+526	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Gravamen base liquidable general - Aplicación escala gravamen complementaria - Parte estatal
+527	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Gravamen base liquidable general - Aplicación escala general Impuesto importe casilla 517 - Parte estatal
+528	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Gravamen base liquidable general - Aplicación escala gravamen complementaria - Parte estatal
+529	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Gravamen base liquidable general - Cuota derivada escala gravamen general estatal
+530	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Gravamen base liquidable general - Cuota derivada escala gravamen complementaria
+531	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Gravamen base liquidable general - Aplicación escala autonómica Impuesto importe casilla 519 - Parte autonómica
+532	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Gravamen base liquidable general - Cuota base liquidable general - Parte estatal
+533	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Gravamen base liquidable general - Cuota base liquidable general - Parte autonómica
+536	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Gravamen base liquidable ahorro - Base liquidable ahorro sometida gravamen - Parte estatal
+537	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Gravamen base liquidable ahorro - Base liquidable ahorro sometida gravamen - Parte autonómica
+538	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Gravamen base liquidable ahorro - Aplicación de la escala general y autonómica al importe de las casillas 538 y 539 - Parte estatal
+539	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Gravamen base liquidable ahorro - Aplicación de la escala general y autonómica al importe de las casillas 538 y 539 - Parte Parte autonómica
+540	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Gravamen base liquidable ahorro - Aplicación de la escala de gravamen complementaria al importe de la casilla 538 - Importe resultante
+541	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Gravamen base liquidable ahorro - Cuota base liquidable ahorro - Parte estatal
+542	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Gravamen base liquidable ahorro - Cuota base liquidable ahorro - Parte autonómica
+545	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Cuota íntegra estatal - Parte estatal
+546	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Cuota íntegra autonómica - Parte autonómica
+547	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Deducciones cuotas íntegras - Inversión vivienda habitual - Parte estatal / Deducción por inversión en vivienda habitual - Importe total de la deducc
+548	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Deducciones cuotas íntegras - Inversión vivienda habitual - Parte autonómica / Deducción por inversión en vivienda habitual - Importe total de la ded
+549	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Deducciones cuotas íntegras - Inversión empresas nueva creación - Parte estatal / Deducción inversiones en empresas de nueva o reciente creación - Im
+550	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Deducciones cuotas íntegras - Inversiones/gastos interés cultural - Parte estatal / Otras deducciones generales de la cuota íntegra - Deducción por i
+551	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Deducciones cuotas íntegras - Inversiones/gastos interés cultural - Parte autonómica / Otras deducciones generales de la cuota íntegra - Deducción po
+552	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Deducciones cuotas íntegras - Donativos - Parte estatal / Deducciones por donativos - Deducciones por donativos - Parte estatal
+553	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Deducciones cuotas íntegras - Donativos - Parte autonómica / Deducciones por donativos - Deducciones por donativos - Parte autonómica
+554	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Deducciones cuotas íntegras - Incentivos inversión empresarial - Parte estatal / Deducciones por incentivos y estímulos a la inversión empresarial - 
+555	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Deducciones cuotas íntegras - Incentivos inversión empresarial - Parte autonómica / Deducciones por incentivos y estímulos a la inversión empresarial
+556	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Deducciones cuotas íntegras - Dotaciones Reserva Canarias - Parte estatal
+557	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Deducciones cuotas íntegras - Dotaciones Reserva Canarias - Parte autonómica
+558	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Deducciones cuotas íntegras - Rendimientos venta bienes Canarias - Parte estatal
+559	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Deducciones cuotas íntegras - Rendimientos venta bienes Canarias - Parte autonómica
+560	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Deducciones cuotas íntegras - Rentas obtenidas Ceuta o Melilla - Parte estatal / Deducción por rentas obtenidas en Ceuta o Melilla - Deducción - Part
+561	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Deducciones cuotas íntegras - Rentas obtenidas Ceuta o Melilla - Parte autonómica / Deducción por rentas obtenidas en Ceuta o Melilla - Deducción - P
+562	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Deducciones cuotas íntegras - Cantidades depositadas cuentas ahorro-empresa - Parte estatal / Otras deducciones generales de la cuota íntegra - Deduc
+563	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Deducciones cuotas íntegras - Cantidades depositadas cuentas ahorro-empresa - Parte autonómica / Otras deducciones generales de la cuota íntegra - De
+564	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Deducciones cuotas íntegras - Alquiler vivienda habitual - Parte estatal / Deducción por alquiler de la vivienda habitual - Deducción por alquiler - 
+565	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Deducciones cuotas íntegras - Alquiler vivienda habitual - Parte autonómica / Deducción por alquiler de la vivienda habitual - Deducción por alquiler
+566	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Deducciones cuotas íntegras - Por obras de mejora en la vivienda habitual pendientes deducción - Parte estatal / Deducción por obras de mejora en viv
+567	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Deducciones cuotas íntegras - Por obras de mejora en la vivienda pendientes deducción - Parte estatal / Deducción por obras de mejora en vivienda: ca
+568	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Deducciones autonómicas / Deducciones Autonómicas - Andalucía - Total deducciones autonómicas
+570	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Cuota líquida estatal - Parte estatal
+571	Cálculo impuesto y resultado declaración - Determinación gravámenes estatal y autonómico - Cuota líquida autonómica - Parte autonómica
+572	Cálculo impuesto y resultado declaración - Incremento cuotas líquidas pérdida derecho deducciones - Deducciones 1996 y anteriores - Importe - Parte estatal
+573	Cálculo impuesto y resultado declaración - Incremento cuotas líquidas pérdida derecho deducciones - Deducciones 1996 y anteriores - Intereses demora - Parte estatal
+574	Cálculo impuesto y resultado declaración - Incremento cuotas líquidas pérdida derecho deducciones - Deducciones generales 1997-2013 - Importe - Parte estatal
+575	Cálculo impuesto y resultado declaración - Incremento cuotas líquidas pérdida derecho deducciones - Deducciones generales 1997-2013 - Intereses demora - Parte estatal
+576	Cálculo impuesto y resultado declaración - Incremento cuotas líquidas pérdida derecho deducciones - Deducciones generales 1997-2013 - Importe - Parte autonómica
+577	Cálculo impuesto y resultado declaración - Incremento cuotas líquidas pérdida derecho deducciones - Deducciones generales 1997-2013 - Intereses demora - Parte autonómica
+578	Cálculo impuesto y resultado declaración - Incremento cuotas líquidas pérdida derecho deducciones - Deducciones autonómicas 1998-2013 - Importe - Parte autonómica
+579	Cálculo impuesto y resultado declaración - Incremento cuotas líquidas pérdida derecho deducciones - Deducciones autonómicas 1998-2013 - Intereses demora - Parte autonómica
+580	Cálculo impuesto y resultado declaración - Incremento cuotas líquidas pérdida derecho deducciones - Cuotas líquidas incrementadas - Parte estatal
+581	Cálculo impuesto y resultado declaración - Incremento cuotas líquidas pérdida derecho deducciones - Cuotas líquidas incrementadas - Parte autonómica
+582	Cálculo impuesto y resultado declaración - Cuota resultante autoliquidación - Cuota líquida incrementada total
+583	Cálculo impuesto y resultado declaración - Cuota resultante autoliquidación - Deducciones doble imposición - Rentas obtenidas y gravadas en el extranjero
+584	Cálculo impuesto y resultado declaración - Cuota resultante autoliquidación - Deducción obtención rendimientos trabajo o act. económicas
+585	Cálculo impuesto y resultado declaración - Cuota resultante autoliquidación - Deducciones doble imposición - Aplicación régimen transparencia fiscal internacional
+586	Cálculo impuesto y resultado declaración - Cuota resultante autoliquidación - Deducciones doble imposición - Aplicación régimen imputación rentas cesión derechos imagen
+587	Cálculo impuesto y resultado declaración (continuación) - Cuota resultante autoliquidación - Compensación fiscal - Percepción rdtos.capital mobiliario > 2 años
+588	Cálculo impuesto y resultado declaración (continuación) - Cuota resultante autoliquidación - Retenciones deducibles rendimientos bonificados - Importe retenciones no practicadas
+589	Cálculo impuesto y resultado declaración (continuación) - Cuota resultante autoliquidación - Cuota resultante autoliquidación
+590	Cálculo impuesto y resultado declaración (continuación) - Retenciones y demás pagos a cuenta - Rendimientos del trabajo
+591	Cálculo impuesto y resultado declaración (continuación) - Retenciones y demás pagos a cuenta - Rendimientos del capital mobiliario
+592	Cálculo impuesto y resultado declaración (continuación) - Retenciones y demás pagos a cuenta - Arrendamientos de inmuebles urbanos
+593	Cálculo impuesto y resultado declaración (continuación) - Retenciones y demás pagos a cuenta - Rendimientos de actividades económicas
+594	Regs. especiales - Régimen atribución rentas - Total - Retenciones e ingresos a cuenta - Total retenciones e ingresos atribuidos / Cálculo impuesto y resultado declaración (continuación) - Retenciones y demás pagos a cuenta - Atribuidos por
+595	Regs. especiales - Agrupac., ute - Total Retenciones e ingresos a cta. imputados / Cálculo impuesto y resultado declaración (continuación) - Retenciones y demás pagos a cuenta - Imputados por agrupaciones de interés económico y UTE's
+596	Cálculo impuesto y resultado declaración (continuación) - Retenciones y demás pagos a cuenta - Ingresos a cuenta art. 92.8 Ley del Impuesto
+597	Cálculo impuesto y resultado declaración (continuación) - Retenciones y demás pagos a cuenta - Ganancias patrimoniales, incluidos premios
+598	Cálculo impuesto y resultado declaración (continuación) - Retenciones y demás pagos a cuenta - Pagos fraccionados (actividades económicas)
+599	Cálculo impuesto y resultado declaración (continuación) - Retenciones y demás pagos a cuenta - Cuotas del Impuesto sobre la Renta de no Residentes
+600	Cálculo impuesto y resultado declaración (continuación) - Retenciones y demás pagos a cuenta - Retenciones art. 11 Directiva 2003/48/CE
+601	Cálculo impuesto y resultado declaración (continuación) - Retenciones y demás pagos a cuenta - Total pagos a cuenta
+605	Cálculo impuesto y resultado declaración (continuación) - Cuota diferencial y resultado declaración - Cuota diferencial
+606	Cálculo impuesto y resultado declaración (continuación) - Cuota diferencial y resultado declaración - Deducción por maternidad - Importe de la deducción
+607	Cálculo impuesto y resultado declaración (continuación) - Cuota diferencial y resultado declaración - Importe del abono anticipado correspondiente a 2014
+610	Cálculo impuesto y resultado declaración (continuación) - Cuota diferencial y resultado declaración - Resultado de la declaración
+611	Regularización mediante declaración complementaria (ejercicio 2014) - Resultados a ingresar anteriores autoliquidaciones o liquidaciones administrativas
+612	Regularización mediante declaración complementaria (ejercicio 2014) - Devoluciones acordadas por la Administración, consecuencia anteriores autoliquidaciones
+615	Regularización mediante declaración complementaria (ejercicio 2014) - Resultado de la declaración complementaria / Declaración Complementaria (3) - Resultado de Declaración Complementaria
+618	Solicitud suspensión ingreso un cónyuge/Renuncia otro cónyuge cobro devolución - Si resultado positivo - Importe resultado ingresar de su declaración cuya suspensión se solicita
+619	Solicitud suspensión ingreso un cónyuge/Renuncia otro cónyuge cobro devolución - Si resultado negativo - Importe resultado devolver de su declaración a cuyo cobro efectivo se renuncia
+620	Solicitud suspensión ingreso un cónyuge/Renuncia otro cónyuge cobro devolución - Si resultado positivo - Resto a ingresar del resultado de su declaración / Solicitud suspensión ingreso un cónyuge/Renuncia otro cónyuge cobro devolución - Si 
+621	Número de cuenta IBAN
+622	Importe del IRPF que corresponde a la Comunidad Autónoma de residencia - Cuota líquida autonómica incrementada
+623	Importe del IRPF que corresponde a la Comunidad Autónoma de residencia - 50% deducciones doble imposición
+624	Importe del IRPF que corresponde a la Comunidad Autónoma de residencia - 50% compensación fiscal percepción rendimientos capital mobiliario
+625	Importe del IRPF que corresponde a la Comunidad Autónoma de residencia - Importe IRPF que corresponde a la Comunidad Autónoma de residencia
+626	Deducción por inversión en vivienda habitual - Adquisición, construcción, rehabilitación o ampliación vivienda - Adquisición - Importe deducción - Parte estatal
+627	Deducción por inversión en vivienda habitual - Adquisición, construcción, rehabilitación o ampliación vivienda - Adquisición - Importe deducción - Parte autonómica
+628	Deducción por inversión en vivienda habitual - Adquisición, construcción, rehabilitación o ampliación vivienda - Construcción - Importe deducción - Parte estatal
+629	Deducción por inversión en vivienda habitual - Adquisición, construcción, rehabilitación o ampliación vivienda - Construcción - Importe deducción - Parte autonómica
+630	Deducción por inversión en vivienda habitual - Adquisición, construcción, rehabilitación o ampliación vivienda - Rehabilitación - Importe deducción - Parte estatal
+631	Deducción por inversión en vivienda habitual - Adquisición, construcción, rehabilitación o ampliación vivienda - Rehabilitación - Importe deducción - Parte autonómica
+632	Deducción por inversión en vivienda habitual - Obras e instalaciones de adecuación personas con discapacidad - Importe deducción - Parte estatal
+633	Deducción por inversión en vivienda habitual - Obras e instalaciones de adecuación personas con discapacidad - Importe deducción - Parte autonómica
+634	Deducción por inversión en vivienda habitual - Datos adicionales - Importe de los pagos realizados en el ejercicio al promotor o constructor
+635	Deducción por inversión en vivienda habitual - Datos adicionales - NIF del promotor o constructor
+636	Deducción por inversión en vivienda habitual - Datos adicionales - En caso de deducción - Fecha adquisición vivienda (DDMMAAAA)
+637	Deducción por inversión en vivienda habitual - Datos adicionales - En caso de deducción - Número de identificación del préstamo hipotecario
+639	Deducción inversiones en empresas de nueva o reciente creación - Cantidades suscripción acciones entidades nueva o reciente creación - Importe
+640	Deducción inversiones en empresas de nueva o reciente creación - Entidad 1 - NIF
+641	Deducción inversiones en empresas de nueva o reciente creación - Entidad 2 - NIF
+643	Deducción por alquiler de la vivienda habitual - NIF del arrendador 1
+644	Deducción por alquiler de la vivienda habitual - Si no tiene NIF Nº identificación fiscal en país de residencia
+645	Deducción por alquiler de la vivienda habitual - Cantidades totales satisfechas al arrendador 1
+646	Deducción por alquiler de la vivienda habitual - NIF del arrendador 2
+647	Deducción por alquiler de la vivienda habitual - Si no tiene NIF Nº identificación fiscal en país de residencia
+648	Deducción por alquiler de la vivienda habitual - Cantidades totales satisfechas al arrendador 2
+650	Deducción por alquiler de la vivienda habitual - Importe deducción
+651	Deducciones por donativos - Donativos límite 15% base liquidable - Importe de la deducción
+652	Deducciones por donativos - Donativos límite 10% base liquidable - Importe de la deducción
+653	Otras deducciones generales de la cuota íntegra - Deducción por inversiones o gastos de interés cultural - Patrimonio Histórico Español y UNESCO en España - Importe de la deducción
+654	Deducción por rentas obtenidas en Ceuta o Melilla - Importe total de la deducción
+655	Otras deducciones generales de la cuota íntegra - Deducción por cantidades depositadas en cuenta ahorro-empresa - Importe total de la deducción
+656	Deducción por obras de mejora en vivienda: cantidades pendientes deducción - Desde el 7 de mayo al 31 de diciembre 2011- Cantidades satisfechas
+657	Deducción por obras de mejora en vivienda: cantidades pendientes deducción - Desde el 7 de mayo al 31 de diciembre 2011 - Importe deducción
+658	Deducción por obras de mejora en vivienda: cantidades pendientes deducción - Ejercicio 2012 - Cantidades satisfechas
+659	Deducción por obras de mejora en vivienda: cantidades pendientes deducción - Ejercicio 2012 - Importe deducción
+661	Deducción por obras de mejora en vivienda: cantidades pendientes deducción - Desde el 14 abril al 31 diciembre 2010 - Cantidades satisfechas
+662	Deducción por obras de mejora en vivienda: cantidades pendientes deducción - Desde el 14 abril al 31 diciembre 2010 - Importe deducción
+663	Deducción por obras de mejora en vivienda: cantidades pendientes deducción - Desde el 1 de enero al 6 de mayo 2011- Cantidades satisfechas
+664	Deducción por obras de mejora en vivienda: cantidades pendientes deducción - Desde el 1 de enero al 6 de mayo 2011- Importe deducción
+666	Reserva para Inversiones en Canarias (Ley 19/1994) - Dotaciones, materializaciones e inversiones anticipadas - 2010 - Importe dotaciones
+667	Reserva para Inversiones en Canarias (Ley 19/1994) - Dotaciones, materializaciones e inversiones anticipadas - 2010 - Inversiones previstas letras A, B y D (1º.) artº. 27.4
+668	Reserva para Inversiones en Canarias (Ley 19/1994) - Dotaciones, materializaciones e inversiones anticipadas - 2010 - Inversiones previstas letras C y D 2º. a 6º.) artº. 27.4
+669	Reserva para Inversiones en Canarias (Ley 19/1994) - Dotaciones, materializaciones e inversiones anticipadas - 2011 - Importe dotaciones
+670	Reserva para Inversiones en Canarias (Ley 19/1994) - Dotaciones, materializaciones e inversiones anticipadas - 2011 - Inversiones previstas letras A, B y D (1º.) artº. 27.4
+671	Reserva para Inversiones en Canarias (Ley 19/1994) - Dotaciones, materializaciones e inversiones anticipadas - 2011 - Inversiones previstas letras C y D 2º. a 6º.) artº. 27.4
+672	Reserva para Inversiones en Canarias (Ley 19/1994) - Dotaciones, materializaciones e inversiones anticipadas - 2011 - Pendiente de materializar
+673	Reserva para Inversiones en Canarias (Ley 19/1994) - Dotaciones, materializaciones e inversiones anticipadas - 2012 - Importe dotaciones
+674	Reserva para Inversiones en Canarias (Ley 19/1994) - Dotaciones, materializaciones e inversiones anticipadas - 2012 - Inversiones previstas letras A, B y D (1º.) artº. 27.4
+675	Reserva para Inversiones en Canarias (Ley 19/1994) - Dotaciones, materializaciones e inversiones anticipadas - 2012 - Inversiones previstas letras C y D 2º. a 6º.) artº. 27.4
+676	Reserva para Inversiones en Canarias (Ley 19/1994) - Dotaciones, materializaciones e inversiones anticipadas - 2012 - Pendiente de materializar
+677	Reserva para Inversiones en Canarias (Ley 19/1994) - Dotaciones, materializaciones e inversiones anticipadas - 2013 - Importe dotaciones
+678	Reserva para Inversiones en Canarias (Ley 19/1994) - Dotaciones, materializaciones e inversiones anticipadas - 2013 - Inversiones previstas letras A, B y D (1º.) artº. 27.4
+679	Reserva para Inversiones en Canarias (Ley 19/1994) - Dotaciones, materializaciones e inversiones anticipadas - 2013 - Inversiones previstas letras C y D 2º. a 6º.) artº. 27.4
+680	Reserva para Inversiones en Canarias (Ley 19/1994) - Dotaciones, materializaciones e inversiones anticipadas - 2013 - Pendiente de materializar
+681	Reserva para Inversiones en Canarias (Ley 19/1994) - Dotaciones, materializaciones e inversiones anticipadas - 2014 - Importe dotaciones
+682	Reserva para Inversiones en Canarias (Ley 19/1994) - Dotaciones, materializaciones e inversiones anticipadas - 2014 - Inversiones previstas letras A, B y D (1º.) artº. 27.4
+683	Reserva para Inversiones en Canarias (Ley 19/1994) - Dotaciones, materializaciones e inversiones anticipadas - 2014 - Inversiones previstas letras C y D 2º. a 6º.) artº. 27.4
+684	Reserva para Inversiones en Canarias (Ley 19/1994) - Dotaciones, materializaciones e inversiones anticipadas - 2014 - Pendiente de materializar
+685	Reserva para Inversiones en Canarias (Ley 19/1994) - Dotaciones, materializaciones e inversiones anticipadas - Futuras dotaciones RIC 2014 - Inversiones prev. letras A, B y D (1º.) artº. 27.4
+686	Reserva para Inversiones en Canarias (Ley 19/1994) - Dotaciones, materializaciones e inversiones anticipadas - Futuras dotaciones RIC 2014 - Inversiones prev. letras C y D 2º. a 6º.) artº. 27.4
+687	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - Ejercicios anteriores - Deducciones rég. Gral. LIS - Aplicado declaración
+688	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - Ejercicios anteriores - R. e. acontecimientos interés público - Aplicado declaración
+689	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - R. gral. LIS - Actv. I+D+i - Aplicado declaración
+690	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - R. gral. LIS - Inversión beneficios - Aplicado declaración
+691	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - R. gral. LIS - Inversiones/gastos art.º 38.2 LIS- Aplicado declaración
+692	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - R. gral. LIS - Inversiones medioambientales - Aplicado declaración
+693	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - R. gral. LIS - Util. nuevas tecnologías empleados - Aplicado declaración
+694	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - R. gral. LIS - Creación empleo trabajadores con discapacidad - Aplicado declaración
+695	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - R. gral. LIS - Creación empleo artº. 43 LIS - Aplicado declaración
+696	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - Reg. apoyo - "Vuelta al Mundo a Vela Alicante 2014" - Aplicado declaración
+697	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - Reg. apoyo - "3ª edición Barcelona World Race" - Aplicado declaración
+698	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - Reg. apoyo - Prog. Prep. Depor. Juegos "Río de Janeiro 2016" - Aplicado declaración
+699	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - Reg. apoyo - "VIII Cent. Pereg. San Fco. Asís a Compostela " - Aplicado declaración
+700	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - Reg. apoyo - "V Cent. Nacimiento Sta. Teresa de Jesús 2015" - Aplicado declaración
+701	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - Reg. apoyo - "Vitoria Gasteiz Capital Verde Europea 2012" - Aplicado declaración
+702	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - Reg. apoyo - "Campeonato del Mundo de Vela (ISAF) Santander 2014" - Aplicado declaración
+703	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - Reg. apoyo - "Donostia/San Sebastián, Capital Europea de la Cultura 2016" - Aplicado declaración
+704	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - Reg. apoyo - "Expo Milán 2015" - Aplicado declaración
+705	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - Reg. apoyo - "Año Santo Jubilar Mariano 2013-2014 Sevilla" - Aplicado declaración
+706	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - Reg. apoyo - "El Árbol es Vida" - Aplicado declaración
+707	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - Reg. apoyo - "Mundo Basket 2014" - Aplicado declaración
+708	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - Reg. apoyo - "Campeonato del Mundo de Escalada 2014, Gijón" - Aplicado declaración
+709	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - Reg. apoyo - "Año de España en Japón" - Aplicado declaracion
+710	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - Reg. apoyo - "IV Centenario fallecimiento El Greco" - Aplicado declaración
+711	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - Reg. apoyo - "Patrimonio Cultural de Lorca" - Aplicado declaración
+712	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - Reg. apoyo - "Universiada Invierno de Granada 2015" - Aplicado declaración
+713	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - Reg. apoyo - "Campeonato Ciclismo en Carretera Ponferrada 2014" - Aplicado declaración
+714	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - Reg. apoyo - "Barcelona World Jumping Challenge" - Aplicado declaración
+715	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - Reg. apoyo - "Campeonato del Mundo Patinaje Artístico Reus 2014" - Aplicado declaración
+716	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - Reg. apoyo - "Barcelona Mobile World Capital" - Aplicado declaración
+717	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - Reg. apoyo - "Campeonato Tiro Olímpico Las Gabias 2014" - Aplicado declaración
+718	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - Reg. apoyo - "Madrid Horse Week" - Aplicado declaración
+719	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - Reg. apoyo - "2014 Año Internacional Dieta Mediterránea" - Aplicado declaración
+720	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - Reg. apoyo - "III Centenario de la Real Academia Española" - Aplicado declaración
+721	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - Reg. apoyo - "Alicante 2011" - Aplicado declaración
+722	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - Reg. apoyo - "A Coruña 2015-120 años después" - Aplicado declaración
+723	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - Reg. apoyo - "IV Centenario segunda parte de El Quijote" - Aplicado declaración
+724	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - Reg. apoyo - "World Challenge LFP/85 Aniversario de la Liga" - Aplicado declaración
+725	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - Reg. apoyo - "Juegos del Mediterráneo de 2017" - Aplicado declaración
+726	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - Reg. apoyo - "Sesenta Edición Festival Internacional Teatro Clásico de Mérida" - Aplicado declaración
+727	Deducciones incentivos/estímulos inv. empres. - Rég. gral. LIS/especiales acontecimientos interés público - Reg. apoyo - "Año de la biotecnología en España" - Aplicado declaración
+728	Deducciones incentivos/estímulos inv. empres. - Rég. esp. inv. Canarias - Deducción ejercicios anteriores - Inversiones adquisición activos fijos - Aplicado declaración
+729	Deducciones incentivos/estímulos inv. empres. - Rég. esp. inv. Canarias - Deducción ejercicios anteriores - Restantes modalidades - Aplicado declaración
+730	Deducciones incentivos/estímulos inv. empres. - Rég. esp. inv. Canarias - Modalidades LIS - L.I.S.: Activ. investigación, desarrollo e innovación tecnológica - Aplicado declaración
+731	Deducciones incentivos/estímulos inv. empres. - Rég. esp. inv. Canarias - Modalidades LIS - L.I.S.: Inversión beneficios artº. 37 LIS - Aplicado declaración
+732	Deducciones incentivos/estímulos inv. empres. - Rég. esp. inv. Canarias - Modalidades LIS - Inversiones y gastos artº. 38.1, 2 y 3 - Aplicado declaración
+733	Deducciones incentivos/estímulos inv. empres. - Rég. esp. inv. Canarias - Modalidades LIS - Util. nuevas tecnologías empleados - Aplicado declaración
+734	Deducciones incentivos/estímulos inv. empres. - Rég. esp. inv. Canarias - Modalidades LIS - Creación empleo trabajadores con discapacidad - Aplicado declaración
+735	Deducciones incentivos/estímulos inv. empres. - Rég. esp. inv. Canarias - Inversiones en la adquisición de activos fijos - Aplicado declaración
+736	Deducciones por incentivos y estímulos a la inversión empresarial Deducciones: importe aplicado Importe total de las deducciones
+740	Deducciones Autonómicas - Andalucía - Para beneficiarios de ayudas familiares
+741	Deducciones Autonómicas - Andalucía - Para beneficiarios ayudas viviendas protegidas
+742	Deducciones Autonómicas - Andalucía - Por inversión vivienda habitual protegida/personas jóvenes
+743	Deducciones Autonómicas - Andalucía - Por cantidades invertidas en alquiler vivienda habitual - NIF arrendador
+744	Deducciones Autonómicas - Andalucía - Por cantidades invertidas en alquiler vivienda habitual - Importe
+745	Deducciones Autonómicas - Andalucía - Por cantidades invertidas en alquiler vivienda habitual - Si no tiene NIF Nº identificación en País de residencia
+746	Deducciones Autonómicas - Andalucía - Por inversión en la adquisición de acciones y participaciones
+747	Deducciones Autonómicas - Andalucía - Por adopción de hijos ámbito internacional
+748	Deducciones Autonómicas - Andalucía - Para contribuyentes con discapacidad
+749	Deducciones Autonómicas - Andalucía - Para padre/madre de familia monoparental con ascendientes mayores 75 años
+750	Deducciones Autonómicas - Andalucía - Por asistencia a personas con discapacidad - Deducción con carácter general
+751	Deducciones Autonómicas - Andalucía - Por asistencia a personas con discapacidad - Si precisan ayuda de terceras personas. Cuenta cotización
+752	Deducciones Autonómicas - Andalucía - Por asistencia a personas con discapacidad - Si precisan ayuda de terceras personas. Importe
+753	Deducciones Autonómicas Andalucía Por ayuda doméstica Cuenta cotización / Deducciones Autonómicas - Andalucía - Por ayuda doméstica. Cuenta cotización
+754	Deducciones Autonómicas - Andalucía - Por ayuda doméstica. Importe
+755	Deducciones Autonómicas - Andalucía - Para trabajadores por gastos de defensa jurídica de la relación laboral
+756	Deducciones Autonómicas - Andalucía - Por obras en vivienda (Cantidades 2012 pdtes. deducción 4 años exceder en 2012 base deducción)
+757	Deducciones Autonómicas - Andalucía - Para contribuyentes con cónyuges o parejas de hecho con discapacidad
+758	Deducciones Autonómicas - Andalucía - Otras deducciones
+759	Deducciones Autonómicas - Aragón - Por nacimiento o adopción tercer hijo o sucesivos o segundo hijo si éste o el primer hijo es persona con discapacidad
+760	Deducciones Autonómicas - Aragón - Por adopción internacional de niños
+761	Deducciones Autonómicas - Aragón - Por el cuidado de personas dependientes
+762	Deducciones Autonómicas - Aragón - Por donaciones con finalidad ecológica y en investigación y desarrollo científico y técnico
+763	Deducciones Autonómicas - Aragón - Por adquisición vivienda habitual por víctimas del terrorismo
+764	Deducciones Autonómicas - Aragón - Por inversión en acciones de entidades que cotizan en Mercado Alternativo Bursátil
+765	Deducciones Autonómicas - Aragón - Por inversión en la adquisición de acciones o participaciones sociales
+766	Deducciones Autonómicas - Aragón - Por adquisición de vivienda en núcleos rurales
+767	Deducciones Autonómicas - Aragón - Por adquisición libros de texto y material escolar
+768	Deducciones Autonómicas - Aragón - Por arrendamiento de vivienda habitual - NIF arrendador
+769	Deducciones Autonómicas - Aragón - Por arrendamiento de vivienda habitual
+770	Deducciones Autonómicas - Aragón - Por arrendamiento de vivienda habitual. Si no tiene NIF Nº identificación en País de residencia
+771	Deducciones Autonómicas - Aragón - Por arrendamiento de vivienda social (deducción arrendador)
+772	Deducciones Autonómicas - Aragón - Para mayores de 70 años
+773	Deducciones Autonómicas - Aragón - Por gasto en primas individuales en seguros de salud
+774	Deducciones Autonómicas - Aragón - Por nacimiento o adopción del primer y/o segundo hijo en poblaciones de menos de 10.000 habitantes
+775	Deducciones Autonómicas - Aragón - Otras deducciones
+776	Deducciones Autonómicas - Asturias - Por acogimiento no remunerado mayores 65 años
+777	Deducciones Autonómicas - Asturias - Por adquisición/adecuación vivienda habitual contribuyentes con discapacidad
+778	Deducciones Autonómicas - Asturias - Por adquisición/adecuación vvda. habitual con cónyuge, ascendientes o descendientes con discapacidad
+779	Deducciones Autonómicas - Asturias - Por inversión vivienda habitual protegida
+780	Deducciones Autonómicas - Asturias - Por arrendamiento de vivienda habitual - NIF arrendador
+781	Deducciones Autonómicas - Asturias - Por arrendamiento de vivienda habitual - Importe
+782	Deducciones Autonómicas - Asturias - Por arrendamiento de vivienda habitual. Si no tiene NIF Nº identificación en País de residencia
+783	Deducciones Autonómicas - Asturias - Por donación de fincas rústicas a favor del Principado de Asturias
+784	Deducciones Autonómicas - Asturias - Por adopción internacional de menores
+785	Deducciones Autonómicas - Asturias - Por partos múltiples o por dos o más adopciones
+786	Deducciones Autonómicas - Asturias - Para familias numerosas
+787	Deducciones Autonómicas - Asturias - Para familias monoparentales
+788	Deducciones Autonómicas - Asturias - Por acogimiento familiar de menores
+789	Deducciones Autonómicas - Asturias - Por gestión forestal sostenible
+790	Deducciones Autonómicas - Asturias - Otras deducciones
+791	Deducciones Autonómicas - Illes Balears - Por gastos adquisición libros de texto
+792	Deducciones Autonómicas - Illes Balears - Para contribuyentes edad igual o superior a 65 años
+793	Deducciones Autonómicas - Illes Balears - Para los declarantes con minusvalía física/psíquica o descendientes con esa condición
+794	Deducciones Autonómicas - Illes Balears - Por adopción de hijos
+795	Deducciones Autonómicas - Illes Balears - Por inversión en la adquisición de acciones o participaciones
+796	Deducciones Autonómicas - Illes Balears - Por gastos en primas de seguro individuales de salud
+797	Deducciones Autonómicas - Illes Balears - Otras deducciones
+798	Deducciones Autonómicas - Canarias - Por donaciones con finalidad ecológica
+799	Deducciones Autonómicas - Canarias - Por donaciones rehabilitación/conservación patrimonio histórico de Canarias
+800	Deducciones Autonómicas - Canarias - Por cantidades destinadas restauración/rehabilitación/reparación bienes inmuebles declarados de Interés Cultural
+801	Deducciones Autonómicas - Canarias - Por gastos de estudios
+802	Deducciones Autonómicas - Canarias - Por traslado residencia a otra isla para realizar actividad laboral cuenta ajena/actividad económica
+803	Deducciones Autonómicas Canarias Por donaciones en metálico a descendientes menores 35 años para adquisición/rehabilitación primera vivienda habitual / Deducciones Autonómicas - Canarias - Por donaciones en metálico a descendientes menores 
+804	Deducciones Autonómicas - Canarias - Por nacimiento o adopción de hijos
+805	Deducciones Autonómicas - Canarias - Por contribuyentes minusválidos y mayores de 65 años
+806	Deducciones Autonómicas - Canarias - Por gastos de guardería
+807	Deducciones Autonómicas - Canarias - Por familia numerosa
+808	Deducciones Autonómicas - Canarias - Por inversión en vivienda habitual
+809	Deducciones Autonómicas - Canarias - Por obras de adecuación vivienda habitual por razón discapacidad
+810	Deducciones Autonómicas - Canarias - Por alquiler de vivienda habitual - NIF arrendador
+811	Deducciones Autonómicas - Canarias - Por alquiler de vivienda habitual - Importe
+812	Deducciones Autonómicas - Canarias - Por alquiler de vivienda habitual - Si no tiene NIF Nº identificación en País de residencia
+813	Deducciones Autonómicas - Canarias - Por alquiler de vivienda habitual - Referencia catastral
+814	Deducciones Autonómicas - Canarias - Por alquiler de vivienda habitual - Si no tiene referencia catastral. 1 o cero
+815	Deducciones Autonómicas - Canarias - Por alquiler de vivienda habitual - Cantidades totales satisfechas al arrendador
+816	Deducciones Autonómicas - Canarias - Por contribuyentes desempleados
+817	Deducciones Autonómicas - Canarias - Por obras de rehabilitación o reforma en vivienda (pdte. deducción exceso base 2012)
+818	Deducciones Autonómicas - Canarias - Otras deducciones
+819	Deducciones Autonómicas - Cantabria - Por arrendamiento de vivienda habitual jóvenes, mayores y con discapacidad - NIF arrendador
+820	Deducciones Autonómicas - Cantabria - Por arrendamiento de vivienda habitual jóvenes, mayores y con discapacidad - Importe
+821	Deducciones Autonómicas - Cantabria - Por arrendamiento de vivienda habitual jóvenes, mayores y con discapacidad. Si no tiene NIF Nº identificación en País de residencia
+822	Deducciones Autonómicas - Cantabria - Por cuidado de familiares
+823	Deducciones Autonómicas - Cantabria - Por obras de mejora. Importe 2013 pendiente de aplicación
+824	Deducciones Autonómicas - Cantabria - Por obras mejora viviendas - NIF persona/entidad obras
+825	Deducciones Autonómicas - Cantabria - Por obras mejora viviendas - Importe deducción
+826	Deducciones Autonómicas - Cantabria - Por obras mejora viviendas - Deducción por obras generada 2014 a deducir en 2 años siguientes
+827	Deducciones Autonómicas - Cantabria - Por donativos a fundaciones
+828	Deducciones Autonómicas - Cantabria - Por acogimiento familiar de menores
+829	Deducciones Autonómicas - Cantabria - Por inversión adquisición acciones/participaciones sociales nuevas entidades o reciente creación
+830	Deducciones Autonómicas - Cantabria - Por gastos de enfermedad
+831	Deducciones Autonómicas - Cantabria - Otras deducciones
+832	Deducciones Autonómicas - Castilla-La Mancha - Para el fomento del autoempleo. Deducción 2012 pendiente de aplicación
+833	Deducciones Autonómicas - Castilla-La Mancha - Por nacimiento o adopción de hijos
+834	Deducciones Autonómicas - Castilla-La Mancha - Por discapacidad del contribuyente
+835	Deducciones Autonómicas - Castilla-La Mancha - Por discapacidad de ascendientes o descendientes
+836	Deducciones Autonómicas - Castilla-La Mancha - Para contribuyentes mayores de 75 años
+837	Deducciones Autonómicas - Castilla-La Mancha - Por el cuidado de ascendientes mayores de 75 años
+838	Deducciones Autonómicas - Castilla-La Mancha - Por cantidades para la Cooperación Internacional, lucha contra pobreza y exclusión social
+839	Deducciones Autonómicas - Castilla-La Mancha - Por familia numerosa
+840	Deducciones Autonómicas - Castilla-La Mancha - Por donaciones con finalidad en investigación y desarrollo
+841	Deducciones Autonómicas - Castilla-La Mancha - Por gastos en la adquisición de libros de texto y enseñanza de idiomas
+842	Deducciones Autonómicas - Castilla-La Mancha - Por acogimiento familiar no rumunerado de menores
+843	Deducciones Autonómicas - Castilla-La Mancha - Por acogimiento no remunerado de mayores de 65 años y/o discapacitados
+844	Deducciones Autonómicas - Castilla-La Mancha - Por arrendamiento de vivienda habitual por menores de 36 años. Nif del arrendador
+845	Deducciones Autonómicas Castilla La Mancha Por arrendamiento de vivienda habitual por menores de 36 años Importe (845)63 744 13 N Deducciones Autonómicas - Castilla-La Mancha - Por arrendamiento de vivienda habitual por menores de 36 años. 
+846	Deducciones Autonómicas - Castilla-La Mancha - Por inversión en adquisición participaciones sociales en Sociedades Cooperativas
+847	Deducciones Autonómicas - Castilla-La Mancha - Otras deducciones
+848	Deducciones Autonómicas - Castilla y León - Para contribuyentes afectados por discapacidad
+849	Deducciones Autonómicas - Castilla y León - Por adquisición de viviendas por jóvenes en núcleos rurales
+850	Deducciones Autonómicas - Castilla y León - Por cantidades donadas a fundaciones
+851	Deducciones Autonómicas - Castilla y León - Poro cantidades donadas para el fomento de la investigación, desarrollo e innovación
+852	Deducciones Autonómicas - Castilla y León - Por inversión en patrimonio histórico, cultural y natural
+853	Deducciones Autonómicas - Castilla y León - Por alquiler vivienda habitual contribuyentes menores de 36 años - Nif arrendador
+854	Deducciones Autonómicas - Castilla y León - Por alquiler vivienda habitual contribuyentes menores de 36 años - Importe
+855	Deducciones Autonómicas - Castilla y León - Por alquiler vivienda habitual menores de 36 años. Si no tiene NIF Nº identificación en País de residencia
+856	Deducciones Autonómicas - Castilla y León - Por inversión instalaciones medioambientales/adaptación a personas con discapacidad en vvda.habitual
+857	Deducciones Autonómicas - Castilla y León - Por adquisición de vivienda de nueva construcción para residencia habitual. Fecha visado proyecto
+858	Deducciones Autonómicas - Castilla y León - Por adquisición de vivienda de nueva construcción para residencia habitual. Importe
+859	Deducciones Autonómicas - Castilla y León - Deducción para el fomento de emprendimiento
+860	Deducciones Autonómicas - Castilla y León - Deducción para el fomento del autoempleo mujeres, jóvenes y autónomos abandono actividad por crisis. Importes pdtes. aplicación
+861	Deducciones Autonómicas - Castilla y León - Deducción para el fomento del autoempleo mujeres, jóvenes y autónomos abandono actividad por crisis. Importes pdtes. aplicación
+862	Deducciones Autonómicas - Castilla y León - Por familia numerosa, nacimiento o adopción, etc. Importes pdtes. aplicación
+863	Deducciones Autonómicas - Castilla y León - Por familia numerosa, nacimiento o adopción, etc. Importes pdtes. aplicación
+864	Deducciones Autonómicas - Castilla y León - Por familia numerosa
+865	Deducciones Autonómicas - Castilla y León - Por nacimiento o adopción de hijos
+866	Deducciones Autonómicas - Castilla y León - Por partos múltiples o adopciones simultáneas
+867	Deducciones Autonómicas - Castilla y León - Por partos múltiples o adopciones simultáneas en 2012 y/o 2013
+868	Deducciones Autonómicas - Castilla y León - Por cuidado de hijos menores - Nif persona empleada
+869	Deducciones Autonómicas - Castilla y León - Por cuidado de hijos menores
+870	Deducciones Autonómicas - Castilla y León - Por paternidad
+871	Deducciones Autonómicas - Castilla y León - Por gastos de adopción
+872	Deducciones Autonómicas - Castilla y León - Por cuota Seg.Social empleados del hogar - Nif persona empleada
+873	Deducciones Autonómicas - Castilla y León - Por cuota Seg.Social empleados del hogar - Importe
+874	Deducciones Autonómicas - Castilla y León - Importe total aplicado
+875	Deducciones Autonómicas - Castilla y León - Otras deducciones
+876	Deducciones Autonómicas - Castilla y León - Deducciones fomento autoempleo mujeres y jóvenes y autónomos - Pendiente de aplicación
+877	Deducciones Autonómicas - Castilla y León - Deducciones familia numerosa, nacimiento o adopción, etc - 2012 y 2013 Pendiente de aplicación
+878	Deducciones Autonómicas - Castilla y León - Deducciones familia numerosa, nacimiento o adopción, etc - 2014 Pendiente de aplicación
+879	Deducciones Autonómicas - Cataluña - Por nacimiento o adopción hijos
+880	Deducciones Autonómicas - Cataluña - Por donativos a entidades que fomentan el uso lengua catalana
+881	Deducciones Autonómicas - Cataluña - Por donativos a entidades que fomentan la investigación científica
+882	Deducciones Autonómicas - Cataluña - Por alquiler de vivienda habitual - NIF arrendador
+883	Deducciones Autonómicas - Cataluña - Por alquiler de vivienda habitual - Importe
+884	Deducciones Autonómicas - Cataluña - Por alquiler de vivienda habitual - Si no tiene NIF Nº identificación en País de residencia
+885	Deducciones Autonómicas - Cataluña - Por pago intereses préstamos estudios universitarios de master y doctorado
+886	Deducciones Autonómicas - Cataluña - Para los contribuyentes que queden viudos
+887	Deducciones Autonómicas - Cataluña - Por rehabilitación vivienda habitual
+888	Deducciones Autonómicas - Cataluña - Por donaciones en beneficio del medio ambiente
+889	Deducciones Autonómicas - Cataluña - Por inversión adquisición de acciones o participaciones sociales entidades nuevas o de creación reciente
+890	Deducciones Autonómicas - Cataluña - Por inversión en acciones de entidades que cotizan en empresas en expansión
+891	Deducciones Autonómicas - Cataluña - Otras deducciones
+892	Deducciones Autonómicas - Extremadura - Por adquisición vivienda habitual para jóvenes y víctimas del terrorismo
+893	Deducciones Autonómicas - Extremadura - Por trabajo dependiente
+894	Deducciones Autonómicas - Extremadura - Por cuidado de familiares con discapacidad
+895	Deducciones Autonómicas - Extremadura - Por acogimiento de menores
+896	Deducciones Autonómicas - Extremadura - Por partos múltiples
+897	Deducciones Autonómicas - Extremadura - Por compra de material escolar
+898	Deducciones Autonómicas - Extremadura - Por inversión en la adquisición de acciones o participaciones sociales
+899	Deducciones Autonómicas - Extremadura - Por gastos de guardería para hijos menores de 4 años
+900	Deducciones Autonómicas - Extremadura - Para contribuyentes viudos
+901	Deducciones Autonómicas - Extremadura - Otras deducciones
+902	Deducciones Autonómicas - Galicia - Por nacimiento o adopción hijos
+903	Deducciones Autonómicas - Galicia - Por familia numerosa
+904	Deducciones Autonómicas - Galicia - Por cuidado hijos menores
+905	Deducciones Autonómicas - Galicia - Por contribuyentes con discapacidad = > 65 años que precisan ayuda de terceras personas
+906	Deducciones Autonómicas - Galicia - Por gastos de nuevas tecnologías en hogares gallegos
+907	Deducciones Autonómicas - Galicia - Por alquiler de vivienda habitual - NIF arrendador
+908	Deducciones Autonómicas - Galicia - Por alquiler de vivienda habitual - Importe
+909	Deducciones Autonómicas - Galicia - Por alquiler vivienda habitual. Si no tiene NIF Nº identificación en País de residencia
+910	Deducciones Autonómicas - Galicia - Por acogimiento familiar de menores
+911	Deducciones Autonómicas - Galicia - Por creación nuevas empresas o ampliación actividad
+912	Deducciones Autonómicas - Galicia - Por inversión en acciones o participaciones sociales en entidades nuevas o de reciente creación y su financiación
+913	Deducciones Autonómicas - Galicia - Por inversión en acciones de entidades empresas en expansión Mercado Alternativo Bursátil
+914	Deducciones Autonómicas - Galicia - Otras deducciones
+915	Deducciones Autonómicas - Madrid - Por nacimiento o adopción de hijos
+916	Deducciones Autonómicas - Madrid - Por adopción internacional de niños
+917	Deducciones Autonómicas - Madrid - Por acogimiento familiar de menores
+918	Deducciones Autonómicas - Madrid - Por acogimiento no remunerado de mayores 65 años y/o con discapacidad
+919	Deducciones Autonómicas - Madrid - Por arrendamiento de vivienda habitual por menores de 35 años - NIF arrendador
+920	Deducciones Autonómicas - Madrid - Por arrendamiento de vivienda habitual por menores de 35 años - Importe
+921	Deducciones Autonómicas - Madrid - Por arrendamiento de vivienda habitual por menores de 35 años. Si no tiene NIF Nº identificación en País de residencia
+922	Deducciones Autonómicas - Madrid - Por gastos educativos
+923	Deducciones Autonómicas - Madrid - Para familias con dos o más descendientes e ingresos reducidos
+924	Deducciones Autonómicas - Madrid - Por inversión en adquisición de acciones y participaciones sociales de nuevas entidades
+925	Deducciones Autonómicas - Madrid - Para el fomento del autoempleo de jóvenes menores de 35 años
+926	Deducciones Autonómicas - Madrid - Por inversiones en entidades cotizadas en el Mercado Alternativo Bursátil
+927	Deducciones Autonómicas - Madrid - Otras deducciones
+928	Deducciones Autonómicas - Murcia - Por inversión vivienda habitual jóvenes edad igual/inferior 35 años (incluido rég. transitorio)
+929	Deducciones Autonómicas - Murcia - Por donativos para la protección del patrimonio histórico Región Murcia
+930	Deducciones Autonómicas - Murcia - Por gastos de guardería para hijos menores de 3 años
+931	Deducciones Autonómicas - Murcia - Por inversión en instalaciones de recursos energéticos renovables
+932	Deducciones Autonómicas - Murcia - Por inversiones en dispositivos domésticos de ahorro de agua
+933	Deducciones Autonómicas - Murcia - Por inversión en la adquisición de acciones y participaciones sociales
+934	Deducciones Autonómicas - Murcia - Por inversiones en entidades cotizadas Mercado Alternativo Bursátil
+935	Deducciones Autonómicas - Murcia - Otras deducciones
+936	Deducciones Autonómicas - La Rioja - Por nacimiento y adopción de segundo o ulterior hijo
+937	Deducciones Autonómicas - La Rioja - Por inversión adquisición/rehabilitación vivienda habitual para jóvenes
+938	Deducciones Autonómicas - La Rioja - Por adquisición/rehabilitación 2ª vivienda en el medio rural - Código municipio
+939	Deducciones Autonómicas - La Rioja - Por adquisición/rehabilitación 2ª vivienda en el medio rural - Importe
+940	Deducciones Autonómicas - La Rioja - Por inversión rehabilitación vivienda habitual
+941	Deducciones Autonómicas - La Rioja - Otras deducciones
+942	Deducciones Autonómicas - Comunitat Valenciana - Por nacimiento/adopción de hijos
+943	Deducciones Autonómicas - Comunitat Valenciana - Por nacimiento/adopción múltiples
+944	Deducciones Autonómicas - Comunitat Valenciana - Por nacimiento/adopción hijos con discapacidad
+945	Deducciones Autonómicas - Comunitat Valenciana - Por familia numerosa
+946	Deducciones Autonómicas - Comunitat Valenciana - Por custodia en guarderías y primer ciclo educación infantil hijos menores de 3 años
+947	Deducciones Autonómicas - Comunitat Valenciana - Por conciliación del trabajo con la vida familiar
+948	Deducciones Autonómicas - Comunitat Valenciana - Para contribuyentes con un grado de discapacidad igual o superior al 33 por 100, de edad igual o superior a 65 años
+949	Deducciones Autonómicas - Comunitat Valenciana - Por ascendientes > 75 años ó > 65 años que sean personas con discapacidad
+950	Deducciones Autonómicas Comunitat Valenciana Por realización de labores no remuneradas en el hogar (950)14 114 13 N Deducciones Autonómicas - Comunitat Valenciana - Por realización de labores no remuneradas en el hogar
+951	Deducciones Autonómicas - Comunitat Valenciana - Por primera adquisición vivienda habitual para contribuyentes edad igual o inferior 35 años
+952	Deducciones Autonómicas - Comunitat Valenciana - Por adquisición vivienda habitual por personas con discapacidad
+953	Deducciones Autonómicas - Comunitat Valenciana - Por cantidades adquisición/rehabilitación vivienda habitual, procedentes ayudas públicas
+954	Deducciones Autonómicas - Comunitat Valenciana - Por arrendamiento de vivienda habitual - NIF arrendador
+955	Deducciones Autonómicas - Comunitat Valenciana - Por arrendamiento de vivienda habitual - Importe
+956	Deducciones Autonómicas - Comunitat Valenciana - Por arrendamiento de vivienda habitual - Si no tiene NIF Nº identificación en País de residencia
+957	Deducciones Autonómicas - Comunitat Valenciana - Por arrendamiento vivienda actividades distinto municipio - NIF arrendador
+958	Deducciones Autonómicas - Comunitat Valenciana - Por arrendamiento vivienda actividades distinto municipio - Importe
+959	Deducciones Autonómicas - Comunitat Valenciana - Por cantidades inversiones fuentes energía renovables en vivienda habitual
+960	Deducciones Autonómicas - Comunitat Valenciana - Por donaciones con finalidad ecológica
+961	Deducciones Autonómicas - Comunitat Valenciana - Por donación de bienes integrantes Patrimonio Cultural Valenciano
+962	Deducciones Autonómicas Comunitat Valenciana Por cantidades donadas para la conservación y restauración de bienes (962)27 289 13 N Deducciones Autonómicas - Comunitat Valenciana - Por cantidades donadas para la conservación y restauración d
+963	Deducciones Autonómicas - Comunitat Valenciana - Por cantidades destinadas a la conservación y restauración de bienes
+964	Deducciones Autonómicas - Comunitat Valenciana - Por donaciones al fomento de la Lengua Valenciana
+965	Deducciones Autonómicas - Comunitat Valenciana - Por contribuyentes con dos o más descendientes
+966	Deducciones Autonómicas - Comunitat Valenciana - Por cantidades procedentes de ayudas públicas concedidas por la Generalitat
+967	Deducciones Autonómicas - Comunitat Valenciana - Por adquisición material escolar
+968	Deducciones Autonómicas - Comunitat Valenciana - Por obras de conservación y mejora en la vivienda habitual - NIF persona o entidad
+969	Deducciones Autonómicas - Comunitat Valenciana - Por obras de conservación y mejora en la vivienda habitual
+970	Deducciones Autonómicas - Comunitat Valenciana - Por arrendamiento vivienda actividades distinto municipio - Si no tiene NIF Nº identificación en País de residencia
+971	Deducciones Autonómicas - Comunitat Valenciana - Otras deducciones
+972	Deducciones Autonómicas - Castilla-La Mancha - Por arrendamiento de vivienda habitual por menores de 36 años. Si no tiene NIF Nº identificación en País de residencia

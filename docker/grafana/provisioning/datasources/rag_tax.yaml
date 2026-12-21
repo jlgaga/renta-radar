@@ -1,0 +1,9 @@
+apiVersion: 1
+datasources:
+  - name: rag_tax
+    uid: rag_tax
+    type: frser-sqlite-datasource
+    isDefault: true
+    editable: false
+    jsonData:
+      path: /var/lib/rag_tax/metrics.db

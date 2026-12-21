@@ -1,0 +1,2205 @@
+0001	Contribuyente que obtiene los rendimientos
+0002	En el caso de los rendimientos derivados de la cesión de la explotación de los derechos de autor, si opta por imputar el anticipo a cuenta de los mismos a medida que vayan devengándose los derechos, marque una 'X'
+0003	Retribuciones dinerarias (incluidas las pensiones compensatorias y anualidades por alimentos no exentas). Importe íntegro
+0004	Valoración
+0005	Ingresos a cuenta
+0006	Ing. a cuenta repercutidos
+0007	Importe íntegro
+0008	Contribuciones empresariales a planes de pensiones, planes de previsión social empresarial y mutualidades de previsión social (excepto a seguros colectivos de dependencia). Importes imputados al contribuyente
+0009	Contribuciones empresariales a seguros colectivos de dependencia. Importes imputados al contribuyente y cantidades aportadas por la empresa que deriven de una decisión del trabajador
+0010	Aportaciones al patrimonio protegido de personas discapacitadas del que es titular el contribuyente. Importe computable
+0011	Reducciones (artículo 18, apartados 2 y 3, y disposiciones transitorias 11.ª, 12.ª y 25.ª de la Ley del Impuesto)
+0012	Total ingresos íntegros computables
+0013	Cotizaciones a la Seguridad Social o a mutualidades generales obligatorias de funcionarios, detracciones por derechos pasivos y cotizaciones a los colegios de huérfanos o entidades similares
+0014	Cuotas satisfechas a sindicatos
+0015	Cuotas satisfechas a colegios profesionales (si la colegiación es obligatoria y con un máximo de 500 euros anuales)
+0016	Gastos de defensa jurídica derivados directamente de litigios con el empleador (máximo: 300 euros anuales)
+0017	Rendimiento neto previo
+0018	Suma de rendimientos netos previos
+0019	Otros gastos deducibles
+0020	Incremento para contribuyentes desempleados que acepten un puesto de trabajo que exija el traslado de su residencia a un nuevo municipio
+0021	Incremento para trabajadores activos que sean personas con discapacidad
+0022	Rendimiento neto
+0023	Cuantía aplicable con carácter general
+0024	Cantidades aportadas por la empresa a planes de pensiones, planes de previsión social empresarial y mutualidades de previsión social (excepto a seguros colectivos de dependencia), que derive de una decisión del trabajador
+0025	Rendimiento neto reducido
+0026	Contribuyente que obtiene los rendimientos
+0027	Intereses de cuentas, depósitos y de activos financieros en general
+0028	Intereses de activos financieros con derecho a la bonificación prevista en la disposición transitoria 6ª de la Ley del Impuesto sobre Sociedades
+0029	Dividendos y demás rendimientos por la participación en fondos propios de entidades
+0030	Rendimientos procedentes de la transmisión o amortización de Letras del Tesoro
+0031	Rendimientos procedentes de la transmisión, amortización o reembolso de otros activos financieros
+0032	Rendimientos procedentes de contratos de seguro de vida o invalidez y de operaciones de capitalización
+0033	Rendimientos procedentes de rentas que tengan por causa la imposición de capitales y otros rendimientos del capital mobiliario a integrar en la base imponible del ahorro
+0034	Rendimientos de capital mobiliario derivados de valores de deuda subordinada o de participaciones preferentes
+0035	Rendimientos procedentes de seguros de vida, depósitos y contratos financieros que instrumenten Planes de Ahorro a largo plazo
+0036	Total Ingresos íntegros
+0037	Gastos fiscalmente deducibles: gastos de administración y depósito de valores negociables, exclusivamente
+0038	Rendimiento neto
+0039	Reducción aplicable a rendimientos derivados de determinados contratos de seguro (disposición transitoria 4.ª de la Ley del Impuesto)
+0040	Rendimiento neto reducido
+0041	Suma de rendimientos reducidos del capital mobiliario a integrar en la base imponible del ahorro
+0042	Contribuyente a quien corresponde
+0043	Importe total acumulado del capital diferido percibido en 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2023 y 2024 a cuyo rendimiento se aplicó la DT 4.ª
+0044	Importe total de los capitales diferidos correspondientes a seguros de vida percibidos en 2024 a cuyo rendimiento se aplica la DT4.ª
+0045	Contribuyente que obtiene los rendimientos
+0046	Rendimientos procedentes del arrendamiento de bienes muebles, negocios o minas o de subarrendamientos
+0047	Rendimientos procedentes de la prestación de asistencia técnica, salvo en el ámbito de una actividad económica
+0048	Rendimientos procedentes de la propiedad intelectual cuando el contribuyente no sea el autor
+0049	En el caso de los rendimientos derivados de la cesión de la explotación de los derechos de autor, si opta por imputar el anticipo a cuenta de los mismos a medida que vayan devengándose los derechos, consigne una "X"
+0050	Rendimientos procedentes de la propiedad industrial que no se encuentre afecta a una actividad económica
+0051	Otros rendimientos del capital mobiliario a integrar en la base imponible general
+0052	Total ingresos íntegros
+0053	Gastos fiscalmente deducibles
+0054	Rendimiento neto
+0055	Reducciones de rendimientos generados en más de 2 años u obtenidos de forma notoriamente irregular (artículo 26.2 y DT 25ª de la Ley del Impuesto)
+0056	Rendimiento neto reducido
+0057	Reducción de rendimientos acogidos al régimen fiscal del acontecimiento "XXXVII Copa América Barcelona" (Disposición final trigésima sexta de la Ley 31/2022 de PGE-2023)
+0058	Reducción por rendimientos de actividades artísticas obtenidos de manera excepcional (disposición adicional sexagésima de la Ley del Impuesto)
+0060	Suma de rendimientos reducidos del capital mobiliario a integrar en la base imponible general
+0062	Contribuyente titular
+0063	Propiedad (%)
+0064	Usufructo (%)
+0065	Situación (clave)
+0066	Referencia Catastral
+0067	Urbana
+0068	Rústica
+0069	Dirección
+0070	Vivienda habitual en 2025
+0071	Vivienda en la que, en los casos de separación o divorcio, residen los hijos y/o el excónyuge
+0072	Inmueble afecto a actividades económicas
+0073	A disposición de sus titulares
+0074	Arrendamiento como inmueble accesorio
+0075	Arrendamiento
+0076	Número de días en que el inmueble ha sido su vivienda habitual en 2025
+0077	NIF del excónyuge
+0078	Marque una "X" si en la casilla [0077] ha consignado un NIF de otro país
+0079	Número de días en que la vivienda ha tenido este uso
+0080	Número de días en que ha tenido este uso: Bien inmueble afecto a actividades económicas
+0081	Contribuyente que realiza la actividad económica: Bien inmueble afecto a actividades económicas
+0082	Bien inmueble objeto de arrendamiento de negocio
+0083	Valor catastral
+0084	Indique si el valor catastral ha sido revisado, modificado o determinado mediante un procedimiento de valoración colectiva de carácter general que haya entrado en vigor en el ejercicio o en los últimos diez años anteriores (Si/No)
+0085	Número de días a disposición del contribuyente
+0086	En el caso excepcional de que el inmueble esté, en los mismos días, parte a disposición del contribuyente y parte destinado a otros usos, marque una "X"
+0087	Indique el porcentaje (%) del inmueble a disposición del contribuyente
+0088	Número de días
+0089	Renta inmobiliaria imputada
+0090	Referencia catastral del inmueble principal al que está vinculado
+0091	Nif del arrendatario 1
+0092	Marque una "X" si en la casilla [0091] ha consignado un NIF de otro país
+0093	Fecha del contrato
+0094	Nif del arrendatario 2
+0095	Marque una "X" si en la casilla [0094] ha consignado un NIF de otro país
+0097	Nif del arrendatario 3
+0098	Marque una "X" si en la casilla [0097] ha consignado un NIF de otro país
+0100	Marque con una "X" si el arrendamiento tiene derecho a reducción(artículo 23.2 de la Ley del Impuesto)
+0101	Número de días en que el inmueble ha estado arrendado
+0102	Ingresos íntegros computables
+0103	Importe pendiente de deducir de los ejercicios 2021, 2022, 2023 y 2024 (Cumplimente el anexo C.1)
+0104	Importe que se aplica en esta declaración
+0105	Intereses de los capitales invertidos en la adquisición o mejora del inmueble y demás gastos de financiación en 2025
+0106	Gastos de reparación y conservación correspondientes al ejercicio 2025 (Desglose en el anexo D, cumplimentación voluntaria)
+0107	Intereses y gastos de reparación y conservación de 2025 que se aplica en esta declaración
+0108	Importe de 2025 pendiente de deducir en los 4 años siguientes (Cumplimente el anexo C.1)
+0109	Gastos de comunidad
+0110	Gastos de formalización del contrato (Desglose en el anexo D, cumplimentación voluntaria)
+0111	Gastos de defensa jurídica (Desglose en el anexo D, cumplimentación voluntaria)
+0112	Otras cantidades devengadas por terceros por servicios personales (Desglose en el anexo D, cumplimentación voluntaria)
+0113	Servicios y suministros (electricidad, agua, internet, gas...)
+0114	Primas de contratos de seguro
+0115	Tributos, recargos y tasas
+0116	Saldos de dudoso cobro
+0117	Amortización de bienes muebles
+0118	Onerosa (compraventa, permuta, etc.)
+0119	Lucrativa (herencia, legado, donación, etc.)
+0120	Fecha de adquisición del inmueble (día, mes y año)
+0121	Fecha de transmisión, en su caso, en el ejercicio 2025, del inmueble (día, mes y año)
+0122	Número de días en que el inmueble ha estado arrendado
+0123	Valor catastral
+0124	Valor catastral de la construcción
+0125	(Valor catastral de la construcción/valor catastral) x 100
+0126	Importe de adquisición
+0127	Gastos y tributos inherentes a la adquisición
+0128	Importe de las mejoras realizadas en años anteriores
+0129	Importe de las mejoras realizadas en 2025 (Desglose en el anexo D, cumplimentación voluntaria)
+0130	Base de la amortización
+0131	Amortización del inmueble y la mejora
+0132	Amortización en casos especiales
+0133	Onerosa (compraventa, permuta, etc.)
+0134	Lucrativa (herencia, legado, donación, etc.)
+0135	Fecha de adquisición del inmueble (día, mes y año)
+0136	Fecha de transmisión, en su caso, en el ejercicio 2025, del inmueble (día, mes y año)
+0137	Número de días en que el inmueble accesorio ha estado arrendado
+0138	Valor catastral
+0139	Valor catastral de la construcción
+0140	(Valor catastral de la construcción/valor catastral) x 100
+0141	Importe de adquisición
+0142	Gastos y tributos inherentes a la adquisición
+0143	Importe de las mejoras realizadas en años anteriores en el inmueble accesorio
+0144	Importe de las mejoras realizadas en 2025 en el inmueble accesorio (Desglose en el anexo D, cumplimentación voluntaria)
+0145	Base de la amortización
+0146	Amortización del inmueble accesorio y de las mejoras efectuadas en el inmueble accesorio
+0147	Amortización en casos especiales
+0148	Otros gastos fiscalmente deducibles
+0149	Rendimiento neto
+0150	Reducción por arrendamiento de inmuebles destinados a vivienda (artículo 23.2 de la Ley del Impuesto)
+0151	Reducción por rendimientos generados en más de 2 años u obtenidos de forma notoriamente irregular (artículo 23.3 y DT 25.ª de la Ley del Impuesto)
+0152	Rendimiento mínimo computable en caso de parentesco (artículo 24 de la Ley del Impuesto)
+0153	Retenciones e ingresos a cuenta
+0154	Rendimiento neto reducido del capital inmobiliario: la cantidad mayor de y [0152]
+0155	Suma de rentas inmobiliarias imputadas
+0156	Suma de rendimientos netos reducidos del capital inmobiliario
+0157	Producción de mejillón en batea: Ingresos íntegros
+0158	Índice
+0159	Rendimiento base producto
+0160	9. Índice corrector de producción de mejillón en batea
+0161	Régimen estimación directa normal
+0162	Régimen estimación directa simplificada
+0163	Agrícola, ganadera y forestal
+0164	Resto
+0165	Contribuyente que realiza la/s actividad/es
+0166	Tipo de actividad/es realizada/s: clave indicativa
+0167	Grupo o epígrafe I.A.E. (de la actividad principal en caso de realizar varias actividades del mismo tipo)
+0168	Modalidad aplicable del método de estimación directa (consigne N:normal S:simplificada)
+0169	Si para la imputación temporal de los rendimientos opta por la aplicación del criterio de cobros y pagos, consigne una "X"
+0170	En el caso de los rendimientos derivados de la cesión de la explotación de los derechos de autor, si opta por imputar el anticipo a cuenta de los mismos a medida que vayan devengándose los derechos, consigne una "X"
+0171	Ingresos de explotación
+0172	Ingresos financieros derivados del aplazamiento o fraccionamiento de operaciones realizadas en desarrollo de la actividad
+0173	Ingresos por subvenciones corrientes
+0174	Imputación de ingresos por subvenciones de capital
+0175	Autoconsumo de bienes y servicios
+0176	IVA devengado (por ejemplo, recargo de equivalencia y/o compensación de agricultura, ganadería y pesca)
+0177	Variación de existencias (incremento de existencias finales)
+0178	Otros ingresos
+0179	Transmisión elementos patrimoniales que hayan gozado libertad amortización: exceso amortización deducida respecto amortización deducible (DA trigésima Ley Impuesto)
+0180	Total ingresos computables
+0181	Compra de existencias
+0182	Variación de existencias (disminución de existencias finales)
+0183	Otros consumos de explotación
+0184	Sueldos y salarios
+0185	Seguridad Social a cargo de la empresa
+0186	Seguridad Social del titular de la actividad
+0187	Indemnizaciones
+0188	Dietas y asignaciones de viajes del personal empleado
+0189	Aportaciones a sistemas de previsión social imputadas al personal empleado
+0190	Otros gastos de personal
+0191	Gastos de manutención del contribuyente (artículo 30.2.5ª.c de la Ley del Impuesto)
+0192	Arrendamientos y cánones
+0193	Reparaciones y conservación
+0194	Suministros (electricidad, agua, gas, telefonía e internet)
+0195	Aportaciones a mutualidades alternativas del titular de la actividad
+0196	Regularización cuotas RETA (si resulta una cantidad a ingresar)
+0197	Regularización cuotas RETA (si resulta una cantidad a devolver). En el caso excepcional de que el importe a devolver supere el importe de las cuotas satisfechas a la Seguridad Social, el exceso se consignará en la casilla [0178]
+0198	Otros suministros
+0199	Servicios de profesionales independientes
+0200	Primas de seguros
+0201	Por residencia habitual en zonas rurales
+0202	Otros servicios exteriores
+0203	Gastos financieros
+0204	Por adquisición o rehabilitación de la vivienda habitual en zonas rurales
+0205	IVA soportado (por ejemplo, recargo de equivalencia y/o compensación de agricultura, ganadería y pesca)
+0206	Otros tributos fiscalmente deducibles
+0207	Por traslado de vivienda habitual
+0208	Dotaciones del ejercicio para amortización de inmovilizado material
+0209	Por familia monoparental
+0210	NIF de la guarderia o centro de educación infantil autorizado
+0211	Por gastos de guardería
+0212	Por arrendamiento de vivienda habitual vinculado a determinadas operaciones de dación en pago
+0213	Por arrendamiento de vivienda habitual por familias numerosas
+0214	Pérdidas por insolvencias de deudores
+0215	Incentivos al mecenazgo. Convenios de colaboración en actividades de interés general
+0216	Incentivos al mecenazgo. Gastos en actividades de interés general
+0217	Otros conceptos fiscalmente deducibles (excepto provisiones)
+0218	Suma
+0219	Provisiones fiscalmente deducibles
+0220	Total gastos deducibles
+0221	Diferencia
+0222	Conjunto de provisiones deducibles y gastos de difícil justificación
+0223	Total gastos deducibles
+0224	Rendimiento neto
+0225	Reducciones de rendimientos generados en más de 2 años u obtenidos de forma notoriamente irregular (artículo 32.1 y DT 25ª de la Ley del Impuesto)
+0226	Rendimiento neto reducido
+0227	Dotaciones del ejercicio para amortización del inmovilizado inmaterial
+0228	Por arrendamiento de vivienda habitual por familias monoparentales
+0229	Por arrendamiento de vivienda habitual por personas con discapacidad
+0230	Por adquisición y rehabilitación de viviendas en los proyectos de aldeas modelo
+0231	Suma de rendimientos netos reducidos de las actividades económicas en estimación directa
+0232	Reducción por el ejercicio de determinadas actividades económicas (artículo 32.2.1º de la Ley del Impuesto)
+0233	Reducción por el ejercicio de determinadas actividades económicas (artículo 32.2.3º de la Ley del Impuesto)
+0234	Reducción por inicio de una actividad económica (artículo 32.3 de la Ley del Impuesto)
+0235	Rendimiento neto reducido total de las actividades económicas en estimación directa
+0236	Reducción de rendimientos acogidos al régimen fiscal del acontecimiento "XXXVII Copa América Barcelona" (Disposición final trigésima sexta de la Ley 31/2022 de PGE-2023)
+0237	Reducción por rendimientos de actividades artísticas obtenidos de manera excepcional (disposición adicional sexagésima de la Ley del Impuesto)
+0238	Reintegro de subvenciones
+0239	Reintegro de subvenciones (se incluirá el importe de la subvención declarada por la aplicación de los índices)
+0240	NIF del cónyuge
+0241	Nombre
+0242	Fecha de inicio de la discapacidad
+0243	Fecha de fin de la discapacidad
+0244	Marque con una "X" si otro contribuyente tiene derecho respecto del cónyuge con discapacidad, a la deducción por descendiente o ascendiente con discapacidad a cargo
+0245	Si el matrimonio ha estado vigente durante todo el año 2025, marque esta casilla
+0246	Primer mes en que estuvo vigente el matrimonio en 2025
+0247	Último mes completo de 2025 en que estuvo vigente el matrimonio
+0248	Importe de la deducción
+0249	Importe del abono anticipado de la deducción correspondiente a 2025
+0250	Por donaciones para la promoción y estímulo de las actividades de fomento de mecenazgo
+0251	Por donaciones para la investigación, conservación, restauración, rehabilitación, consolidación, difusión, exposición y adquisición de bienes de interés cultural del Patrimonio Histórico de La Rioja
+0252	Por donaciones a empresas culturales
+0253	Por donación de bienes culturales por sus autores o creadores y sus herederos
+0254	Por cantidades destinadas a investigación, conservación, restauración, rehabilitación o consolidación de bienes que formen parte del patrimonio histórico de La Rioja
+0255	Por adquisición de vehículos eléctricos nuevos
+0256	Contribuyente a quien corresponden las imputaciones
+0257	Nº de identificación fiscal (NIF) de la entidad
+0258	Criterio de imputación temporal. Clave
+0259	Base imponible imputada
+0260	Deducciones por inversión empresarial (bases imputadas)
+0261	Deducciones por creación de empleo (importe deducible imputado)
+0262	Deducción por rentas obtenidas en Ceuta o Melilla (base imputada)
+0263	Deducción por doble imposición internacional (base imputada)
+0264	Retenciones e ingresos a cuenta imputados
+0265	Suma de bases imponibles imputadas
+0266	Ayudas públicas a los titulares de bienes integrantes del Patrimonio Histórico Español destinadas a su conservación o rehabilitación. Importe imputable a 2025 (cumplimente el Anexo C.1)
+0267	Contribuyente que debe efectuar la imputación
+0268	Denominación de la entidad no residente participada
+0269	Importe de la imputación
+0270	Suma de imputaciones de rentas en el régimen de transparencia fiscal internacional
+0271	Contribuyente que debe efectuar la imputación como consecuencia de la cesión del derecho de imagen
+0272	Persona o entidad primera cesionaria de los derechos de imagen: NIF (si es residente en territorio español) o denominación
+0273	Persona o entidad con la que el contribuyente mantiene la relación laboral: NIF (si es residente en territorio español) o denominación
+0274	Cantidad a imputar
+0275	Suma de imputaciones de rentas por la cesión de derechos de imagen
+0276	Contribuyente que debe efectuar la imputación
+0277	Denominación de la Institución de Inversión Colectiva
+0278	Importe de la imputación
+0279	Ayudas públicas para la primera instalación de jóvenes agricultores previstas en el Marco Nacional de Desarrollo Rural destinadas a la adquisición de una participación en el capital de empresas agrícolas. Importe imputable a 2025 (cumplimen
+0280	Suma de imputaciones de rentas por la participación en instituciones de inversión Colectiva constituidas en paraisos fiscales
+0281	Contribuyente que obtiene los premios
+0282	En metálico
+0283	Valoración
+0284	Ingresos a cuenta
+0285	Ingr. a cuenta repercutidos
+0286	Importe computable
+0287	Pérdidas patrimoniales derivadas de estos juegos
+0288	Suma de ganancias patrimoniales derivadas de estos juegos
+0289	Suma de pérdidas patrimoniales derivadas de estos juegos
+0290	Suma de ganancias patrimoniales netas derivadas de estos juegos
+0291	Contribuyente que obtiene los premios
+0292	En metálico
+0293	Valoración
+0294	Ingresos a cuenta
+0295	Ingr. a cuenta repercutidos
+0296	Importe computable
+0297	Suma de ganancias patrimoniales derivadas de premios
+0298	Contribuyente que obtiene otras ganancias y pérdidas patrimoniales que no derivan de la transmisión de elementos patrimoniales
+0299	Subvenciones para la adquisición de viviendas de protección oficial o de precio tasado. Importe imputable a 2025 (cumplimente el Anexo C.1)
+0300	Otras subvenciones o ayudas destinadas a la adquisición o rehabilitación de la vivienda habitual o a la reparación de defectos estructurales en la misma. Importe imputable a 2025 (cumplimente el Anexo C.1)
+0301	Demás ganancias patrimoniales derivadas de ayudas públicas
+0302	Ganancias patrimoniales obtenidas por los vecinos en 2025 como consecuencia de aprovechamientos forestales en montes públicos
+0303	Ayudas públicas al alquiler
+0304	Otras ganancias y/o pérdidas patrimoniales imputables a 2025: Importe ganancias
+0305	Importe pérdidas
+0306	Suma de otras ganancias que no derivan de la transmisión de elementos patrimoniales
+0307	Suma de otras pérdidas que no derivan de la transmisión de elementos patrimoniales
+0308	Contribuyente a quien corresponde
+0309	Valor total acumulado de transmisión sobre el que se ha aplicado DT 9.ª en el ejercicio 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022 y 2023
+0310	Contribuyente titular de las acciones o participaciones
+0311	NIF de la sociedad o fondo de inversión
+0312	Importe global de las transmisiones efectuadas en 2025
+0313	Valor de transmisión destinado a constituir una renta vitalicia
+0314	Valor de transmisión al que resulta aplicable la DT 9.ª
+0315	Importe global de las adquisiciones
+0316	Ganancias patrimoniales
+0317	Ganancias exentas por reinversión de rentas vitalicias
+0318	Parte de las ganancias patrimoniales susceptibles de reducción (DT 9.ª de la Ley del Impuesto)
+0319	Reducción aplicable (DT 9.ª)
+0320	Ganancias patrimoniales reducidas no exentas
+0321	Pérdidas patrimoniales
+0322	Pérdidas patrimoniales imputables a 2025
+0323	Bono Cultural Joven
+0324	Suma de ganancias patrimoniales derivadas de transmisiones o reembolsos de acciones o participaciones de instituciones de inversión colectiva o SOCIMI
+0325	Suma de pérdidas patrimoniales derivadas de transmisiones o reembolsos de acciones o participaciones de instituciones de inversión colectiva o SOCIMI
+0326	Contribuyente titular de los valores transmitidos
+0327	Denominación de los valores transmitidos (entidad emisora)
+0328	Importe global de las transmisiones efectuadas en 2025
+0329	Valor de transmisión destinado a constituir una renta vitalicia
+0330	Valor de transmisión al que resulta aplicable la DT 9.ª
+0331	Valor de adquisición global de los valores transmitidos
+0332	Ganancias patrimoniales
+0333	Ganancias exentas por reinversión en rentas vitalicias
+0334	Parte de las ganancias patrimoniales susceptibles de reducción (DT 9.ª)
+0335	Reducción aplicable (DT 9.ª)
+0336	Ganancias patrimoniales reducidas no exentas
+0337	Pérdidas patrimoniales. Importe obtenido
+0338	Pérdidas patrimoniales. Importe computable
+0339	Suma de ganancias patrimoniales derivadas de transmisiones de acciones negociadas
+0340	Suma de pérdidas patrimoniales derivadas de transmisiones de acciones negociadas
+0341	Contribuyente titular de los derechos de suscripción transmitidos
+0342	Denominación de los derechos de suscripción transmitidos (entidad emisora)
+0343	Importe global de las transmisiones efectuadas en 2025
+0344	Valor de transmisión destinado a constituir una renta vitalicia
+0345	Valor de transmisión al que resulta aplicable la DT 9.ª
+0346	Valor de adquisición global de los valores transmitidos
+0347	Ganancias patrimoniales
+0348	Ganancias exentas por reinversión en rentas vitalicias
+0349	Parte de las ganancias patrimoniales susceptibles de reducción (DT 9.ª)
+0350	Reducción aplicable (DT 9.ª)
+0351	Ganancias patrimoniales reducidas no exentas
+0352	Pérdidas patrimoniales. Importe obtenido
+0353	Pérdidas patrimoniales. Importe computable
+0354	Suma de ganancias patrimoniales derivadas de transmisiones de derechos de suscripción
+0355	Suma de pérdidas patrimoniales derivadas de transmisiones de derechos de suscripción
+0356	Ayuda de 200 euros para personas físicas de bajo nivel de ingresos y patrimonio (sólo se cumplimentará cuando la ayuda se haya percibido en 2025)
+0357	Contribuyente titular
+0358	Nº total años de cobro pendiente
+0359	Último año de cobro
+0360	Valoración
+0361	Valoración
+0362	Bono Social Térmico
+0363	Año de imputación
+0364	Importe a percibir
+0365	Ganancia patrimonial pendiente de imputación
+0366	Pérdida patrimonial pendiente de imputación
+0367	Año de imputación
+0368	Importe a percibir
+0369	Ganancia patrimonial pendiente de imputación
+0370	Pérdida patrimonial pendiente de imputación
+0371	Año de imputación
+0372	Importe a percibir
+0373	Ganancia patrimonial pendiente de imputación
+0374	Pérdida patrimonial pendiente de imputación
+0375	Año de imputación
+0376	Importe a percibir
+0377	Ganancia patrimonial pendiente de imputación
+0378	Pérdida patrimonial pendiente de imputación
+0379	Resto importe a percibir
+0380	Resto ganancia patrimonial pendiente de imputación
+0381	Resto perdida patrimonial pendiente de imputación
+0382	Si no tiene NIF, marque con una "X"
+0383	Si los rendimientos íntegros del trabajo de este empleador en el ejercicio son superiores a 60.000 ?, marque con una "X"
+0384	Reducción por rendimientos de actividades artísticas obtenidos de manera excepcional (disposición adicional sexagésima de la Ley del Impuesto)
+0385	Suma de pérdidas patrimoniales derivadas de transmisiones de otros elementos patrimoniales
+0386	Suma de ganancias patrimoniales derivadas de transmisiones de otros elementos patrimoniales no afectos a actividades económicas
+0387	Suma de ganancias patrimoniales derivadas de transmisiones de otros elementos patrimoniales afectos a actividades económicas
+0388	Contribuyente que obtiene estas ganancias patrimoniales
+0389	Otras ganancias patrimoniales a integrar en la base imponible del ahorro
+0390	Suma de otras ganancias patrimoniales a integrar en la base imponible del ahorro
+0391	Contribuyente a quien corresponde la imputación
+0392	Importe de la ganancia patrimonial que procede imputar a 2025
+0393	Suma de las ganancias patrimoniales derivadas de transmisiones efectuadas en ejercicios anteriores imputables a 2025
+0394	Contribuyente a quien corresponde la imputación
+0395	Importe de la pérdida patrimonial que procede imputar a 2025
+0396	Suma de las pérdidas patrimoniales derivadas de transmisiones efectuadas en ejercicios anteriores imputables a 2025
+0397	NIF del empleador
+0398	Contribuyente a quien corresponde la imputación diferida
+0399	Importe de la ganancia patrimonial que procede imputar a 2025
+0400	Suma de imputación a 2025 de ganancias patrimoniales acogidas a diferimiento por reinversión
+0401	Si se trata de un contribuyente que ha transmitido intervivos las acciones o participaciones, marque esta casilla (sólo contribuyentes que hayan cambiado su residencia a otro Estado Miembro de la Unión Europea)
+0402	Contribuyente titular de los valores
+0403	NIF de la sociedad emisora o fondo de inversión
+0404	Valor de mercado de las acciones o participaciones
+0405	Valor de transmisión de las acciones o participaciones (sólo en caso de transmisión intervivos de los valores)
+0406	Valor al que resulta aplicable la DT 9.ª
+0407	Valor de adquisición de las acciones o participaciones
+0408	Ganancias patrimoniales
+0409	Parte de las ganancias patrimoniales susceptibles de reducción (DT 9.ª)
+0410	Reducción aplicable (DT 9.ª)
+0411	Ganancias patrimoniales reducidas
+0412	Suma de ganancias patrimoniales por cambio de residencia fuera del territorio español
+0413	Referencia catastral 4
+0414	Deducción por obtención de rendimientos del trabajo
+0416	Si los contribuyentes, socios de entidades no residentes en España, se han visto afectados en 2024 por operaciones de fusión, escisión o canje de valores reguladas en el Capítulo VII del Título VII de la Ley del Impuesto sobre Sociedades, m
+0417	Si los contribuyentes, socios de entidades no residentes en España, se hayan visto afectados en 2024 por operaciones de fusión, escisión o canje de valores realizadas por dichas entidades regulado en el Capítulo VII del Título VII de la Ley
+0418	Suma de ganancias patrimoniales
+0419	Suma de pérdidas patrimoniales
+0420	Si la diferencia es positiva / Saldo neto positivo de las ganancias y pérdidas patrimoniales imputables a 2025 a integrar en la base imponible general
+0421	Si la diferencia es negativa
+0422	Suma de ganancias patrimoniales
+0423	Suma de pérdidas patrimoniales
+0424	Si la diferencia es positiva / Saldo neto positivo de las ganancias y pérdidas patrimoniales imputables a 2025 a integrar en la base imponible del ahorro
+0425	Si la diferencia es negativa
+0426	Aportaciones del trabajador al plan de pensiones de empleo, mutualidad de previsión social o plan de previsión social empresarial, siempre que se hayan efectuado contribuciones empresariales
+0427	Contribuciones empresariales a sistemas de previsión social, excepto las realizadas a seguros colectivos de dependencia y las aportaciones de empresarios individuales a sistemas de previsión social
+0428	Aportaciones del ejercicio 2025
+0429	Saldo neto positivo del rendimiento del capital mobiliario imputable a 2025 a integrar en la base imponible del ahorro / Saldo neto positivo de los rendimientos del capital mobiliario imputables a 2025 a integrar en la base imponible del ah
+0430	Saldo neto negativo del rendimiento de capital mobiliario imputable a 2025 a integrar en la base imponible del ahorro
+0431	Saldos netos negativos de ganancias y pérdidas patrimoniales de 2021 a 2024 no derivadas de transmisiones, pendientes de compensación a 1 de enero de 2025, a integrar en la base imponible general (Cumplimente el anexo C.3)
+0432	Saldo neto de los rendimientos a integrar en la base imponible general y de las imputaciones de renta
+0433	Saldo neto negativo de las ganancias y pérdidas patrimoniales de 2025 a integrar en la base imponible general, con el límite del 25 por 100 del importe de la casilla [0432]
+0434	Resto de saldos netos negativos de las ganancias y pérdidas patrimoniales de 2021 a 2024 no derivadas de transmisiones, pendientes de compensación a 1 de enero de 2025, a integrar en la base imponible general, con el límite del 25 por 100 d
+0435	Base imponible general
+0436	Saldos netos negativos de rendimientos de capital mobiliario imputables a 2025, a integrar en la base del ahorro, con el límite del 25 por 100 de [0424]
+0437	Excesos pendientes de reducir procedentes de los ejercicios 2020 a 2024
+0438	Aportaciones efectuadas por la empresa que deriven de una decisión del trabajador
+0439	Saldos netos negativos de ganancias y pérdidas patrimoniales de 2021, pendientes de compensación a 1 de enero de 2025, a integrar en la base imponible del ahorro (Cumplimente el anexo C.3)
+0440	Saldos netos negativos de ganancias y pérdidas patrimoniales de 2022, pendientes de compensación a 1 de enero de 2025, a integrar en la base imponible del ahorro (Cumplimente el anexo C.3)
+0441	Saldos netos negativos de ganancias y pérdidas patrimoniales de 2023, pendientes de compensación a 1 de enero de 2025, a integrar en la base imponible del ahorro (Cumplimente el anexo C.3)
+0442	Saldos netos negativos de ganancias y pérdidas patrimoniales de 2024, pendientes de compensación a 1 de enero de 2025, a integrar en la base imponible del ahorro (Cumplimente el anexo C.3)
+0443	Resto de saldos netos negativos de rendimientos de capital mobiliario de 2021, pendientes de compensación a 1 de enero de 2025, a integrar en la base imponible del ahorro, con el límite del 25 por 100 de [0424] (Cumplimente el anexo C.3)
+0444	Resto de saldos netos negativos de rendimientos de capital mobiliario de 2022, pendientes de compensación a 1 de enero de 2025, a integrar en la base imponible del ahorro, con el límite del 25 por 100 de [0424] (Cumplimente el anexo C.3)
+0445	Resto de saldos netos negativos de rendimientos de capital mobiliario de 2023, pendientes de compensación a 1 de enero de 2025, a integrar en la base imponible del ahorro, con el límite del 25 por 100 de [0424] (Cumplimente el anexo C.3)
+0446	Saldos netos negativos de ganancias y pérdidas patrimoniales imputables a 2025, a integrar en la base imponible del ahorro, con el límite del 25 por 100 de [0429]
+0447	Resto de saldos netos negativos de rendimientos de capital mobiliario de 2024, pendientes de compensación a 1 de enero de 2025, a integrar en la base imponible del ahorro, con el límite del 25 por 100 de [0424] (Cumplimente el anexo C.3)
+0448	Resto de saldos netos negativos de ganancias y pérdidas patrimoniales de 2024, pendientes de compensación a 1 de enero de 2025, a integrar en la base imponible del ahorro, con el límite del 25 por 100 de [0429] (Cumplimente el anexo C.3)
+0449	Saldos netos negativos de rendimientos del capital mobiliario, de 2021, pendientes de compensación a 1 de enero de 2025, a integrar en la base imponible del ahorro (Cumplimente el anexo C.3)
+0450	Saldos netos negativos de rendimientos del capital mobiliario, de 2022, pendientes de compensación a 1 de enero de 2025, a integrar en la base imponible del ahorro (Cumplimente el anexo C.3)
+0451	Saldos netos negativos de rendimientos del capital mobiliario, de 2023, pendientes de compensación a 1 de enero de 2025, a integrar en la base imponible del ahorro (Cumplimente el anexo C.3)
+0452	Saldos netos negativos de rendimientos del capital mobiliario, de 2024, pendientes de compensación a 1 de enero de 2025, a integrar en la base imponible del ahorro (Cumplimente el anexo C.3)
+0453	Resto de saldos netos negativos de ganancias y pérdidas patrimoniales de 2021, pendientes de compensación a 1 de enero de 2025, a integrar en la base imponible del ahorro, con el límite del 25 por 100 de [0429] (Cumplimente el anexo C.3)
+0454	Resto de saldos netos negativos de ganancias y pérdidas patrimoniales de 2022, pendientes de compensación a 1 de enero de 2025, a integrar en la base imponible del ahorro, con el límite del 25 por 100 de [0429] (Cumplimente el anexo C.3)
+0455	Resto de saldos netos negativos de ganancias y pérdidas patrimoniales de 2023, pendientes de compensación a 1 de enero de 2025, a integrar en la base imponible del ahorro, con el límite del 25 por 100 de [0429] (Cumplimente el anexo C.3)
+0456	Hijo/Hija 1 : NIF/NIE
+0457	Hijo/Hija 1 : Si no tiene NIF o NIE, marque con una "X"
+0458	Hijo/Hija 2 : NIF/NIE
+0459	Hijo/Hija 2 : Si no tiene NIF o NIE, marque con una "X"
+0460	Base imponible del ahorro
+0461	Reducción para unidades familiares que opten por la tributación conjunta. Importe
+0462	Contribuyente que realiza, o a quien se imputan, las aportaciones y contribuciones
+0463	Aportaciones individuales y contribuciones empresariales (excepto los derivados de contribuciones empresariales a seguros colectivos de dependencia (Cumplimente el anexo C.3)
+0464	Excesos derivados de contribuciones empresariales a seguros colectivos de dependencia (Cumplimente el anexo C.3)
+0465	Aportaciones del trabajador, salvo las consignadas en [0438] y [0426]
+0466	Contribuciones a seguros colectivos de dependencia
+0467	Importes con derecho a reducción (Límite máximo artículo 52 de la Ley del Impuesto)
+0468	Total con derecho a reducción
+0469	Total con derecho a reducción
+0470	Contribuyente que realiza las aportaciones con derecho a reducción
+0471	N.º de identificación fiscal (NIF) de la persona con discapacidad partícipe, mutualista o asegurada
+0472	Excesos pendientes de reducir procedentes de los ejercicios 2020 a 2024 por aportaciones realizadas por la persona con discapacidad (cumplimente el anexo C.4)
+0473	Excesos pendientes de reducir procedentes de los ejercicios 2020 a 2024 por aportaciones realizadas a favor de parientes o tutelados con discapacidad (cumplimente el anexo C.4)
+0474	Aportaciones realizadas en 2025 por la propia persona con discapacidad
+0475	Aportaciones realizadas en 2025 por parientes o tutores a favor de la persona con discapacidad
+0476	Total con derecho a reducción
+0477	Contribuyente que realiza las aportaciones con derecho a reducción
+0478	Número de identificación fiscal (NIF) de la persona con discapacidad titular del patrimonio protegido
+0479	Excesos pendientes de reducir procedentes de los ejercicios 2021 a 2024 (cumplimente el anexo C.4)
+0480	Aportaciones realizadas en 2025 al patrimonio protegido de la persona con discapacidad
+0481	Total con derecho a reducción
+0482	Contribuyente que abona las pensiones o anualidades
+0483	N.º de identificación fiscal (NIF) de la persona que recibe cada pensión o anualidad
+0484	Marque una "X" si en la casilla [0483] ha consignado un NIF de otro País
+0485	Importe de la pensión o anualidad satisfecha en 2025 por decisión judicial
+0486	Total con derecho a reducción
+0487	Contribuyente que realiza las aportaciones con derecho a reducción
+0488	Excesos pendientes de reducir procedentes de los ejercicios 2020 a 2024 (Vea el anexo C.4)
+0489	Aportaciones y contribuciones realizadas en 2025 con derecho a reducción
+0490	Total con derecho a reducción
+0491	Por tributación conjunta. Importe de la casilla [0461] que se aplica
+0492	Por aportaciones y contribuciones a sistemas de previsión social (régimen general). Importe de la casilla [0468] que se aplica
+0493	Por aportaciones a sistemas de previsión social de los que es partícipe, mutualista o titular el cónyuge. Importe de la casilla [0469] que se aplica
+0494	Por aportaciones y contribuciones a sistemas de previsión social constituidos a favor de personas con discapacidad. Importe de la casilla [0476] que se aplica
+0495	Por aportaciones a patrimonios protegidos de personas con discapacidad. Importe de la casilla [0481] que se aplica
+0496	Por pensiones compensatorias y anualidades por alimentos. Importe de la casilla [0486] que se aplica
+0497	Por aportaciones a la mutualidad de previsión social de deportistas profesionales. Importe de la casilla [0490] que se aplica
+0499	Aportaciones de trabajadores por cuenta propia o autónomos, empresarios individuales o profesionales
+0500	Base liquidable general
+0501	Compensación : Bases liquidables generales negativas de 2021 a 2024 (cumplimente el anexo C.4)
+0502	Por dotaciones a la Reserva para Inversiones en las Illes Balears (D.A. septuagésima Ley 31/2022): Parte estatal
+0503	Por dotaciones a la Reserva para Inversiones en las Illes Balears (D.A. septuagésima Ley 31/2022): Parte autonómica
+0504	Incremento de la cuota líquida autonómica por pérdida del derecho a la deducción por nacimiento (reintegro del abono anticipado) regulada en el artículo 6 ter del Decreto legislativo 1/2014, de 6 de junio, por el que se aprueba el texto ref
+0505	Base liquidable general sometida a gravamen
+0506	Reducción por tributación conjunta. Remanente de la casilla [0461] que se aplica
+0507	Reducción por pensiones compensatorias y anualidades por alimentos. Remanente de la casilla [0486] que se aplica
+0508	Por rendimientos derivados de la venta de bienes corporales producidos en las Illes Balears (D.A. septuagésima Ley 31/2022): Parte estatal
+0509	Por rendimientos derivados de la venta de bienes corporales producidos en las Illes Balears (D.A. septuagésima Ley 31/2022): Parte autonómica
+0510	Base liquidable del ahorro
+0511	Parte estatal: Mínimo del contribuyente. Importe
+0512	Parte autonómica: Mínimo del contribuyente. Importe
+0513	Parte estatal: Mínimo por descendientes. Importe
+0514	Parte autonómica: Mínimo por descendientes. Importe
+0515	Parte estatal: Mínimo por ascendientes. Importe
+0516	Parte autonómica: Mínimo por ascendientes. Importe
+0517	Parte estatal: Mínimo por discapacidad. Importe
+0518	Parte autonómica: Mínimo por discapacidad. Importe
+0519	Parte estatal: Mínimo personal y familiar
+0520	Importe total incrementado o disminuido del mínimo personal y familiar a efectos del cálculo del gravamen autonómico
+0521	Importe del mínimo personal y familiar que forma parte de la base liquidable general a efectos del cálculo del gravamen estatal: la menor de las cantidades consignadas en las casillas [0505] y [0519]
+0522	Importe del mínimo personal y familiar que forma parte de la base liquidable del ahorro a efectos del cálculo del gravamen estatal: la menor de la diferencia y la casilla [0510]
+0523	Importe del mínimo personal y familiar que forma parte de la base liquidable general a efectos del cálculo del gravamen autonómico: la menor de las cantidades consignadas en las casillas [0505] y [0520]
+0524	Importe del mínimo personal y familiar que forma parte de la base liquidable del ahorro a efectos del cálculo del gravamen autonómico: la menor de la diferencia y la casilla [0510]
+0525	Correspondientes a la base liquidable general
+0526	Correspondientes a la base liquidable del ahorro
+0527	Importe de las anualidades por alimentos en favor de los hijos satisfechas por decisión judicial
+0528	Aplicación de la escala general y autonómica del Impuesto al importe de la casilla [0505]. Importes resultantes: Parte estatal
+0529	Aplicación de la escala general y autonómica del Impuesto al importe de la casilla [0505]. Importes resultantes: Parte autonómica
+0530	Aplicación de la escala general del Impuesto al importe de la casilla [0521]. Importe resultante: Parte estatal
+0531	Aplicación de la escala autonómica del Impuesto al importe de la casilla [0523]. Importe resultante: Parte autonómica
+0532	Cuotas correspondientes a la base liquidable general: ; : Parte estatal
+0533	Cuotas correspondientes a la base liquidable general: ; : Parte autonómica
+0534	Tipos medios de gravamen, base general: Parte estatal
+0535	Tipos medios de gravamen, base general: Parte autonómica
+0536	Aplicación de la escala general y autonómica del Impuesto al importe de la casilla [0510]. Importes resultantes: Parte estatal
+0537	Aplicación de la escala general y autonómica del Impuesto al importe de la casilla [0510]. Importes resultantes: Parte autonómica
+0538	Aplicación de la escala general del Impuesto al importe de la casilla [0522]. Importe resultante: Parte estatal
+0539	Aplicación de la escala autonómica del Impuesto al importe de la casilla [0524]. Importe resultante: Parte autonómica
+0540	Cuotas correspondientes a la base liquidable del ahorro: Parte estatal
+0541	Cuotas correspondientes a la base liquidable del ahorro: Parte autonómica
+0542	Tipos medios de gravamen, base del ahorro: Parte estatal
+0543	Tipos medios de gravamen, base del ahorro: Parte autonómica
+0544	Por residencia habitual y efectiva en la isla de La Palma (importe de estas casillas del anexo A.6): Parte estatal / Parte estatal: el 50 por 100 de [1847]
+0545	Cuota íntegra estatal: Parte estatal / Cuota íntegra estatal
+0546	Cuota íntegra autonómica: Parte autonómica / Cuota íntegra autonómica
+0547	Deducción por inversión en vivienda habitual (importes de estas casillas del anexo A.1): Parte estatal / Parte estatal
+0548	Deducción por inversión en vivienda habitual (importes de estas casillas del anexo A.1): Parte autonómica / Parte autonómica
+0549	Deducción por inversión en empresas de nueva o reciente creación (importe de esta casilla del anexo A.1): Parte estatal / Importe de la deducción: 50 por 100
+0550	Por inversiones o gastos de interés cultural (importes de estas casillas del anexo A.2): Parte estatal / Deducción por inversiones y gastos de interés cultural: Parte estatal: el 50 por 100 de [0726]
+0551	Por inversiones o gastos de interés cultural (importes de estas casillas del anexo A.2): Parte autonómica / Deducción por inversiones y gastos de interés cultural: Parte autonómica: el 50 por 100 de [0726]
+0552	Por donativos y otras aportaciones (importes de estas casillas del anexo A.1): Parte estatal / Deducciones por donativos y otras aportaciones: Parte estatal: el 50 por 100 de
+0553	Por donativos y otras aportaciones (importes de estas casillas del anexo A.1): Parte autonómica / Deducciones por donativos y otras aportaciones: Parte autonómica: el 50 por 100 de
+0554	Por incentivos y estímulos a la inversión empresarial (importe de estas casillas del anexo A.6): Parte estatal / Parte estatal: el 50 por 100 de [0845]
+0555	Por incentivos y estímulos a la inversión empresarial (importe de estas casillas del anexo A.6): Parte autonómica / Parte autonómica: el 50 por 100 de [0845]
+0556	Por dotaciones a la Reserva para Inversiones en Canarias (Ley 19/1994): Parte estatal
+0557	Por dotaciones a la Reserva para Inversiones en Canarias (Ley 19/1994): Parte autonómica
+0558	Por rendimientos derivados de la venta de bienes corporales producidos en Canarias (Ley 19/1994): Parte estatal
+0559	Por rendimientos derivados de la venta de bienes corporales producidos en Canarias (Ley 19/1994): Parte autonómica
+0560	Por rentas obtenidas en Ceuta o Melilla (importe de estas casillas del anexo A.2): Parte estatal / Deducción por rentas obtenidas en Ceuta o Melilla: Parte estatal: el 50 por 100 de [0727]
+0561	Por rentas obtenidas en Ceuta o Melilla (importe de estas casillas del anexo A.2): Parte autonómica / Deducción por rentas obtenidas en Ceuta o Melilla: Parte autonómica: el 50 por 100 de [0727]
+0562	Por alquiler de la vivienda habitual. Régimen transitorio (importe de estas casillas del anexo A.1): Parte estatal / Parte estatal: el 50 por 100 de [0721]
+0563	Por alquiler de la vivienda habitual. Régimen transitorio (importe de estas casillas del anexo A.1): Parte autonómica / Parte autonómica: el 50 por 100 de [0721]
+0564	Suma de deducciones autonómicas (importe de esta casilla del anexo B.1, B.2, B.3, B.4, B.5, B.6, B.7, B.8, B.9 o B.10 según corresponda): Parte autonómica / Total deducciones autonómicas
+0565	Deducción aplicable a las unidades familiares formadas por residentes fiscales en Estados miembros de la Unión Europea o del Espacio Economico Europeo (importes de esta casillas del anexo A.4): Parte estatal / Deducción por unidades familia
+0566	Deducción aplicable a las unidades familiares formadas por residentes fiscales en Estados miembros de la Unión Europea o del Espacio Economico Europeo (importes de esta casillas del anexo A.4): Parte autonómica / Deducción por unidades fami
+0567	Por obras de mejora de la eficiencia energética de viviendas (importe de estas casillas del anexo A.3): Parte estatal / Deducción por obras de mejora de la eficiencia energética de viviendas
+0568	Incremento de las cuotas líquidas por pérdida del derecho a la aplicación del incentivo fiscal regulado en el apartado c) del artículo 33.3 de la Ley del Impuesto : Parte estatal
+0569	Incremento de las cuotas líquidas por pérdida del derecho a la aplicación del incentivo fiscal regulado en el apartado c) del artículo 33.3 de la Ley del Impuesto : Parte autonómica
+0570	Cuota líquida estatal: Parte estatal / Cuota líquida estatal
+0571	Cuota líquida autonómica: Parte autonómica / Cuota líquida autonómica
+0572	Importe de las deducciones a las que se ha perdido el derecho en 2025: Parte estatal
+0573	Intereses de demora correspondientes a las deducciones anteriores: Parte estatal
+0574	Importe de las deducciones a las que se ha perdido el derecho en 2025. Parte estatal: Parte estatal
+0575	Si la regularización está motivada por haberse producido las circunstancias previstas en la D.A. 45ª.2.a) o en la D.A. 45ª.3 de la Ley del Impuesto, marque con una 'X' esta casilla: Parte estatal
+0576	Intereses de demora correspondientes a las deducciones anteriores: Parte estatal
+0577	Importe de las deducciones a las que se ha perdido el derecho en 2025. Parte autonómica: Parte autonómica
+0578	Intereses de demora correspondientes a las deducciones anteriores: Parte autonómica
+0579	Importe de las deducciones autonómicas a las que se ha perdido el derecho en 2025: Parte autonómica
+0580	Si la regularización está motivada por haberse producido las circunstancias previstas en la D.A. 45ª.2.a) o en la D.A. 45ª.3 de la Ley del Impuesto, marque con una 'X' esta casilla: Parte autonómica
+0581	Intereses de demora correspondientes a las deducciones anteriores: Parte autonómica
+0582	Intereses de demora correspondientes a la regularización anterior: Parte estatal
+0583	Intereses de demora correspondientes a la regularización anterior: Parte autonómica
+0584	Por residencia habitual y efectiva en la isla de La Palma (importe de estas casillas del anexo A.6): Parte autonómica / Parte autonómica: el 50 por 100 de [1847]
+0585	Cuota líquida estatal incrementada : Parte estatal
+0586	Cuota líquida autonómica incrementada : Parte autonómica
+0587	Cuota líquida incrementada total
+0588	Por doble imposición internacional, por razón de las rentas obtenidas y gravadas en el extranjero
+0589	Por doble imposición internacional en los supuestos de aplicación del régimen de transparencia fiscal internacional
+0590	Por doble imposición en los supuestos de aplicación del régimen de imputación de rentas derivadas de la cesión de derechos de imagen
+0591	Importe de las retenciones no practicadas efectivamente que, no obstante, tienen la consideración de deducibles de la cuota
+0592	Suma de retenciones e ingresos a cuenta atribuidos del capital mobiliario / Por atribución de retenciones de rendimientos del capital mobiliario
+0593	Suma de retenciones e ingresos a cuenta atribuidos del capital inmobiliario / Por atribución de retenciones de rendimientos del capital inmobiliario
+0594	Suma de retenciones e ingresos a cuenta atribuidos de actividades económicas / Por atribución de retenciones de rendimientos de actividades económicas
+0595	Cuota resultante de la autoliquidación
+0596	Por rendimientos del trabajo
+0597	Por rendimientos del capital mobiliario
+0598	Suma de retenciones e ingresos a cuenta / Por arrendamientos de inmuebles urbanos
+0599	Por rendimientos de actividades económicas
+0600	Suma de retenciones e ingresos a cuenta atribuidos de ganancias y pérdidas patrimoniales imputables a 2025 / Por atribución de retenciones de ganancias y pérdidas patrimoniales imputables a 2025
+0601	Suma de retenciones e ingresos a cuenta imputados / Imputados por agrupaciones de interés económico y UTEs
+0602	Ingresos a cuenta del artículo 92.8 de la Ley del Impuesto
+0603	Por ganancias patrimoniales, incluidos premios
+0604	Pagos fraccionados ingresados (actividades económicas)
+0605	Cuotas del Impuesto sobre la Renta de no Residentes (**)
+0606	Retenciones art. 11 de la Directiva 2003/48/CE, del Consejo devengadas con anterioridad al 1 de enero de 2019 (Austria, Luxemburgo, Suiza, Liechtenstein, San Marino, Mónaco y Andorra)
+0607	Por la adquisición de vehículos eléctricos «enchufables» y de pila de combustible (importe de esta casilla del anexo A.2): Parte estatal / 15 por 100
+0608	Por la instalación de puntos de recarga (importe de esta casilla del anexo A.2): Parte estatal / 15 por 100
+0609	Total pagos a cuenta
+0610	Cuota diferencial
+0611	Importe de la deducción
+0612	Importe del abono anticipado de la deducción correspondiente a 2025
+0613	Incremento por gastos en guarderias o centros de educación infantil autorizados
+0614	NIF del descendiente
+0615	Nombre
+0616	Fecha de inicio de la discapacidad
+0617	Fecha de fin de la discapacidad
+0618	Indique el número de personas con derecho al mínimo por descendientes
+0619	Indique si le han cedido el derecho a la deducción y en su caso el NIF del cedente/s
+0620	NIF del cedente
+0621	Indique si cede el derecho a la deducción y en su caso el NIF del beneficiario
+0622	NIF del beneficiario
+0623	Importe de la deducción
+0624	Importe del abono anticipado de la deducción correspondiente a 2025
+0625	NIF del ascendiente
+0626	Nombre
+0627	Fecha de inicio de la discapacidad
+0628	Fecha de fin de la discapacidad
+0629	Indique el número de personas con derecho al mínimo por ascendientes
+0630	Indique si le han cedido el derecho a la deducción y en su caso el NIF del cedente/s
+0631	NIF del cedente
+0632	NIF del cedente
+0633	NIF del cedente
+0634	Indique si cede el derecho a la deducción y en su caso el NIF del beneficiario
+0635	NIF del beneficiario
+0636	Importe de la deducción
+0637	Importe del abono anticipado de la deducción correspondiente a 2025
+0638	NIF del arrendador 1
+0639	Marque una "X" si en la casilla [0638] ha consignado un NIF de otro país
+0640	Cantidades satisfechas
+0641	NIF del arrendador 2
+0642	Marque una "X" si en la casilla [0641] ha consignado un NIF de otro país
+0643	Cantidades satisfechas
+0644	Importe total satisfecho
+0645	Cantidades satisfechas con derecho a deducción
+0646	Importe de la deducción autonómica por arrendamiento
+0647	Número de identificación del título de familia numerosa
+0648	Indique la categoría de familia numerosa (marque la casilla que corresponda): General
+0649	Indique la categoría de familia numerosa (marque la casilla que corresponda): Especial
+0650	Fecha de inicio del título de familia numerosa
+0651	Fecha de caducidad del título de familia numerosa
+0652	Indique el número de ascendientes que forman parte de la misma familia numerosa
+0653	Indique si le han cedido el derecho a la deducción y en su caso el NIF del cedente/s
+0654	NIF del cedente
+0655	NIF del cedente
+0656	NIF del cedente
+0657	Indique si cede el derecho a la deducción y en su caso el NIF del beneficiario
+0658	NIF del beneficiario
+0659	Si los hijos que formen parte de la familia numerosa exceden del número mínimo de hijos exigidos para ser familia numerosa de categoría general o especial, marque esta casilla
+0660	Importe de la deducción
+0661	Importe del abono anticipado de la deducción correspondiente a 2025
+0662	Importe de la deducción
+0663	Importe del abono anticipado de la deducción correspondiente a 2025
+0664	Importe del cobro anticipado a regularizar en caso de descendientes sin derecho al mínimo por descendientes
+0665	NIF del descendiente cuya deducción se regulariza
+0666	Importe del cobro anticipado a regularizar en caso de ascendientes sin derecho al mínimo por ascendientes
+0667	NIF del ascendiente cuya deducción se regulariza
+0669	Discrepancia de criterio administrativo (esta casilla se cumplimentará exclusivamente para aquellos supuestos de autoliquidación rectificativa, por discrepancia de criterio administrativo, que no deban incluirse en otras casillas)
+0670	Resultado de la declaración
+0671	Cuota líquida autonómica incrementada
+0672	50 por 100 del importe de las deducciones por doble imposición: 50% de
+0675	Importe del IRPF que corresponde a la Comunidad Autónoma de residencia del contribuyente
+0676	Resultado a ingresar como consecuencia de la tramitación de autoliquidaciones anteriores o liquidaciones administrativas correspondientes al ejercicio 2025
+0677	Devolución acordada por la Agencia Tributaria como consecuencia de la tramitación de autoliquidaciones anteriores o liquidaciones administrativas correspondientes al ejercicio 2025
+0683	Fecha de inicio de las obras
+0684	Fecha de finalización de las obras
+0685	Resultado
+0689	Para contribuyentes que trasladen su domicilio fiscal al Principado de Asturias por motivos laborales
+0690	Si la adquisición de la vivienda se ha producido después del 31-12-2012, por estar en construcción, indique la fecha de adquisición (fecha de la escritura de adquisición o de obra nueva)
+0691	Fecha de inicio de las obras
+0692	Fecha de finalización de las obras
+0693	Importe del resultado a ingresar de su declaración cuya suspensión se solicita
+0694	Importe del resultado a devolver de su declaración a cuyo cobro efectivo se renuncia
+0695	Resto a ingresar del resultado de su declaración: diferencia positiva o igual a cero / Resto del resultado de su declaración cuya devolución se solicita: diferencia negativa o igual a cero
+0698	Parte estatal: Importe de la deducción
+0699	Parte autonómica: Importe de la deducción
+0700	Resultado a ingresar o a devolver
+0701	Importe que, en su caso, pudiera resultar a devolver como consecuencia de la rectificación
+0702	Parte estatal: Importe de la deducción
+0703	Parte autonómica: Importe de la deducción
+0704	Parte estatal: Importe de la deducción
+0705	Parte autonómica: Importe de la deducción
+0706	"Barcelona Music Lab. El Futuro de la Música": Aplicado en esta declaración
+0707	"Bicentenario de la Policia Nacional": Aplicado en esta declaración
+0708	Fecha de adquisición de la vivienda por la que se practica la deducción
+0709	Número de identificación del préstamo hipotecario
+0710	Porcentaje del importe total del préstamo hipotecario que se ha destinado efectivamente a la adquisición de la vivienda habitual
+0711	NIF de la entidad 1 nueva o reciente creación
+0712	Importe de la inversión con derecho a deducción
+0713	NIF de la entidad 2 nueva o reciente creación
+0714	Importe de la inversión con derecho a deducción
+0715	NIF del arrendador 1
+0716	Marque una "X" si en la casilla [0715] ha consignado un NIF de otro país
+0717	NIF del arrendador 2
+0718	Marque una "X" si en la casilla [0717] ha consignado un NIF de otro país
+0719	Cantidades totales satisfechas al arrendador 1
+0720	Cantidades totales satisfechas al arrendador 2
+0721	Importe de la deducción
+0722	Importe de la deducción: Aportaciones a actividades prioritarias de mecenazgo con límite del 15% de la base liquidable
+0723	Importe de la deducción: Donativos a entidades reguladas en la Ley 49/2002 de 23 de diciembre
+0724	Importe de la deducción: Donativos a fundaciones y asociaciones de utilidad pública no comprendidas en la Ley 49/2002 de 23 de Diciembre
+0725	Importe de la deducción: Cuotas de afiliación y aportaciones a partidos políticos, federaciones, coaliciones o agrupaciones electorales
+0726	Importe de la deducción: 15 por 100
+0727	Importe total de la deducción por razón de las rentas obtenidas en Ceuta o en Melilla
+0728	Cuota/s líquida/s estatal y autonómica de los miembros de la unidad familiar contribuyentes por IRPF (casillas - de las autoliquidaciones de cada uno de ellos)
+0729	Cuotas del Impuesto sobre la Renta de no Residentes correspondientes a las rentas obtenidas en España en 2025 por el resto de miembros de la unidad familiar residentes en un Estado Miembro de la Unión Europea o del Espacio Económico Europeo
+0730	Cuota líquida total si todos los miembros de la unidad familiar hubiesen tributado conjuntamente
+0731	Diferencia (Cuando esta diferencia sea negativa el importe de la deducción será cero)
+0732	Deducción que corresponde al contribuyente (**)
+0733	Reserva para Inversiones en Canarias 2021(1): Importe de las dotaciones
+0734	Reserva para Inversiones en Canarias 2021(1): Año de la dotación
+0735	Reserva para Inversiones en Canarias 2022(2): Importe de las dotaciones
+0736	Reserva para Inversiones en Canarias 2022(2): Inversiones previstas en las letras A, B, B.bis y D (1.º) del art. 27.4 y D. A. 15ª (3.º y 6.º)
+0737	Reserva para Inversiones en Canarias 2022(2): Inversiones previstas en las letras C y D (2.º a 6.º) del art. 27.4 y D. A. 15ª (4.º)
+0738	Reserva para Inversiones en Canarias 2023: Importe de las dotaciones
+0739	Reserva para Inversiones en Canarias 2023: Inversiones previstas en las letras A, B, B.bis y D (1.º) del art. 27.4 y D. A. 15ª (3.º y 6.º)
+0740	Reserva para Inversiones en Canarias 2023: Inversiones previstas en las letras C y D (2.º a 6.º) del art. 27.4 y D. A. 15ª (4.º)
+0741	Reserva para Inversiones en Canarias 2023: Pendiente de materializar
+0742	Reserva para Inversiones en Canarias 2024: Importe de las dotaciones
+0743	Reserva para Inversiones en Canarias 2024: Inversiones previstas en las letras A, B, B.bis y D (1.º) del art. 27.4 y D. A. 15ª (3.º y 6.º)
+0744	Reserva para Inversiones en Canarias 2024: Inversiones previstas en las letras C y D (2.º a 6.º) del art. 27.4 y D. A. 15ª (4.º)
+0745	Reserva para Inversiones en Canarias 2024: Pendiente de materializar
+0746	Reserva para Inversiones en Canarias 2025: Importe de las dotaciones
+0747	Reserva para Inversiones en Canarias 2025: Inversiones previstas en las letras A, B, B.bis y D (1.º) del art. 27.4 y D. A. 15ª (3.º y 6.º)
+0748	Reserva para Inversiones en Canarias 2025: Inversiones previstas en las letras C y D (2.º a 6.º) del art. 27.4 y D. A. 15ª (4.º)
+0749	Reserva para Inversiones en Canarias 2025: Pendiente de materializar
+0750	Inversiones anticipadas de futuras dotaciones a la RIC, efectuadas en 2025: Inversiones previstas en las letras A, B, B.bis y D (1.º) del art. 27.4 y D. A. 15ª (3.º y 6.º)
+0751	Inversiones anticipadas de futuras dotaciones a la RIC, efectuadas en 2025: Inversiones previstas en las letras C y D (2.º a 6.º) del art. 27.4 y D. A. 15ª (4.º)
+0752	Deducciones acogidas al régimen general de la Ley del Impuesto sobre Sociedades: Aplicado en esta declaración
+0753	Regímenes especiales de apoyo a acontecimientos de excepcional interés público: Aplicado en esta declaración
+0754	Por actividades de investigación y desarrollo (art. 35.1 de la LIS): Aplicado en esta declaración
+0755	Por inversiones en producciones cinematográficas y series audiovisuales españolas (art. 36.1 de la LIS). Deducción para el productor: Aplicado en esta declaración
+0756	Creación de empleo para trabajadores con discapacidad (art. 38 de la LIS): Aplicado en esta declaración
+0757	"Primavera Sound, created in Barcelona": Aplicado en esta declaración
+0758	Por inversión en beneficios (art. 37 del TRLIS, DT 24ª LIS) (solo si existe un plan especial de inversión aprobado por la Administración que permita invertir en este ejercicio): Aplicado en esta declaración
+0759	Por inversiones en territorios de África Occidental (art. 27.1.a) bis de la Ley 19/1994): Aplicado en esta declaración
+0760	"Año Tàpies. Cien años del nacimiento del artista Antoni Tàpies (1923 - 2012)": Aplicado en esta declaración
+0761	"Eduardo Chillida 100 años": Aplicado en esta declaración
+0762	"VIII Centenario de la Catedral gótica de Toledo, primada de España": Aplicado en esta declaración
+0763	Por donaciones de bienes culturales y contribuciones a favor de la conservación, reparación y restauración de bienes pertenecientes al patrimonio cultural de Castilla-La Mancha, y para fines culturales, incluidos en el plan de mecenazgo cul
+0764	Por contribuciones empresariales a sistemas de previsión social (D.A. tercera Real Decreto-ley13/2022): Aplicado en esta declaración
+0765	"Año Santo Jacobeo 2027": Aplicado en esta declaración
+0766	"Centenario de la Generación del 27": Aplicado en esta declaración
+0767	"Música clásica para todos": Aplicado en esta declaración
+0768	"150.º aniversario del nacimiento de Pau Casals": Aplicado en esta declaración
+0769	"Petit Liceu": Aplicado en esta declaración
+0770	Por gastos derivados de la esclerosis lateral amiotrófica (ELA)
+0772	Por gastos de guarderia
+0773	Para compensar los gastos de desplazamiento y permanencia de nuevos residentes en Cantabria
+0774	Por nacimiento o adopción de hijos
+0775	Por familias monoparentales
+0776	Importe generado en 2025
+0777	Reserva para Inversiones en Canarias 2021(1): Inversiones previstas en las letras A, B, B.bis y D (1.º) del art. 27.4 y D. A. 15ª (3.º y 6.º)
+0778	Reserva para Inversiones en Canarias 2021(1): Inversiones previstas en las letras C y D (2.º a 6.º) del art. 27.4 y D. A. 15ª (4.º)
+0779	"Fundación Joan Miró 50.º aniversario": Aplicado en esta declaración
+0780	"Centenario Gaudí 2026": Aplicado en esta declaración
+0781	"Quincuagésimo aniversario del Teatre Lliure": Aplicado en esta declaración
+0783	"Año de Investigación Santiago Ramón y Cajal 2022": Aplicado en esta declaración
+0784	"Año Jubilar Lebaniego 2023-2024": Aplicado en esta declaración
+0785	"Vigésimo aniversario del Festival Bilbao BBK Live": Aplicado en esta declaración
+0786	"75.ª edición del Festival Música y Danza de Granada": Aplicado en esta declaración
+0787	"Caravaca de la Cruz 2024. Año Jubilar": Aplicado en esta declaración
+0788	"150.º aniversario del nacimiento de Manuel de Falla": Aplicado en esta declaración
+0789	Reserva para Inversiones en Canarias 2022(2): Año de la dotación
+0790	Reserva para Inversiones en Canarias 2022(2): Pendiente de materializar
+0791	"Dansàneu, Festival de Cultures del Pirineu": Aplicado en esta declaración
+0792	Reserva para Inversiones en Canarias 2023: Año de la dotación
+0793	"San Diego Comic-Con Málaga": Aplicado en esta declaración
+0794	Reserva para Inversiones en Canarias 2024: Año de la dotación
+0795	"Programa de preparación de los deportistas españoles de los Juegos de Los Ángeles 2028 ": Aplicado en esta declaración
+0796	"Universo Mujer IV": Aplicado en esta declaración
+0797	"Gran Premio de España de Motociclismo": Aplicado en esta declaración
+0798	"Deporte Inclusivo III": Aplicado en esta declaración
+0799	Importe de la deducción
+0800	Importe de deducciones por inversión en vivienda habitual que tenga la consideración de protegida (con derecho a aplicación en ejercicios siguientes): Importe generado en 2023 pendiente de aplicación
+0801	Por contratar de manera indefinida a personas afiliadas en el Sistema Especial de Empleados de Hogar del Régimen General de la Seguridad Social para el cuidado de personas
+0802	Reserva para Inversiones en Canarias 2025: Año de la dotación
+0803	Por nacimiento o adopción de segundo y sucesivos hijos en concejos en riesgo de despoblamiento o en crisis demográfica
+0804	NIF de la persona empleada
+0805	Por el incremento de los costes de la financiación ajena en la inversión de la vivienda habitual
+0806	Por las cantidades satisfechas en tratamientos de fertilidad realizados en clínicas o centros autorizados
+0807	Importe generado en 2024 pendiente de aplicación
+0808	Por inversión en vivienda habitual que tenga la consideración de protegida: Importe generado en 2025
+0809	Importe de deducciones por inversión en vivienda habitual que tenga la consideración de protegida (con derecho a aplicación en ejercicios siguientes): Importe generado en 2025 pendiente de aplicación
+0810	Número de matrícula del vehículo
+0811	Importe de la deducción
+0812	Para contribuyentes que se establezcan como trabajadores por cuenta propia, o autónomos en concejos en riesgo de despoblamiento o en crisis demográfica
+0813	Por gastos de transporte público para residentes en concejos en riesgo de despoblamiento o en crisis demográfica
+0814	Por inversión en vivienda habitual que tenga la consideración de protegida: Importe generado en 2022 pendiente de aplicación
+0815	Por inversión en vivienda habitual que tenga la consideración de protegida: Importe generado en 2024 pendiente de aplicación
+0816	Para familia numerosa
+0817	"Plan de Fomento de la ópera en la Calle del Teatro Real": Aplicado en esta declaración
+0818	Por arrendamiento de viviendas situadas en municipios afectados por riesgo de despoblamiento en Cantabria que constituyan o vayan a constituir la vivienda habitual del arrendatario (deducción para el arrendatario)
+0819	Por la obtención de ayudas o subvenciones otorgadas por el Principado de Asturias a enfermos de Esclerosis Lateral Amiotrófica
+0820	Por gastos de guardería para contribuyentes que tengan su residencia habitual en municipios afectados por riesgo de despoblamiento en Cantabria
+0821	Por gastos ocasionados al trasladar la residencia habitual a un municipio afectado por riesgo de despoblamiento en Cantabria por motivos laborales por cuenta ajena o por cuenta propia
+0822	Para familias con 2 hijos e hijas
+0823	Por inversiones o donaciones a entidades de la Economía Social establecidas en Cantabria
+0824	Por obligación de presentar la declaración del IRPF por razón de tener más de un pagador
+0825	Por obras de mejora de eficiencia energética en edificios de viviendas o en viviendas unifamiliares
+0826	Número de inscripción del certificado 1
+0827	Número de inscripción del certificado 2
+0828	Por las ayudas y subvenciones recibidas por los deportistas de alto nivel de Galicia
+0829	Importe generado en 2025
+0830	Importe de los rendimientos netos de actividades económicas obtenidos en 2024 que se invierten en elementos nuevos afectos
+0831	Importe de los rendimientos netos de actividades económicas obtenidos en 2024 que se invierten en elementos nuevos afectos: Importe con derecho a deducción
+0832	Importe de los rendimientos netos de actividades económicas obtenidos en 2024 que se invierten en elementos nuevos afectos: Importe de la deducción (**)
+0833	Importe de los rendimientos netos de actividades económicas obtenidos en 2025 que se invierten en elementos nuevos afectos
+0834	Importe de los rendimientos netos de actividades económicas obtenidos en 2025 que se invierten en elementos nuevos afectos: Importe con derecho a deducción
+0835	Importe de los rendimientos netos de actividades económicas obtenidos en 2025 que se invierten en elementos nuevos afectos: Importe de la deducción (**)
+0836	Deducción por inversión en elementos nuevos del inmovilizado material o inversiones inmobiliarias afectas a actividades económicas: Importe de la deducción (**)
+0837	Inversiones en la adquisición de activos fijos: Aplicado en esta declaración
+0838	Restantes modalidades: Aplicado en esta declaración
+0839	Por actividades de investigación y desarrollo (art. 35.1 de la LIS): Aplicado en esta declaración
+0840	Por inversiones en producciones cinematográficas y series audiovisuales españolas (art. 36.1 de la LIS). Deducción para el productor: Aplicado en esta declaración
+0841	Creación de empleo para trabajadores con discapacidad (art.º 38 de la LIS): Aplicado en esta declaración
+0842	Por contribuciones empresariales a sistemas de previsión social (D.A. tercera Real Decreto-ley13/2022): Aplicado en esta declaración
+0843	Por gastos de propaganda y publicidad (art. 27.1.b) bis de la Ley 19/1994): Aplicado en esta declaración
+0844	Ejercicio 2025. Inversiones en la adquisición de activos fijos: Aplicado en esta declaración
+0845	Importe total de las deducciones por incentivos y estímulos a la inversión empresarial que se aplican en esta declaración
+0846	Por donaciones de bienes inscritos en el Inventario del Patrimonio Cultural de la Comunidad Autónoma de la Región de Murcia
+0847	Por adquisición de nueva vivienda habitual o ampliación de la vivienda habitual actual por familias numerosas
+0848	Importe generado en 2025 pendiente de aplicación
+0849	Por gastos educativos
+0850	Por nacimiento o adopción de hijos o acogimiento familiar de menores
+0851	Por donativos con finalidad ecológica
+0852	Por inversión en vivienda habitual que tenga la consideración de protegida y por las personas jóvenes
+0853	Por cantidades invertidas en el alquiler de vivienda habitual
+0854	Por inversión en la adquisición de acciones y participaciones sociales como consecuencia de acuerdos de constitución de sociedades o ampliación de capital en las sociedades mercantiles
+0855	Por adopción de hijos en el ámbito internacional
+0856	Para contribuyentes con discapacidad
+0857	Para padre o madre de familia monoparental y, en su caso, con ascendientes mayores de 75 años
+0858	Deducción aplicable con carácter general
+0859	Código Cuenta de Cotización
+0860	Importe de la deducción
+0861	Código Cuenta de Cotización
+0862	Importe de la deducción
+0863	Por gastos de defensa jurídica de la relación laboral
+0864	Para contribuyentes con cónyuges o parejas de hecho con discapacidad
+0866	Por nacimiento o adopción del tercer hijo o sucesivos
+0867	Por nacimiento o adopción de un hijo en atención al grado de discapacidad
+0868	Por adopción internacional de niños
+0869	Por el cuidado de personas dependientes
+0870	Por donaciones con finalidad ecológica y en investigación y desarrollo científico y técnico
+0871	Por adquisición de vivienda habitual por víctimas del terrorismo
+0872	Por inversión en acciones de entidades que cotizan en el segmento de empresas en expansión del Mercado Alternativo Bursátil
+0873	Por inversión en la adquisición de acciones o participaciones sociales de nuevas entidades o de reciente creación
+0874	Por adquisición o rehabilitación de vivienda habitual en núcleos rurales o análogos
+0875	Por adquisición de libros de texto y material escolar
+0876	Por el arrendamiento de vivienda habitual vinculado a determinadas operaciones de dación en pago
+0877	Por arrendamiento de vivienda social (deducción arrendador)
+0878	Para mayores de 70 años
+0879	Por inversión en entidades de la economía social
+0880	Por nacimiento o adopción del primer y/o segundo hijo en poblaciones de menos de 10.000 habitantes
+0881	Por gastos de guardería de hijos menores de 3 años
+0883	Por acogimiento no remunerado de mayores de 65 años
+0884	Por adquisición o adecuación de vivienda habitual para contribuyentes con discapacidad
+0885	Por gastos en clases de apoyo o refuerzo
+0886	Por inversión en vivienda habitual que tenga la consideración de protegida
+0887	Por el arrendamiento de vivienda habitual
+0888	Por gastos en formación para la autonomía y la vida independiente de menores con discapacidad
+0889	Por adopción internacional de menores
+0890	Por partos múltiples o por dos o más adopciones constituidas en la misma fecha
+0891	Para familias numerosas
+0892	Para familias monoparentales
+0893	Por acogimiento familiar de menores
+0894	Por certificación de la gestión forestal sostenible
+0895	Por gastos de descendientes en centros de 0 a 3 años
+0896	Por adquisición de libros de texto y material escolar
+0898	Por determinadas inversiones de mejora de la sostenibilidad de la vivienda habitual
+0899	Por gastos de adquisición de libros de texto
+0900	Por gastos de aprendizaje extraescolar de idiomas extranjeros
+0901	Por donaciones a determinadas entidades destinadas a la investigación, el desarrollo científico o tecnológico, o a la innovación
+0902	Por donaciones, cesiones de uso o contratos de comodato y convenios de colaboración empresarial, relativos al mecenazgo cultural, científico y de desarrollo tecnológico y al consumo cultural
+0903	Por inversión en la adquisición de acciones o participaciones sociales de nuevas entidades o de reciente creación
+0904	Por donaciones, cesiones de uso o contratos de comodato y convenios de colaboración, relativos al mecenazgo deportivo
+0905	Por donaciones a determinadas entidades que tengan por objeto el fomento de la lengua catalana
+0906	Para los declarantes con discapacidad física, psíquica o sensorial o con descendientes con esa condición
+0907	Por arrendamiento de vivienda habitual
+0908	Para cursar estudios de educación superior fuera de la isla de residencia habitual
+0909	Para el arrendador de bienes inmuebles destinados a vivienda permanente en el territorio de las Illes Balears. Primas de seguros
+0910	Por arrendamiento de vivienda en el territorio de las Illes Balears derivado del traslado temporal de residencia por motivos laborales
+0911	NIF/NIE del arrendador
+0912	Marque una 'X' si en la casilla [0911] ha consignado un NIF de otro país
+0913	Por donaciones a entidades del tercer sector
+0914	Por gastos relativos a los descendientes o acogidos menores de seis años por motivos de conciliación
+0915	Por determinadas subvenciones y ayudas otorgadas por razón de una declaración de zona afectada gravemente por una emergencia de protección civil
+0916	Por donaciones con finalidad ecológica
+0917	Por donaciones para la rehabilitación o conservación del patrimonio histórico de Canarias
+0918	Por cantidades destinadas por sus titulares a la restauración, rehabilitación o reparación de bienes inmuebles declarados de Interés Cultural
+0919	Por gastos de estudios de educación superior (información adicional en el anexo B.13)
+0920	Por trasladar la residencia habitual a otra isla del Archipiélago para realizar una actividad laboral por cuenta ajena o una actividad económica
+0921	Para fomentar el ejercicio físico y la práctica deportiva
+0922	Por nacimiento o adopción de hijos
+0923	Por contribuyentes con discapacidad y mayores de 65 años
+0924	Por gastos de custodia en guardería
+0925	Por familia numerosa
+0926	Por inversión en vivienda habitual
+0927	Por obras de adecuación de la vivienda habitual por razón de discapacidad
+0928	Por alquiler de vivienda habitual
+0929	Referencia catastral 1
+0930	Si no tiene referencia catastral, marque con una 'X' esta casilla
+0931	Referencia catastral 2
+0932	Si no tiene referencia catastral, marque con una 'X' esta casilla
+0933	Por contribuyentes desempleados
+0934	Por donaciones y aportaciones para fines culturales, deportivos, investigación o docencia
+0935	Por donaciones a entidades sin ánimo de lucro
+0936	Por gastos de estudios no superiores
+0937	Por acogimiento de menores
+0938	Por familias monoparentales
+0939	Por obras de rehabilitación energética de la vivienda habitual
+0940	Por gasto de enfermedad
+0941	Por familiares dependientes con discapacidad
+0942	Por arrendamiento de vivienda habitual vinculado a determinadas operaciones de dación en pago
+0943	Número de matrícula del vehículo
+0944	Por gastos en primas de seguros de crédito para cubrir impagos de rentas de arrendamientos de vivienda (deducción del arrendador)
+0946	Por arrendamiento de vivienda habitual por jóvenes, mayores y con discapacidad
+0947	Por cuidado de familiares
+0948	Por obras de mejora en viviendas
+0949	NIF de la persona o entidadque realiza las obras
+0950	Importe generado
+0951	Por donativos a fundaciones o al Fondo Cantabria Coopera o a Asociaciones que persigan entre sus fines el apoyo a personas con discapacidad
+0952	Por acogimiento familiar de menores
+0953	Por inversión en la adquisición de acciones o participaciones sociales de nuevas entidades o de reciente creación
+0954	Por gastos de enfermedad
+0956	Importe generado en 2025 pendiente de aplicación
+0957	Por nacimiento o adopción de hijos
+0958	Por discapacidad del contribuyente
+0959	Por discapacidad de ascendientes o descendientes
+0960	Para contribuyentes mayores de 75 años
+0961	Por el cuidado de ascendientes mayores de 75 años
+0962	Por cantidades donadas para la Cooperación Internacional al desarrollo y a las entidades para la lucha contra la pobreza, la exclusión social y la ayuda a personas con discapacidad
+0963	Por familia numerosa
+0964	Por donaciones con finalidad en investigación y desarrollo e innovación empresarial
+0965	Por gastos en la adquisición de libros de texto, por la enseñanza de idiomas y otros gastos relacionados con la educación
+0966	Por acogimiento familiar no remunerado de menores
+0967	Por acogimiento no remunerado de mayores de 65 años y/o con discapacidad
+0968	Por arrendamiento de vivienda habitual para contribuyentes menores de 36 años
+0969	Otras deducciones
+0970	Por contribuyentes con discapacidad
+0971	Por adquisición o rehabilitación de vivienda habitual por jóvenes en el medio rural
+0972	Por cantidades donadas a fundaciones de Castilla y León y para la recuperación del patrimonio histórico, cultural y natural
+0973	Por cantidades donadas para el fomento de la investigación, el desarrollo y la innovación
+0974	Por cantidades invertidas en la recuperación del patrimonio histórico, cultural y natural
+0975	Por arrendamiento de vivienda habitual por jóvenes
+0976	Por actuaciones de rehabilitación subvencionadas en el marco de planes estatales o autónomicos de vivienda destinadas a la mejora de la eficiencia energética, la sostenibilidad y la adecuación a la discapacidad de la vivienda habitual
+0977	Fecha de visado del proyecto de ejecución
+0978	Importe de la deducción
+0979	Para el fomento de emprendimiento
+0980	Por rehabilitación de viviendas en el medio rural destinadas a su alquiler
+0981	Importe generado en 2025 pendiente de aplicación
+0982	Importe generado en 2025 pendiente de aplicación
+0983	Importe generado en 2022 pendiente de aplicación
+0984	Importe aplicado en el ejercicio
+0985	Por familia numerosa
+0986	Por nacimiento o adopción de hijos
+0987	Por partos múltiples o adopciones simultáneas
+0988	Por partos múltiples o adopciones simultáneas producidos en el año 2023 y/o 2024
+0989	NIF de la persona empleada del hogar, Escuela, Centro o Guardería Infantil
+0990	Por cuidado de hijos menores
+0991	Por arrendamiento de vivienda habitual
+0992	Por gastos de adopción
+0993	NIF de la persona empleada
+0994	Por cuotas a la Seguridad Social de empleados del hogar
+0995	Por gastos veterinarios derivados de la adquisición de animales de compañía o de la tenencia de perros de asistencia
+0997	Importe generado en 2023 pendiente de aplicación
+0998	Importe generado en 2024 pendiente de aplicación
+1000	Por nacimiento o adopción de un hijo o de una hija o por acogimiento familiar
+1001	Por donativos a entidades que fomentan el uso de la lengua catalana o de la occitana
+1002	Por donativos a entidades que fomentan la investigación científica y el desarrollo y la innovación tecnológicos
+1003	Por alquiler de la vivienda habitual
+1004	Por el pago de intereses de préstamos para los estudios de máster y de doctorado
+1005	Para contribuyentes que queden viudos en los ejercicios 2023, 2024 y 2025
+1006	Por rehabilitación de la vivienda habitual
+1007	Por donaciones a determinadas entidades en beneficio del medio ambiente, la conservación del patrimonio natural y de custodia del territorio
+1008	Por inversión por un ángel inversor por la adquisición de acciones o participaciones sociales de entidades nuevas o de creación reciente
+1010	Por adquisición o rehabilitación de vivienda habitual para jóvenes y para víctimas del terrorismo
+1011	Por trabajo dependiente
+1012	Por cuidado de familiares con discapacidad
+1013	Por acogimiento de menores
+1014	Por partos múltiples
+1015	Por compra de material escolar
+1016	Por inversión en la adquisición de acciones o participaciones sociales como consecuencia de acuerdos de constitución o ampliación de capital en sociedades mercantiles
+1017	Por cuidado de hijos menores de hasta 14 años inclusive
+1018	Para contribuyentes viudos
+1019	Por arrendamiento de vivienda habitual
+1021	Por nacimiento o adopción de hijos
+1022	Por familia numerosa
+1023	Por cuidado de hijos menores
+1024	Por contribuyentes con discapacidad de edad igual o superior a 65 años que precisen ayuda de terceras personas
+1025	Por gastos dirigidos al uso de nuevas tecnologías en los hogares gallegos
+1026	Por alquiler de vivienda habitual por contribuyentes de edad igual o inferior a 35 años
+1027	Por acogimiento de menores
+1028	Por inversión en la adquisición de acciones o participaciones sociales en entidades nuevas o de reciente creación
+1029	Por inversión en la adquisición de acciones o participaciones sociales en entidades nuevas o de reciente creación y su financiación
+1030	Por inversión en acciones de entidades que cotizan en el segmento de empresas en expansión del Mercado Alternativo Bolsista
+1031	Por donaciones con finalidad en investigación y desarrollo científico e innovación tecnológica
+1032	Por inversión en instalaciones de climatización y/o agua caliente sanitaria que empleen energías renovables en la vivienda habitual y destinadas exclusivamente al autoconsumo
+1033	Código de la instalación facilitado por la Oficina Virtual de Industria
+1034	Por rehabilitación de bienes inmuebles situados en centros históricos
+1035	Por inversión en empresas que desarrollen actividades agrarias
+1036	Por el arrendamiento de viviendas vacías (información adicional en el anexo B.13)
+1037	Importe generado en 2025
+1039	Por nacimiento o adopción de hijos
+1040	Por adopción internacional de niños
+1041	Por acogimiento familiar de menores
+1042	Por acogimiento no remunerado de mayores de 65 años y/o con discapacidad
+1043	Por arrendamiento de vivienda habitual
+1044	Por gastos educativos
+1045	Para familias con dos o más descendientes e ingresos reducidos
+1046	Por inversión en la adquisición de acciones y participaciones sociales de nuevas entidades o de reciente creación
+1047	Para el fomento del autoempleo de jóvenes menores de 35 años
+1048	Por inversiones realizadas en entidades cotizadas en el Mercado Alternativo Bursátil
+1049	Por donativos a fundaciones y clubes deportivos
+1050	Importe de la deducción
+1052	Por inversión en vivienda habitual por jóvenes de edad igual o inferior a 40 años (incluido el régimen transitorio)
+1053	Por donativos para la protección del patrimonio cultural de la Región de Murcia o promoción de actividades culturales, artísticas, sociales, científico-tecnológicas y medioambientales
+1054	Por gastos de guardería
+1055	Por inversión en instalaciones de recursos energéticos renovables
+1056	Por inversiones en dispositivos domésticos de ahorro de agua
+1057	Por inversión en la adquisición de acciones y participaciones sociales de nuevas entidades o de reciente creación
+1058	Por inversiones realizadas en entidades cotizadas en el Mercado Alternativo Bursátil
+1059	Por gastos de material escolar y libros de texto
+1060	Por donativos para la investigación biosanitaria
+1061	Por nacimiento y adopción de hijos
+1062	Por las cantidades invertidas en obras de rehabilitación de vivienda habitual
+1063	Por cantidades invertidas en la adquisición o construcción de vivienda habitual para jóvenes
+1064	Código del municipio
+1065	Importe de la deducción
+1066	Por cantidades invertidas en obras de adecuación de vivienda habitual para personas con discapacidad
+1067	Código del municipio
+1068	Importe de la deducción
+1069	Por gastos en escuelas o centros de educación infantil o personal contratado para el cuidado de hijos de 0 a 3 años por contribuyentes residentes en pequeños municipios
+1070	NIF de la persona empleada del hogar,Escuela, Centro o Guardería Infantil
+1071	Código del municipio
+1072	Por cada menor en régimen de acogimiento familiar de urgencia temporal o permanente o guarda con fines de adopción
+1073	Por adopción o nacimiento
+1075	Por cada hijo de 0 a 3 años por gastos en escuelas infantiles o centros de educación infantil de cualquier municipio de la Rioja
+1076	NIF de la Escuela, Centro o Guardería Infantil
+1077	Por inversión en la adquisición de acciones o participaciones sociales en entidades que realicen determinados proyectos declarados de especial interés público, social o económico
+1078	Por gastos derivados de la adecuación de un inmueble vacío con destino al arrendamiento como vivienda (información adicional en el anexo B.15)
+1079	Por acceso a internet para jóvenes emancipados
+1080	Por suministro de luz y gas de uso doméstico para jóvenes emancipados
+1081	Por inversión en vivienda habitual de jóvenes menores de 36 años
+1083	Por nacimiento, adopción, delegación de guarda con fines de adopción o acogimiento familiar
+1084	Por nacimiento o adopción múltiples
+1085	Por nacimiento, adopción, acogimiento o delegación de guarda de personas con discapacidad
+1086	Por familia numerosa o monoparental
+1087	Por cantidades destinadas a custodia no ocasional en guarderías y centros de primer ciclo de educación infantil de hijos e hijas o personas adoptadas o acogidas o con delegación de guarda con fines de adopción, menores de tres años
+1088	Por conciliación del trabajo con la vida familiar
+1089	Para contribuyentes con un grado de discapacidad igual o superior al 33 por 100, de edad igual o superior a 65 años
+1090	Por ascendientes mayores de 75 años o mayores de 65 años que sean personas con discapacidad
+1091	Por adquisición o rehabilitación de vivienda habitual en zonas rurales
+1092	Por primera adquisición de su vivienda habitual por contribuyentes de edad igual o inferior a 35 años
+1093	Por adquisición de vivienda habitual por personas con discapacidad
+1094	Por cantidades destinadas a la adquisición o rehabilitación de vivienda habitual, procedentes de ayudas públicas
+1095	Por arrendamiento o pago por la cesión en uso de la vivienda habitual
+1096	NIF del arrendador
+1097	Por arrendamiento de una vivienda por actividades en distinto municipio
+1098	Marque una "X" si en la casilla [1096] ha consignado un NIF de otro país
+1099	Por donaciones con finalidad ecológica
+1100	Por donaciones de bienes integrantes del Patrimonio Cultural Valenciano
+1101	Por cantidades donadas para la conservación, reparación y restauración de bienes integrantes del Patrimonio Cultural Valenciano
+1102	Por cantidades destinadas por sus titulares a la conservación, reparación y restauración de bienes integrantes del Patrimonio Cultural Valenciano
+1103	Por donaciones destinadas al fomento de la Lengua Valenciana
+1104	Por contribuyentes con dos o más descendientes
+1105	Por residir habitualmente en municipios y entidades locales menores de Extremadura con población inferior a 3.000 habitantes
+1106	Por adquisición de material escolar
+1107	NIF de la persona o entidad que realiza las obras
+1108	Por obras de conservación o mejora en la vivienda habitual (realizadas desde el 1 de enero de 2014 hasta el 31 de diciembre de 2015)
+1109	NIF de la persona o entidad que realiza las obras
+1110	Por obras de conservación o mejora en la vivienda habitual realizadas en el período
+1111	Por obtención de rentas derivadas del arrendamiento de vivienda cuya renta no supere el precio de referencia de alquileres privados
+1112	Por donaciones o cesiones de uso o comodatos para otros fines de interés cultural, científico o deportivo no profesional
+1113	Por cantidades destinadas a abonos culturales
+1114	Por cantidades invertidas hasta 2022 en instalaciones de autoconsumo o de generación de energía eléctrica o térmica a través de fuentes renovables
+1115	Por cuidado de ascendientes
+1116	Por gastos derivados de arrendamiento de vivienda
+1117	Por el pago de intereses de préstamos para adquisición de vivienda por jóvenes menores de 30 años
+1118	Por el pago de intereses de préstamos a estudios de Grado, Master y Doctorado
+1119	Por adquisición de vivienda habitual por nacimiento o adopción de hijos
+1120	Importe de la deducción
+1121	Otras deducciones
+1122	NIF/NIE del arrendador 1
+1123	Marque una 'X' si en la casilla [1122] ha consignado un NIF de otro país
+1124	Cantidades satisfechas
+1125	NIF/NIE del arrendador 2
+1126	Marque una 'X' si en la casilla [1125] ha consignado un NIF de otro país
+1127	Cantidades satisfechas
+1128	Importe total satisfecho
+1129	Cantidades satisfechas con derecho a deducción
+1130	Importe de la deducción autonómica por arrendamiento
+1131	NIF de la entidad 1 de nueva o reciente creación
+1132	Importe de la inversión con derecho a deducción
+1133	NIF de la entidad 2 de nueva o reciente creación
+1134	Importe de la inversión con derecho a deducción
+1135	Importe total de las cantidades invertidas con derecho a deducción
+1136	Importe total de la deducción por inversiones en empresas de nueva o reciente creación (importe generado)
+1137	NIF de la entidad 1
+1138	Importe de la inversión con derecho a deducción
+1139	NIF de la entidad 2
+1140	Importe de la inversión con derecho a deducción
+1141	Importe total de las cantidades con derecho a deducción
+1142	Importe total de la deducción
+1143	NIF de la entidad 1
+1144	Importe de la inversión con derecho a deducción
+1145	NIF de la entidad 2
+1146	Importe de la inversión con derecho a deducción
+1147	Importe total de las cantidades invertidas con derecho a deducción
+1148	Importe total de la deducción
+1149	NIF de la entidad 1
+1150	Importe de la inversión con derecho a deducción
+1151	NIF de la entidad 2
+1152	Importe de la inversión con derecho a deducción
+1153	Importe total de las cantidades invertidas con derecho a deducción
+1154	Importe total de la deducción
+1155	NIF/NIE del arrendador
+1156	Marque una "X" si en la casilla [1155] ha consignado un NIF de otro país
+1157	Por contribuyentes con discapacidad
+1158	Por conciliación. Descendientes menores
+1159	Cantidades satisfechas
+1160	Código cuenta de cotización
+1161	Por acogimiento no remunerado de mayores de 65 años y/o personas con discapacidad
+1162	Código del municipio
+1163	Importe de la deducción
+1164	Código del pequeño municipio
+1165	Por arrendamiento en vivienda habitual para contribuyentes menores de 36 años
+1166	Por adquisición de bicicletas de pedaleo no asistido
+1167	Para paliar la subida de los intereses de los préstamos hipotecarios destinados a la adquisición de vivienda habitual
+1168	Para fomentar el ejercicio físico y la práctica deportiva
+1169	Por cantidades procedentes de ayudas públicas concedidas por la Generalitat en virtud del Decreto Ley 3/2020, de 10 de abril, a trabajadores y las trabajadoras afectados por un ERTE y a los que han reducido la jornada laboral por conciliaci
+1170	Importe de la deducción autonómica por el arrendamiento de vivienda habitual vinculado a determinadas operaciones de dación en pago
+1171	Para mujeres trabajadoras
+1172	Por donaciones dinerarias dirigidas a financiar programas de investigación, innovación y desarrollo científico o tecnológico en el campo del tratamiento y prevención de las infecciones producidas por el Covid-19
+1173	Por donaciones para contribuir a la financiación de los gastos ocasionados por la crisis sanitaria producida por la Covid-19
+1174	NIF de la entidad 1
+1175	Importe de la inversión con derecho a deducción
+1176	NIF de la entidad 2
+1177	Importe de la inversión con derecho a deducción
+1178	Importe total de las cantidades invertidas con derecho a deducción
+1179	Importe total de la deducción
+1180	Por adquisición de vehículos nuevos pertenecientes a las categorías incluidas en la Orden 5/2020, de 8 de junio
+1181	Por residir habitualmente en un municipio en riesgo de despoblamiento
+1182	Importe generado en 2025
+1183	Por inversión en adquisición de acciones o participaciones sociales en entidades nuevas o de reciente creación
+1184	Importe generado en 2024 pendiente de aplicación
+1185	Importe generado en 2024 pendiente de aplicación
+1186	Importe generado en 2024 pendiente de aplicación
+1187	NIF/NIE del arrendatario 1
+1188	Marque una "X" si en la casilla [1187] ha consignado un NIF de otro país
+1189	Referencia catastral 1
+1190	Si no tiene referencia catastral, marque una "X" en esta casilla
+1191	Primas satisfechas
+1192	NIF/NIE del arrendatario 2
+1193	Marque una "X" si en la casilla [1192] ha consignado un NIF de otro país
+1194	Referencia catastral 2
+1195	Si no tiene referencia catastral, marque una "X" en esta casilla
+1196	Primas satisfechas
+1197	NIF/NIE del arrendatario 3
+1198	Marque una "X" si en la casilla [1197] ha consignado un NIF de otro país
+1199	Referencia catastral 3
+1200	Si no tiene referencia catastral, marque una "X" en esta casilla
+1201	Primas satisfechas
+1202	Importe total de las primas de seguro satisfechas con derecho a la deducción
+1203	Importe de la deducción autonómica por gastos en primas de seguros de crédito para cubrir impagos de rentas de arrendamientos de vivienda (deducción del arrendador)
+1204	Código del pequeño municipio
+1205	Código del pequeño municipio
+1206	NIF del otro progenitor 1
+1207	Referencia catastral 1
+1208	Referencia catastral 2
+1209	Importe generado en 2023 pendiente de aplicación
+1210	Importe generado en 2023 pendiente de aplicación
+1211	Contribuyente titular
+1212	Referencia catastral
+1213	Ejercicio 2021: Pendiente de aplicación al principio del periodo
+1214	Ejercicio 2021: Aplicado en esta declaración
+1215	Ejercicio 2022: Pendiente de aplicación al principio del periodo
+1216	Ejercicio 2022: Aplicado en esta declaración
+1217	Ejercicio 2022: Pendiente de aplicación en ejercicios futuros
+1218	Ejercicio 2023: Pendiente de aplicación al principio del periodo
+1219	Ejercicio 2023: Aplicado en esta declaración
+1220	Ejercicio 2023: Pendiente de aplicación en ejercicios futuros
+1221	Ejercicio 2024: Pendiente de aplicación al principio del periodo
+1222	Ejercicio 2024: Aplicado en esta declaración
+1223	Ejercicio 2024: Pendiente de aplicación en ejercicios futuros
+1224	Ejercicio 2025. Intereses de los capitales invertidos en la adquisición o mejora del inmueble y gastos de reparación y conservación
+1225	Contribuyente titular
+1226	Importe total obtenido como consecuencia de la transmisión de la vivienda habitual que es susceptible de reinversión a efectos de la exención por reinversión en vivienda habitual
+1227	Ganancia patrimonial obtenida como consecuencia de la transmisión de la vivienda habitual
+1228	Importe reinvertido hasta el 31-12-2025 en la adquisición de una nueva vivienda habitual
+1229	Importe que el contribuyente se compromete a reinvertir, en los dos años siguientes a la transmisión, en la adquisición de una nueva vivienda habitual
+1230	Ganancia patrimonial exenta por reinversión
+1231	Contribuyente titular
+1232	Importe total obtenido como consecuencia de la transmisión de acciones o participaciones que es susceptible de reinversión a afectos de la exención por reinversión en empresa nueva o de reciente creación
+1233	Ganancia patrimonial obtenida como consecuencia de la transmisión de las acciones o participaciones por las que se hubiera practicado la deducción prevista en el art. 68.1 de la Ley del Impuesto
+1234	Importe reinvertido hasta el 31-12-2025 en la adquisición de acciones o participaciones de una entidad nueva o de reciente creación
+1235	Importe que el contribuyente se compromete a reinvertir en 2026, en el año siguiente a la transmisión, en acciones o participaciones de una entidad nueva o de reciente creación
+1236	Ganancia patrimonial exenta por reinversión
+1237	Contribuyente titular
+1238	Importe total obtenido por la transmisión del/los elemento/s patrimonial/es
+1239	Ganancia patrimonial obtenida
+1240	Importe reinvertido hasta el 31-12-2025 en rentas vitalicias
+1241	Importe que el contribuyente se compromete a reinvertir en 2026 (en los 6 meses siguientes a la transmisión)
+1242	Importe de la retención que el contribuyente se compromete a reinvertir en 2026
+1243	Ganancia patrimonial exenta por reinversión
+1244	NIF del otro progenitor 2
+1245	Contribuyente titular
+1246	Ejercicio 2021: Pendiente de aplicación al principio del periodo
+1247	Ejercicio 2021: Aplicado en esta declaración
+1248	Ejercicio 2022: Pendiente de aplicación al principio del periodo
+1249	Ejercicio 2022: Aplicado en esta declaración
+1250	Ejercicio 2022: Pendiente de aplicación en ejercicios futuros
+1251	Ejercicio 2023: Pendiente de aplicación al principio del periodo
+1252	Ejercicio 2023: Aplicado en esta declaración
+1253	Ejercicio 2023: Pendiente de aplicación en ejercicios futuros
+1254	Ejercicio 2024: Pendiente de aplicación al principio del periodo
+1255	Ejercicio 2024: Aplicado en esta declaración
+1256	Ejercicio 2024: Pendiente de aplicación en ejercicios futuros
+1257	Saldo negativo de las ganancias y pérdidas imputables a 2025, a integrar en la base imponible general, pendientes de compensación en los 4 ejercicios siguientes
+1258	Contribuyente titular
+1259	Ejercicio 2021: Pendiente de aplicación al principio del periodo
+1260	Ejercicio 2021: Aplicado en esta declaración
+1261	Ejercicio 2022: Pendiente de aplicación al principio del periodo
+1262	Ejercicio 2022: Aplicado en esta declaración
+1263	Ejercicio 2022: Pendiente de aplicación en ejercicios futuros
+1264	Ejercicio 2023: Pendiente de aplicación al principio del periodo
+1265	Ejercicio 2023: Aplicado en esta declaración
+1266	Ejercicio 2023: Pendiente de aplicación en ejercicios futuros
+1267	Ejercicio 2024: Pendiente de aplicación al principio del periodo
+1268	Ejercicio 2024: Aplicado en esta declaración
+1269	Ejercicio 2024: Pendiente de aplicación en ejercicios futuros
+1270	Saldo negativo de las ganancias y pérdidas imputables a 2025, a integrar en la base imponible del ahorro, pendientes de compensación en los 4 ejercicios siguientes
+1271	Contribuyente titular
+1272	Ejercicio 2021: Pendiente de aplicación al principio del periodo
+1273	Ejercicio 2021: Aplicado en esta declaración
+1274	Ejercicio 2022: Pendiente de aplicación al principio del periodo
+1275	Ejercicio 2022: Aplicado en esta declaración
+1276	Ejercicio 2022: Pendiente de aplicación en ejercicios futuros
+1277	Ejercicio 2023: Pendiente de aplicación al principio del periodo
+1278	Ejercicio 2023: Aplicado en esta declaración
+1279	Ejercicio 2023: Pendiente de aplicación en ejercicios futuros
+1280	Ejercicio 2024: Pendiente de aplicación al principio del periodo
+1281	Ejercicio 2024: Aplicado en esta declaración
+1282	Ejercicio 2024: Pendiente de aplicación en ejercicios futuros
+1283	Saldo negativo de los rendimientos de capital mobiliario imputables a 2025, a integrar en la base imponible del ahorro, pendientes de compensación en los 4 ejercicios siguientes
+1284	Contribuyente con derecho a reducción
+1285	Ejercicio 2020: Pendiente de aplicación al principio del periodo
+1286	Ejercicio 2020: Aplicado en esta declaración
+1287	Ejercicio 2021: Pendiente de aplicación al principio del periodo
+1288	Ejercicio 2021: Aplicado en esta declaración
+1289	Ejercicio 2021: Pendiente de aplicación en ejercicios futuros
+1290	Ejercicio 2022: Pendiente de aplicación al principio del periodo
+1291	Ejercicio 2022: Aplicado en esta declaración
+1292	Ejercicio 2022: Pendiente de aplicación en ejercicios futuros
+1293	Ejercicio 2023: Pendiente de aplicación al principio del periodo
+1294	Ejercicio 2023: Aplicado en esta declaración
+1295	Ejercicio 2023: Pendiente de aplicación en ejercicios futuros
+1296	Ejercicio 2024: Pendiente de aplicación al principio del periodo
+1297	Ejercicio 2024: Aplicado en esta declaración
+1298	Ejercicio 2024: Pendiente de aplicación en ejercicios futuros
+1299	Aportaciones y contribuciones de 2025 (excepto contribuciones empresariales a seguros colectivos de dependencia) no aplicadas cuyo importe se solicita poder reducir en los 5 ejercicios siguientes: Pendiente de aplicación en ejercicios futur
+1300	Contribuyente con derecho a reducción
+1301	Ejercicio 2020: Pendiente de aplicación al principio del periodo
+1302	Ejercicio 2020: Aplicado en esta declaración
+1303	Ejercicio 2021: Pendiente de aplicación al principio del periodo
+1304	Ejercicio 2021: Aplicado en esta declaración
+1305	Ejercicio 2021: Pendiente de aplicación en ejercicios futuros
+1306	Ejercicio 2022: Pendiente de aplicación al principio del periodo
+1307	Ejercicio 2022: Aplicado en esta declaración
+1308	Ejercicio 2022: Pendiente de aplicación en ejercicios futuros
+1309	Ejercicio 2023: Pendiente de aplicación al principio del periodo
+1310	Ejercicio 2023: Aplicado en esta declaración
+1311	Ejercicio 2023: Pendiente de aplicación en ejercicios futuros
+1312	Ejercicio 2024: Pendiente de aplicación al principio del periodo
+1313	Ejercicio 2024: Aplicado en esta declaración
+1314	Ejercicio 2024: Pendiente de aplicación en ejercicios futuros
+1315	Contribuciones de 2025 a seguros colectivos de dependencia no aplicadas cuyo importe se solicita poder reducir en los 5 ejercicios siguientes
+1316	Contribuyente con derecho a reducción
+1317	Ejercicio 2020: Pendiente de aplicación al principio del periodo
+1318	Ejercicio 2020: Aplicado en esta declaración
+1319	Ejercicio 2021: Pendiente de aplicación al principio del periodo
+1320	Ejercicio 2021: Aplicado en esta declaración
+1321	Ejercicio 2021: Pendiente de aplicación en ejercicios futuros
+1322	Ejercicio 2022: Pendiente de aplicación al principio del periodo
+1323	Ejercicio 2022: Aplicado en esta declaración
+1324	Ejercicio 2022: Pendiente de aplicación en ejercicios futuros
+1325	Ejercicio 2023: Pendiente de aplicación al principio del periodo
+1326	Ejercicio 2023: Aplicado en esta declaración
+1327	Ejercicio 2023: Pendiente de aplicación en ejercicios futuros
+1328	Ejercicio 2024: Pendiente de aplicación al principio del periodo
+1329	Ejercicio 2024: Aplicado en esta declaración
+1330	Ejercicio 2024: Pendiente de aplicación en ejercicios futuros
+1331	Aportaciones y contribuciones de 2025 no aplicadas cuyo importe se solicita poder reducir en los 5 ejercicios siguientes
+1332	Contribuyente con derecho a reducción
+1333	Nº de identificación fiscal (NIF) de la persona con discapacidad
+1334	Ejercicio 2020: Pendiente de aplicación al principio del periodo
+1335	Ejercicio 2020: Aplicado en esta declaración
+1336	Ejercicio 2021: Pendiente de aplicación al principio del periodo
+1337	Ejercicio 2021: Aplicado en esta declaración
+1338	Ejercicio 2021: Pendiente de aplicación en ejercicios futuros
+1339	Ejercicio 2022: Pendiente de aplicación al principio del periodo
+1340	Ejercicio 2022: Aplicado en esta declaración
+1341	Ejercicio 2022: Pendiente de aplicación en ejercicios futuros
+1342	Ejercicio 2023: Pendiente de aplicación al principio del periodo
+1343	Ejercicio 2023: Aplicado en esta declaración
+1344	Ejercicio 2023: Pendiente de aplicación en ejercicios futuros
+1345	Ejercicio 2024: Pendiente de aplicación al principio del periodo
+1346	Ejercicio 2024: Aplicado en esta declaración
+1347	Ejercicio 2024: Pendiente de aplicación en ejercicios futuros
+1348	Aportaciones y contribuciones de 2025 no aplicadas cuyo importe se solicita poder reducir en los 5 ejercicios siguientes
+1349	Contribuyente con derecho a reducción
+1350	Nº de identificación fiscal (NIF) de la persona con discapacidad titular del patrimonio protegido
+1351	Ejercicio 2021: Pendiente de aplicación al principio del periodo
+1352	Ejercicio 2021: Aplicado en esta declaración
+1353	Ejercicio 2022: Pendiente de aplicación al principio del periodo
+1354	Ejercicio 2022: Aplicado en esta declaración
+1355	Ejercicio 2022: Pendiente de aplicación en ejercicios futuros
+1356	Ejercicio 2023: Pendiente de aplicación al principio del periodo
+1357	Ejercicio 2023: Aplicado en esta declaración
+1358	Ejercicio 2023: Pendiente de aplicación en ejercicios futuros
+1359	Ejercicio 2024: Pendiente de aplicación al principio del periodo
+1360	Ejercicio 2024: Aplicado en esta declaración
+1361	Ejercicio 2024: Pendiente de aplicación en ejercicios futuros
+1362	Aportaciones de 2025 no aplicadas cuyo importe se solicita poder reducir en los 4 ejercicios siguientes
+1363	Contribuyente con derecho a reducción
+1364	Ejercicio 2020: Pendiente de aplicación al principio del periodo
+1365	Ejercicio 2020: Aplicado en esta declaración
+1366	Ejercicio 2021: Pendiente de aplicación al principio del periodo
+1367	Ejercicio 2021: Aplicado en esta declaración
+1368	Ejercicio 2021: Pendiente de aplicación en ejercicios futuros
+1369	Ejercicio 2022: Pendiente de aplicación al principio del periodo
+1370	Ejercicio 2022: Aplicado en esta declaración
+1371	Ejercicio 2022: Pendiente de aplicación en ejercicios futuros
+1372	Ejercicio 2023: Pendiente de aplicación al principio del periodo
+1373	Ejercicio 2023: Aplicado en esta declaración
+1374	Ejercicio 2023: Pendiente de aplicación en ejercicios futuros
+1375	Ejercicio 2024: Pendiente de aplicación al principio del periodo
+1376	Ejercicio 2024: Aplicado en esta declaración
+1377	Ejercicio 2024: Pendiente de aplicación en ejercicios futuros
+1378	Aportaciones y contribuciones de 2025 no aplicadas cuyo importe se solicita poder reducir en los 5 ejercicios siguientes
+1379	Contribuyente titular
+1380	Ejercicio 2021: Pendiente de aplicación al principio del periodo
+1381	Ejercicio 2021: Aplicado en esta declaración
+1382	Ejercicio 2022: Pendiente de aplicación al principio del periodo
+1383	Ejercicio 2022: Aplicado en esta declaración
+1384	Ejercicio 2022: Pendiente de aplicación en ejercicios futuros
+1385	Ejercicio 2023: Pendiente de aplicación al principio del periodo
+1386	Ejercicio 2023: Aplicado en esta declaración
+1387	Ejercicio 2023: Pendiente de aplicación en ejercicios futuros
+1388	Ejercicio 2024: Pendiente de aplicación al principio del periodo
+1389	Ejercicio 2024: Aplicado en esta declaración
+1390	Ejercicio 2024: Pendiente de aplicación en ejercicios futuros
+1391	Base liquidable general negativa de 2025 pendiente de compensar en los 4 ejercicios siguientes
+1392	Importe satisfecho en 2021 y/o 2022 pendiente de aplicación
+1393	Contribuyente titular
+1394	Referencia catastral
+1395	Gasto 1: NIF de quién realizó la obra o servicio
+1396	Gasto 1: Importe del gasto
+1397	Gasto 2: NIF de quién realizó la obra o servicio
+1398	Gasto 2: Importe del gasto
+1399	Gasto 3: NIF de quién realizó la obra o servicio
+1400	Gasto 3: Importe del gasto
+1401	Gasto 4: NIF de quién realizó la obra o servicio
+1402	Gasto 4: Importe del gasto
+1403	Gasto 5: NIF de quién realizó la obra o servicio
+1404	Gasto 5: Importe del gasto
+1405	Resto de gastos
+1406	Gasto 1: NIF de quién prestó el servicio
+1407	Gasto 1: Importe del gasto
+1408	Gasto 2: NIF de quién prestó el servicio
+1409	Gasto 2: Importe del gasto
+1410	Resto de gastos
+1411	Gasto 1: NIF de quién prestó el servicio
+1412	Gasto 1: Importe del gasto
+1413	Gasto 2: NIF de quién prestó el servicio
+1414	Gasto 2: Importe del gasto
+1415	Resto de gastos
+1416	Gasto 1: NIF de quién prestó el servicio
+1417	Gasto 1: Importe del gasto
+1418	Gasto 2: NIF de quién prestó el servicio
+1419	Gasto 2: Importe del gasto
+1420	Resto de gastos
+1421	Mejora 1: Fecha de la realización de la mejora
+1422	Mejora 1: NIF de quién realizó la obra o servicio
+1423	Mejora 1: Importe de la mejora
+1424	Mejora 2: Fecha de la realización de la mejora
+1425	Mejora 2: NIF de quién realizó la obra o servicio
+1426	Mejora 2: Importe de la mejora
+1427	Mejora 3: Fecha de la realización de la mejora
+1428	Mejora 3: NIF de quién realizó la obra o servicio
+1429	Mejora 3: Importe de la mejora
+1430	Resto importes mejoras
+1431	Mejora 1: Fecha de la realización de la mejora
+1432	Mejora 1: NIF de quién realizó la obra o servicio
+1433	Mejora 1: Importe de la mejora
+1434	Mejora 2: Fecha de la realización de la mejora
+1435	Mejora 2: NIF de quién realizó la obra o servicio
+1436	Mejora 2: Importe de la mejora
+1437	Mejora 3: Fecha de la realización de la mejora
+1438	Mejora 3: NIF de quién realizó la obra o servicio
+1439	Mejora 3: Importe de la mejora
+1440	Resto importes mejoras
+1441	Contribuyente titular de la actividad
+1442	Clasificación I.A.E. (grupo o epígrafe)
+1443	Si para la imputación temporal de los rendimientos opta por la aplicación del criterio de cobros y pagos, consigne una "X"
+1444	Definición
+1445	Nº de unidades
+1446	Rendimiento por módulo antes de amortización
+1447	Definición
+1448	Nº de unidades
+1449	Rendimiento por módulo antes de amortización
+1450	Definición
+1451	Nº de unidades
+1452	Rendimiento por módulo antes de amortización
+1453	Definición
+1454	Nº de unidades
+1455	Rendimiento por módulo antes de amortización
+1456	Definición
+1457	Nº de unidades
+1458	Rendimiento por módulo antes de amortización
+1459	Definición
+1460	Nº de unidades
+1461	Rendimiento por módulo antes de amortización
+1462	Definición
+1463	Nº de unidades
+1464	Rendimiento por módulo antes de amortización
+1465	Rendimiento neto previo
+1466	Minoración por incentivo al empleo
+1467	Minoración por incentivos a la inversión
+1468	Rendimiento neto minorado
+1469	1. Índice corrector especial
+1470	2. Índice corrector para empresas de pequeña dimensión
+1471	3. Índice corrector de temporada
+1472	4. Índice corrector de exceso
+1473	5. Índice corrector por inicio de nueva actividad
+1474	Rendimiento neto de módulos
+1475	Reducción de carácter general
+1476	Para familias con enfermedad celíaca diagnosticada
+1477	Gastos extraordinarios por circunstancias excepcionales
+1478	Otras percepciones empresariales
+1479	Rendimiento neto de la actividad
+1480	Reducciones de rendimientos generados en más de 2 años u obtenidos de forma notoriamente irregular (Artículo 32.1 y DT 25ª de la Ley del Impuesto)
+1481	Rendimiento neto reducido
+1482	Suma de rendimientos netos reducidos de las actividades económicas (excepto agrícolas, ganaderas y forestales) en estimación objetiva
+1483	Reducción por el ejercicio de determinadas actividades económicas (artículo 32.2.3º de la Ley del Impuesto)
+1484	Rendimiento neto reducido total de las actividades económicas (excepto agrícolas, ganaderas y forestales) en estimación objetiva
+1485	Contribuyente titular de la actividad
+1486	Actividad realizada. Clave
+1487	Si para la imputación temporal opta por el criterio de cobros y pagos, consigne una "X"
+1488	Ganado porcino de carne: Ingresos íntegros
+1489	Índice
+1490	Rendimiento base producto
+1491	Remolacha azucarera: Ingresos íntegros
+1492	Índice
+1493	Rendimiento base producto
+1494	Ganado bovino de carne, ovino de carne, caprino de carne, avicultura y cunicultura: Ingresos íntegros
+1495	Índice
+1496	Rendimiento base producto
+1497	Actividades forestales con un periodo medio de corta superior a 30 años: Ingresos íntegros
+1498	Índice
+1499	Rendimiento base producto
+1500	Ganado bovino de leche: Ingresos íntegros
+1501	Índice
+1502	Rendimiento base producto
+1503	Cereales, cítricos, frutos secos, horticultura, patata, leguminosas, uva para vino de mesa sin denominación de origen, tabaco, productos del olivo y hongos para el consumo humano: Ingresos íntegros
+1504	Índice
+1505	Rendimiento base producto
+1506	Ganado porcino de cría, bovino de cría, ovino de leche, caprino de leche y apicultura: Ingresos íntegros
+1507	Índice
+1508	Rendimiento base producto
+1509	Actividades forestales con un período medio de corta igual o inferior a 30 años: Ingresos íntegros
+1510	Índice
+1511	Rendimiento base producto
+1512	Arroz, uva para vino de mesa con denominación de origen, oleaginosas, flores, plantas ornamentales y uva de mesa: Ingresos íntegros
+1513	Índice
+1514	Rendimiento base producto
+1515	Otras especies ganaderas no comprendidas expresamente en otros números: Ingresos íntegros
+1516	Índice
+1517	Rendimiento base producto
+1518	Actividad forestal dedicada a la extracción de resina: Ingresos íntegros
+1519	Índice
+1520	Rendimiento base producto
+1521	Raíces (excepto remolacha azucarera), tubérculos, forrajes, algodón, frutos no cítricos y otros productos agrícolas no comprendidos expresamente en otros números: Ingresos íntegros
+1522	Índice
+1523	Rendimiento base producto
+1524	Plantas textiles: Ingresos íntegros
+1525	Índice
+1526	Rendimiento base producto
+1527	Actividades accesorias realizadas por agricultores, ganaderos o titulares de actividades forestales: Ingresos íntegros
+1528	Índice
+1529	Rendimiento base producto
+1530	Otros trabajos y servicios accesorios realizados por agricultores, ganaderos o titulares de actividades forestales, excepto servicios de cría, guarda y engorde de ganado (aves incluidas): Ingresos íntegros
+1531	Índice
+1532	Rendimiento base producto
+1533	Servicios de cría, guarda y engorde de ganado (aves incluidas): Ingresos íntegros
+1534	Índice
+1535	Rendimiento base producto
+1536	Total ingresos
+1537	Rendimiento neto previo
+1538	Amortización del inmovilizado material e intangible
+1539	Rendimiento neto minorado
+1540	1. Por utilización de medios de producción ajenos en actividades agrícolas
+1541	2. Por utilización de personal asalariado
+1542	3. Por cultivos realizados en tierras arrendadas
+1543	4. Por piensos adquiridos a terceros en más del 50 por 100
+1544	5. Por actividades de agricultura ecológica
+1545	6. Por cultivos en tierras de regadío que utilicen, a tal efecto, energía eléctrica
+1546	7. Por ser empresa cuyo rdto. neto minorado no supera 9.447,91 euros
+1547	8. Índice corrector en determinadas actividades forestales
+1548	Rendimiento neto de módulos
+1549	Reducción de carácter general
+1550	Diferencia
+1551	Reducción agricultores jóvenes (disposición adicional sexta de la Ley del Impuesto)
+1552	Gastos extraordinarios por circunstancias excepcionales
+1553	Rendimiento neto de la actividad
+1554	Reducciones de rendimientos generados en más de 2 años u obtenidos de forma notoriamente irregular (artículo 32.1 y DT 25ª de la Ley del Impuesto)
+1555	Rendimiento neto reducido
+1556	Por adquisición o rehabilitación de vivienda habitual para determinados colectivos
+1557	Por gastos de formación en que hayan incurrido los contribuyentes que desarrollen trabajos especialmente cualificados, relacionados directa y principalmente con actividades de investigación y desarrollo, científicas o de carácter técnico
+1558	Suma de rendimientos netos reducidos de las actividades agrícolas, ganaderas y forestales en estimación objetiva
+1559	Reducción por el ejercicio de determinadas actividades económicas (artículo 32.2.3º de la Ley del Impuesto)
+1560	Rendimiento neto reducido total de las actividades agrícolas, ganaderas y forestales en estimación objetiva
+1561	Contribuyente que es socio, comunero o partícipe de la entidad
+1562	NIF de la entidad en régimen de atribución de rentas
+1563	Marque una "X" si en la casilla [1562] ha consignado un NIF de otro país
+1564	Porcentaje de participación del contribuyente en la entidad
+1565	Rendimiento neto atribuido por la entidad
+1566	Minoraciones aplicables
+1567	Reducciones aplicables (artículo 26.2 y DT 25.ª de la Ley del Impuesto)
+1568	Rendimiento neto computable
+1569	Rendimiento neto atribuido por la entidad. Importe computable
+1570	Rendimiento derivado de valores de deuda subordinada o de participaciones preferentes
+1571	Rendimiento neto atribuido por la entidad
+1572	Minoraciones aplicables
+1573	Reducción aplicable(artículo 23.2 de la Ley del impuesto)
+1574	Reducciones aplicables (artículos 23.3 y DT 25.ª de la Ley del Impuesto)
+1575	Rendimiento neto computable
+1576	Si para la imputación temporal de los rendimientos opta por la aplicación del criterio de cobros y pagos, consigne una "X"
+1577	Rendimiento neto (estimación directa normal y estimación objetiva)/Rendimiento neto previo (estimación directa simplificada)
+1578	Minoraciones aplicables
+1579	Provisiones deducibles y gastos de difícil justificación (solo estimación directa simplificada) (Téngase en cuenta el límite establecido en el artículo 30.2.ª del Reglamento del Impuesto)
+1580	Reducción aplicable (artículo 32.1 y DT 25.ª de la Ley del Impuesto)
+1581	Reducción aplicable (artículo 32.2.3 de la Ley del Impuesto)
+1582	Reducción aplicable (artículo 32.3 de la Ley del Impuesto)
+1583	Rendimiento neto computable
+1584	Ganancias patrimoniales no derivadas de transmisiones, atribuidas por la entidad
+1585	Pérdidas patrimoniales no derivadas de transmisiones, atribuidas por la entidad
+1586	Ganancias patrimoniales
+1587	Valor de transmisión destinado a constituir una renta vitalicia
+1588	Valor de transmisión al que resulta aplicable la DT 9ª
+1589	Ganancias exentas 50 por 100 (sólo determinados inmuebles urbanos)
+1590	Ganancias exentas por reinversión de rentas vitalicias
+1591	Ganancia exenta por reinversión en entidades de nueva o reciente creación
+1592	Parte de las ganancias patrimoniales susceptibles de reducción (DT 9ª)
+1593	Reducciones aplicables (DT 9ª)
+1594	Ganancias patrimoniales reducidas no exentas
+1595	Ganancias patrimoniales reducidas no exentas imputables a 2025
+1596	Pérdidas patrimoniales atribuidas por la entidad
+1597	Atribución de retenciones de rendimientos de capital mobiliario
+1598	Atribución de retenciones de rendimientos de capital inmobiliario
+1599	Atribución de retenciones de rendimientos de actividades económicas
+1600	Atribución de retenciones de ganancias y pérdidas patrimoniales imputables a 2025
+1601	Suma de rendimientos netos de capital mobiliario (a integrar en la B.I. general), atribuidos
+1602	Suma de rendimientos netos de capital mobiliario (a integrar en la B.I. del ahorro), atribuidos
+1603	Suma de rendimientos derivados de valores de deuda subordinada o de participaciones preferentes (a integrar en la BI del ahorro), atribuidos
+1604	Suma de rendimientos netos del capital inmobiliario, atribuidos
+1605	Suma de rendimientos netos de actividades económicas, atribuidos
+1606	Suma de ganancias patrimoniales no derivadas de transmisiones (a integrar en la B.I. general), atribuidas
+1607	Suma de pérdidas patrimoniales no derivadas de transmisiones (a integrar en la B.I. general), atribuidas
+1608	Suma de ganancias patrimoniales derivadas de transmisiones (a integrar en la B.I. del ahorro), atribuidas
+1609	Suma de pérdidas patrimoniales derivadas de transmisiones (a integrar en la B.I. del ahorro), atribuidas
+1610	Por inversión en vivienda habitual que tenga la consideración de protegida: Importe generado en 2023 pendiente de aplicación
+1611	Importe de deducciones por inversión en vivienda habitual que tenga la consideración de protegida (con derecho a aplicación en ejercicios siguientes): Importe generado en 2024 pendiente de aplicación
+1612	Transmisión intervivos onerosa (venta, permuta, etc.)
+1613	Transmisión intervivos gratuita (donación, liberalidad, etc.)
+1614	Contribuyente que es socio, comunero o partícipe de la entidad
+1615	% Titularidad
+1616	'UR'.- Urbana
+1617	'RU'.- Rústica
+1618	Nº de días
+1619	Situación
+1620	Referencia catastral
+1621	NIF de la entidad en atribución de rentas, o Número de Identificación en el país de residencia en el caso de entidades no residentes
+1622	Marque una "X" si en la casilla [1562] ha consignado un NIF de otro país
+1623	"Plan 2030 de Apoyo al Deporte Base II": Aplicado en esta declaración
+1624	Contribuyente titular del elemento patrimonial transmitido
+1625	Imputación temporal: marque una "X" cuando opte por el criterio de operaciones a plazos o con precio aplazado (Cumplimente el anexo C.1)
+1626	Tipo de elemento patrimonial. Clave
+1627	"Ironman Calella-Barcelona": Aplicado en esta declaración
+1628	Por gastos derivados del arrendamiento de viviendas
+1629	"Barcelona Mobile World Capital": Aplicado en esta declaración
+1630	Por los gastos vitales en que incurran los contribuyentes de hasta 35 años
+1631	Fecha de transmisión (día, mes y año)
+1632	Fecha de adquisición (día, mes y año)
+1633	Valor de transmisión
+1634	Valor de transmisión destinado a constituir una renta vitalicia
+1635	Importe satisfecho en 2021 y/o 2022 que se aplica en el ejercicio
+1636	Valor de transmisión susceptible de reducción (DT 9.ª)
+1637	Valor de adquisición
+1638	Pérdida patrimonial obtenida: diferencia negativa
+1639	Pérdida patrimonial imputable a 2025
+1640	Ganancia patrimonial obtenida: diferencia positiva
+1641	Ganancia exenta 50 por 100 (sólo determinados inmuebles urbanos)
+1642	Ganancia exenta por reinversión en rentas vitalicias
+1643	Por descendientes en caso de fallecimiento de progenitor como consecuencia de accidentes laborales
+1644	Ganancia exenta por reinversión en entidades de nueva o reciente creación
+1645	Ganancia no exenta
+1646	Parte de la ganancia patrimonial susceptible de reducción (DT 9.ª)
+1647	N.º de años de permanencia hasta el 31-12-1994, en su caso
+1648	Reducción aplicable (DT 9.ª de la Ley del Impuesto)
+1649	Ganancia patrimonial reducida no exenta
+1650	Ganancia patrimonial reducida no exenta imputable a 2025
+1651	Parte de la ganancia patrimonial susceptible de reducción (D.A.7ª)
+1652	Reducción (licencia municipal autotaxis en estimación objetiva D.A. 7.ª)
+1653	Ganancia patrimonial reducida
+1654	Ganancia patrimonial reducida no exenta imputable a 2025
+1655	Situación. Clave
+1656	Referencia catastral
+1657	NIF/NIE de la persona/entidad que ha realizado las obras (1)
+1658	NIF/NIE de la persona/entidad que ha realizado las obras (2)
+1659	Fecha del certificado de eficiencia energética anterior
+1660	Cantidades satisfechas en 2025 (respecto de cada inmueble) (**)
+1661	Importe de la deducción por la reducción de la demanda de calefacción y refrigeración
+1662	Importe de la deducción por la reducción de la demanda de calefacción y refrigeración
+1663	Situación. Clave
+1664	Referencia catastral(vivienda 1)
+1665	NIF/NIE de la persona/entidad que ha realizado las obras (1)
+1666	NIF/NIE de la persona/entidad que ha realizado las obras (2)
+1667	Fecha del certificado de eficiencia energética anterior
+1668	Cantidades satisfechas en 2025 (respecto de cada inmueble) (**)
+1669	Importe de la deducción para la mejora en el consumo de energía primaria no renovable
+1670	Importe de la deducción para la mejora en el consumo de energía primaria no renovable
+1671	Contribuyente titular
+1672	Situación. Clave
+1673	Referencia catastral(vivienda 1)
+1674	NIF/NIE de la persona/entidad que ha realizado las obras (1)
+1675	NIF/NIE de la persona/entidad que ha realizado las obras (2)
+1676	Fecha del certificado de eficiencia energética anterior
+1677	Cantidades satisfechas en 2025 (respecto de cada inmueble)
+1678	Base de la deducción (límite anual máximo: 5.000 euros)
+1679	Importe de la deducción: 60 por 100
+1680	Exceso de las cantidades satisfechas en el ejercicio 2025 con derecho a deducción (a deducir en los 4 ejercicios siguientes)(cumplimente el anexo C.5)
+1681	Reserva para Inversiones en las Illes Balears 2023: Importe de las dotaciones
+1682	Reserva para Inversiones en las Illes Balears 2023: Año de la dotación
+1683	Por inversión en la adquisición de acciones y participaciones sociales de nuevas entidades o de reciente creación
+1684	Reserva para Inversiones en las Illes Balears 2023: Inversiones previstas en las letras A y B del apartado 4
+1685	Reserva para Inversiones en las Illes Balears 2023: Inversiones previstas en la letra C del apartado 4
+1686	Por actividades de innovación tecnológica (art. 35.2 LIS): Aplicado en esta declaración
+1687	Por inversiones en producciones cinematográficas extranjeras en España (art. 36.2 de la LIS) (**): Aplicado en esta declaración
+1688	Por inversiones en producciones de espectáculos en vivo de artes escénicas y musicales (art. 36.3 LIS). Deducción para el productor: Aplicado en esta declaración
+1689	Reserva para Inversiones en las Illes Balears 2023: Pendiente de materializar
+1690	Importe generado en 2025 pendiente de aplicación
+1691	Importe generado en 2025 pendiente de aplicación
+1692	Ejercicio 2022: Pendiente de aplicación al principio del periodo
+1693	Ejercicio 2022: Aplicado en esta declaración
+1695	Ejercicio 2023: Pendiente de aplicación al principio del periodo
+1696	Ejercicio 2023: Aplicado en esta declaración
+1697	Ejercicio 2023: Pendiente de aplicación en ejercicios futuros
+1698	Por determinados gastos relativos a personas mayores de 65 años o a personas con discapacidad
+1699	NIF de la persona contratada, residencia o Centro de día 1
+1700	NIF de la persona contratada, residencia o Centro de día 2
+1701	Por residencia habitual en un municipio afectado por riesgo de despoblamiento
+1702	Por destinar cantidades a paliar los daños materiales sobre la vivienda habitual derivados del temporal
+1703	Importe generado en 2025
+1704	Por aportaciones a los fondos propios de entidades que desarrollen actividades económicas
+1705	Importe generado en 2025
+1706	Por el arrendamiento de viviendas vacías (información adicional en el anexo B.13)
+1707	Por gastos de traslado por razón de estudios en municipios afectados por riesgo de despoblamiento en Cantabria
+1708	Por inversiones de nuevos contribuyentes procedentes del extranjero (información adicional en el anexo B.15)
+1709	Importe satisfecho en 2022 pendiente de aplicación en ejercicios futuros
+1710	Por gastos de educación
+1711	Por ayuda doméstica
+1712	Código cuenta cotización
+1713	Importe generado en 2024 pendiente de aplicación
+1714	Importe generado en 2025
+1715	Importe generado en 2025 pendiente de aplicación
+1716	Para el fomento de la autoocupación
+1717	Importe generado en 2025 pendiente de aplicación
+1718	Por nacimiento
+1719	Abono anticipado de la deducción por nacimiento
+1720	Para el arrendador de bienes inmuebles destinados a vivienda permanente en el territorio de las Illes Balears. Otros gastos
+1721	Por adopción
+1722	Por inversiones en producciones cinematográficas y series audiovisuales españolas (art. 36.1 de la LIS). Deducción para el financiador : Aplicado en esta declaración
+1723	Por inversiones en producciones de espectáculos en vivo de artes escénicas y musicales (art. 36.3 LIS). Deducción para el financiador : Aplicado en esta declaración
+1724	NIF del productor 1
+1725	NIF del productor 2
+1726	NIF del productor 3
+1727	Por actividades de innovación tecnológica (art. 35.2 LIS): Aplicado en esta declaración
+1728	Por inversiones en producciones cinematográficas extranjeras en España (art. 36.2 de la LIS) : Aplicado en esta declaración
+1729	Por inversiones en producciones de espectáculos en vivo de artes escénicas y musicales (art. 36.3 LIS). Deducción para el productor: Aplicado en esta declaración
+1730	Por inversiones en producciones cinematográficas y series audiovisuales españolas (art. 36.1 de la LIS). Deducción para el financiador(**): Aplicado en esta declaración
+1731	Por inversiones en producciones de espectáculos en vivo de artes escénicas y musicales (art. 36.3 LIS). Deducción para el productor: Aplicado en esta declaración
+1732	NIF del productor 1
+1733	NIF del productor 2
+1734	NIF del productor 3
+1735	Contribuyente titular
+1736	Tipo de ayuda pública
+1737	Año en el que se ha obtenido la ayuda pública
+1738	Importe total de la ayuda pública percibida
+1739	Importe de la ayuda pública aplicada en el ejercicio
+1740	Importe pendiente de imputación
+1741	Hijo/Hija 1 : Importe de las anualidades por alimentos satisfechas
+1742	Hijo/Hija 1 : NIF/NIE del otro progenitor
+1743	Hijo/Hija 1 : Si no tiene NIF o NIE, marque con una "X"
+1744	Hijo/Hija 2 : Importe de las anualidades por alimentos satisfechas
+1745	Hijo/Hija 2 : NIF/NIE del otro progenitor
+1746	Hijo/Hija 2 : Si no tiene NIF o NIE, marque con una "X"
+1747	Hijo/Hija 3 : NIF/NIE
+1748	Hijo/Hija 3 : Si no tiene NIF o NIE, marque con una "X"
+1749	Hijo/Hija 3 : Importe de las anualidades por alimentos satisfechas
+1750	Hijo/Hija 3 : NIF/NIE del otro progenitor
+1751	Hijo/Hija 3 : Si no tiene NIF o NIE, marque con una "X"
+1752	Hijo/Hija 4 : NIF/NIE
+1753	Hijo/Hija 4 : Si no tiene NIF o NIE, marque con una "X"
+1754	Hijo/Hija 4 : Importe de las anualidades por alimentos satisfechas
+1755	Hijo/Hija 4 : NIF/NIE del otro progenitor
+1756	Hijo/Hija 4 : Si no tiene NIF o NIE, marque con una "X"
+1757	Hijo/Hija 5 : NIF/NIE
+1758	Hijo/Hija 5 : Si no tiene NIF o NIE, marque con una "X"
+1759	Hijo/Hija 5 : Importe de las anualidades por alimentos satisfechas
+1760	Hijo/Hija 5 : NIF/NIE del otro progenitor
+1761	Hijo/Hija 5 : Si no tiene NIF o NIE, marque con una "X"
+1762	Hijo/Hija 1 : NIF/NIE del pagador de las anualidades
+1763	Por ocupación de plazas declaradas de difícil cobertura
+1764	Fecha del certificado de eficiencia energética posterior
+1765	Demanda energética de calefacción y refrigeración anterior
+1766	Demanda energética de calefacción y refrigeración posterior
+1767	Fecha del certificado de eficiencia energética posterior
+1768	Consumo de energía primaria no renovable anterior
+1769	Consumo de energía primaria no renovable posterior
+1770	Letra de calificación energética anterior (consumo de energía)
+1771	Letra de calificación energética posterior (consumo de energía)
+1772	Fecha del certificado de eficiencia energética posterior
+1773	Consumo de energía primaria no renovable anterior
+1774	Consumo de energía primaria no renovable posterior
+1775	Letra de calificación energética anterior (consumo de energía)
+1776	Letra de calificación energética posterior (consumo de energía)
+1777	Base de la deducción aplicada en 2021, 2022, 2023 y 2024
+1778	Excesos pendientes de deducir procedentes del ejercicio 2021, 2022, 2023 y 2024
+1779	Importe con derecho a la deducción por obras realizadas en edificios de uso predominantemente residencial en 2025
+1780	Reserva para Inversiones en las Illes Balears 2024: Importe de las dotaciones
+1781	Reserva para Inversiones en las Illes Balears 2024: Año de la dotación
+1782	Reserva para Inversiones en las Illes Balears 2024: Inversiones previstas en las letras A y B del apartado 4
+1783	Reserva para Inversiones en las Illes Balears 2024: Inversiones previstas en la letra C del apartado 4
+1784	Reserva para Inversiones en las Illes Balears 2024: Pendiente de materializar
+1785	Destinada a los enfermos de ELA
+1786	Hijo/Hija 2 : NIF/NIE del pagador de las anualidades
+1787	Hijo/Hija 3 : NIF/NIE del pagador de las anualidades
+1788	Hijo/Hija 4 : NIF/NIE del pagador de las anualidades
+1789	Hijo/Hija 5 : NIF/NIE del pagador de las anualidades
+1790	Compensación entre cónyuges: IBAN
+1791	Compensación entre cónyuges: SEPA
+1792	Compensación entre cónyuges: SWIFT
+1793	Código/Code SWIFT/BIC
+1794	Número de cuenta / Account no
+1795	Banco/Name of the bank
+1796	Dirección del Banco/Address of the bank
+1797	Ciudad/City
+1799	Código País/Country code
+1800	Contribuyente titular de las monedas virtuales transmitidas
+1801	Imputación temporal: marque una "X" cuando opte por el criterio de operaciones a plazos o con precio aplazado (Cumplimente el anexo C.1)
+1802	Denominación de la moneda virtual que se transmite (bitcoins, ethereum, tether, Binance Coin, USD Coin, XRP, Cardano, Solana, terra, avalanche, etc)
+1803	Identificación de lo recibido a cambio. Clave tipo de contraprestación
+1804	Valor de transmisión
+1805	Valor de transmisión destinado a constituir una renta vitalicia
+1806	Valor de adquisición
+1807	Pérdida patrimonial obtenida: diferencia negativa
+1808	Pérdida patrimonial imputable a 2025
+1809	Ganancia patrimonial obtenida: diferencia positiva
+1810	Ganancia exenta por reinversión en rentas vitalicias
+1811	Ganancia no exenta
+1812	Ganancia no exenta imputable a 2025
+1813	Suma de pérdidas patrimoniales derivadas de transmisiones de monedas virtuales
+1814	Suma de ganancias patrimoniales derivadas de transmisiones de monedas virtuales
+1815	Contribuyente titular del elemento patrimonial transmitido
+1816	Imputación temporal: marque una "X" cuando opte por el criterio de operaciones a plazos o con precio aplazado (Cumplimente el anexo C.1)
+1817	Tipo de elemento patrimonial. Clave (I: Inmueble en propiedad O= otros derechos reales sobre bienes inmuebles)
+1818	Situación. Clave
+1819	Referencia catastral 1
+1820	Referencia catastral 2
+1821	Referencia catastral 3
+1822	Transmisión intervivos onerosa (venta, permuta, etc.)
+1823	Transmisión intervivos gratuita (donación, liberalidad, etc.)
+1824	Fecha de transmisión (día, mes y año)
+1825	Fecha de adquisición (día, mes y año)
+1826	Valor de transmisión
+1827	Valor de transmisión destinado a constituir una renta vitalicia
+1828	Valor de transmisión de la vivienda habitual susceptible de reinversión a efectos de la exención por reinversión en vivienda habitual
+1829	Valor de transmisión susceptible de reducción (DT 9.ª)
+1830	Valor de adquisición
+1831	Pérdida patrimonial obtenida: diferencia negativa
+1832	Pérdida patrimonial imputable a 2025
+1833	Ganancia patrimonial obtenida: diferencia positiva
+1834	Ganancia exenta por reinversión en rentas vitalicias
+1835	Ganancia exenta por reinversión en vivienda habitual
+1836	Ganancia no exenta
+1837	Parte de la ganancia patrimonial susceptible de reducción (DT 9.ª)
+1838	N.º de años de permanencia hasta el 31-12-1994, en su caso
+1839	Reducción aplicable (DT 9.ª de la Ley del Impuesto)
+1840	Ganancia patrimonial reducida no exenta
+1841	Ganancia patrimonial reducida no exenta imputable a 2025
+1842	Ganancia patrimonial no exenta
+1843	Ganancia patrimonial no exenta imputable a 2025
+1844	Suma de pérdidas patrimoniales derivadas de transmisiones de inmuebles y derechos reales sobre inmuebles
+1845	Suma de ganancias patrimoniales derivadas de transmisiones de inmuebles y derechos reales sobre inmuebles no afectos a actividades económicas
+1846	Suma de ganancias patrimoniales derivadas de transmisiones de inmuebles y derechos reales sobre inmuebles afectos a actividades económicas
+1847	Importe total de la deducción por residencia habitual y efectiva en la isla de La Palma
+1848	Por el cuidado de descendientes o adoptados de hasta 25 años de edad
+1849	Por emancipación de jóvenes de hasta 35 años de edad
+1850	Por residencia en determinados municipios
+1853	Contribuyente con derecho a deducción
+1854	Ejercicio 2024: Pendiente de aplicación al principio del periodo
+1855	Ejercicio 2024: Aplicado en esta declaración
+1856	Ejercicio 2024: Pendiente de aplicación en ejercicios futuros
+1857	Cantidades satisfechas en el ejercicio 2025 pendientes de deducir en los 4 ejercicios siguientes
+1858	Contribuyente titular
+1859	Nº total años de cobro pendiente
+1860	Último año de cobro
+1861	Año de imputación
+1862	Importe a percibir
+1863	Ganancia patrimonial pendiente de imputación
+1864	Pérdida patrimonial pendiente de imputación
+1865	Año de imputación
+1866	Importe a percibir
+1867	Ganancia patrimonial pendiente de imputación
+1868	Pérdida patrimonial pendiente de imputación
+1869	Año de imputación
+1870	Importe a percibir
+1871	Ganancia patrimonial pendiente de imputación
+1872	Pérdida patrimonial pendiente de imputación
+1873	Año de imputación
+1874	Importe a percibir
+1875	Ganancia patrimonial pendiente de imputación
+1876	Pérdida patrimonial pendiente de imputación
+1877	Resto importe a percibir
+1878	Resto ganancia patrimonial pendiente de imputación
+1879	Resto perdida patrimonial pendiente de imputación
+1880	Contribuyente titular
+1881	Nº total años de cobro pendiente
+1882	Último año de cobro
+1883	Referencia castastral 1
+1884	Referencia castastral 2
+1885	Referencia castastral 3
+1886	Año de imputación
+1887	Importe a percibir
+1888	Ganancia patrimonial pendiente de imputación
+1889	Pérdida patrimonial pendiente de imputación
+1890	Año de imputación
+1891	Importe a percibir
+1892	Ganancia patrimonial pendiente de imputación
+1893	Pérdida patrimonial pendiente de imputación
+1894	Año de imputación
+1895	Importe a percibir
+1896	Ganancia patrimonial pendiente de imputación
+1897	Pérdida patrimonial pendiente de imputación
+1898	Año de imputación
+1899	Importe a percibir
+1900	Ganancia patrimonial pendiente de imputación
+1901	Pérdida patrimonial pendiente de imputación
+1902	Resto importe a percibir
+1903	Resto ganancia patrimonial pendiente de imputación
+1904	Resto perdida patrimonial pendiente de imputación
+1906	Por los gastos en intereses por la financiación ajena de la adquisición de primera vivienda habitual por menores de 40 años
+1907	Código del municipio
+1908	Por inversión en adquisición de acciones y participaciones sociales como consecuencia de acuerdos de constitución de sociedades o ampliación de capital en las sociedades mercantiles
+1909	Por inversión en entidades de la economía social
+1910	Por intereses de financiación ajena para la inversión en vivienda habitual para jóvenes
+1911	Importe real de la transmisión
+1912	Gastos y tributos inherentes a la transmisión satisfechos por el transmitente
+1913	Importe real de la adquisición
+1914	Gastos y tributos inherentes a la adquisición satisfechos por el adquirente
+1915	Amortizaciones
+1916	Categoría
+1917	Tipo (**)
+1918	NIF/NIE de la persona/entidad vendedora
+1919	Valor de adquisición del vehículo
+1920	Precio de venta del vehículo adquirido sin IVA o IGIC
+1921	Importe de los gastos y tributos inherentes a la adquisición del vehículo
+1922	Cantidades subvencionadas o que fueran a serlo a través de un programa de ayudas públicas
+1923	Matrícula
+1924	Fecha de matriculación
+1925	Importe de la cantidad a cuenta de la futura adquisición del vehículo
+1926	Fecha del pago a cuenta
+1927	Importe de la deducción por la adquisición de vehículos eléctricos "enchufables" y de pila de combustible
+1928	Número de identificación del préstamo
+1929	Situación. Clave
+1930	Referencia catastral (inmueble 1)
+1931	NIF/NIE de la persona/entidad que ha realizado la instalación (1)
+1932	Fecha en la que finaliza la instalación
+1933	Cantidades satisfechas desde el 30 de junio de 2023 (respecto de cada instalación) (**)
+1934	Cantidades subvencionadas a través de un programa de ayudas públicas
+1935	Importe de la deducción para la mejora en el consumo de energía primaria no renovable
+1936	Año de viudedad
+1937	Reserva para Inversiones en las Illes Balears 2025: Importe de las dotaciones
+1938	Reserva para Inversiones en las Illes Balears 2025: Año de la dotación
+1939	Reserva para Inversiones en las Illes Balears 2025: Inversiones previstas en las letras A y B del apartado 4
+1940	Reserva para Inversiones en las Illes Balears 2025: Inversiones previstas en la letra C del apartado 4
+1941	Reserva para Inversiones en las Illes Balears 2025: Pendiente de materializar
+1942	Inversiones anticipadas de futuras dotaciones a la Reserva para inversiones en las Illes Balears, efectuadas en 2025: Inversiones previstas en las letras A y B del apartado 4
+1943	Inversiones anticipadas de futuras dotaciones a la Reserva para inversiones en las Illes Balears, efectuadas en 2025: Inversiones previstas en la letra C del apartado 4
+1944	"Inauguración de la Galería de las Colecciones Reales": Aplicado en esta declaración
+1946	Código del municipio
+1947	"60 aniversario del Festival Porta Ferrada": Aplicado en esta declaración
+1948	"Programa EN PLAN BIEN": Aplicado en esta declaración
+1950	"Ryder Cup 2031": Aplicado en esta declaración
+1951	"Open Barcelona-Trofeo Conde de Godó": Aplicado en esta declaración
+1952	"125 aniversario del Real Club de Tenis Barcelona": Aplicado en esta declaración
+1953	"750 aniversario del Consolat del Mar": Aplicado en esta declaración
+1954	"Congreso de la Unión Internacional de Arquitectos": Aplicado en esta declaración
+1955	"Festival Internacional Sónar de Música, Creativitat i Tecnologia": Aplicado en esta declaración
+1956	"XXXVII Copa América Barcelona": Aplicado en esta declaración
+1957	"Programa deportivo 'RETO DE'": Aplicado en esta declaración
+1958	Importe generado en 2023 pendiente de aplicación
+1959	Por cantidades satisfechas en determinados gastos de salud
+1960	Por cantidades satisfechas en gastos asociados a la práctica del deporte y actividades saludables
+1961	Importe generado en 2022 pendiente de aplicación
+1962	Por cantidades invertidas a partir de 2023 en instalaciones de autoconsumo o de generación de energía eléctrica o térmica a través de fuentes renovables
+1963	Importe generado en 2025
+1964	Importe generado en 2025 pendiente de aplicación
+1965	Importe generado en 2024 pendiente de aplicación
+1966	Contribuyente titular
+1967	Año en el que se percibe la retribución en especie
+1968	Retribución en especie (no exenta por superar la cuantía prevista en al artículo 42.3.f) y pendientes de imputación de acuerdo con lo dispuesto en el artículo 14.2.m) de la Ley del impuesto): Valoración
+1969	Retribución en especie (no exenta por superar la cuantía prevista en al artículo 42.3.f) y pendientes de imputación de acuerdo con lo dispuesto en el artículo 14.2.m) de la Ley del impuesto): Ingresos a cuenta
+1970	Retribución en especie (no exenta por superar la cuantía prevista en al artículo 42.3.f) y pendientes de imputación de acuerdo con lo dispuesto en el artículo 14.2.m) de la Ley del impuesto): Ingresos a cuentarepercutidos
+1971	Retribución en especie (no exenta por superar la cuantía prevista en al artículo 42.3.f) y pendientes de imputación de acuerdo con lo dispuesto en el artículo 14.2.m) de la Ley del impuesto): Importe íntegro
+1972	Contribuyente titular del elemento patrimonial transmitido
+1973	Tipo de operación (1: Fusión; 2: Escisión; 3: Canje de Valores; 4: Aportación no dineraria de rama de actividad; 5: Aportación no dineraria de otros elementos patrimoniales)
+1974	NIF
+1975	Si no tiene NIF,marque con una "X"
+1976	Denominación social
+1977	Tipo de elemento patrimonial transmitido (1: Acciones o participaciones; 2: Bienes Inmuebles; 3: Otros elementos patrimoniales)
+1978	NIF
+1979	Si no tiene NIF,marque con una "X"
+1980	Denominación social
+1981	Situación (clave)
+1982	Referencia catastral
+1983	Descripción
+1984	Valor de adquisición del elemento patrimonial transmitido (valor de adquisición a efectos fiscales)
+1985	Fecha de adquisición del elemento patrimonial transmitido
+1986	Valor de Mercado del elemento patrimonial transmitido
+1987	Fecha de la operación (fecha de inscripción de la escritura pública en que se documenta la operación en el Registro Mercantil)
+1988	Ganancia patrimonial diferida (Capítulo VII del Título VII de la Ley del Impuesto sobre Sociedades)
+1989	Pérdida patrimonial diferida (Capítulo VII del Título VII de la Ley del Impuesto sobre Sociedades)
+1990	Deducción por nacimiento: Importe de la deducción
+1991	Deducción por nacimiento: Importe del abono anticipado
+1992	Deducción por nacimiento: Importe pendiente a solicitar por el contribuyente
+1993	Deducción por nacimiento: Importe del cobro anticipado a regularizar
+1994	Deducción por adopción: Importe de la deducción
+1995	Deducción por adopción: Importe pendiente a solicitar por el contribuyente
+1996	Si no tiene referencia catastral, marque con una 'X' esta casilla
+1997	Importe de la inversión con derecho a deducción
+1998	Si no tiene referencia catastral, marque con una 'X' esta casilla
+1999	Importe de la inversión con derecho a deducción
+2000	Importe total de las cantidades invertidas con derecho a deducción
+2001	Importe total de la deducción
+2002	Por alquiler de la vivienda habitual de víctimas de violencia machista
+2003	Por inversión en sociedades cooperativas agrarias y de vivienda
+2004	Importe generado en 2025
+2005	Importe generado en 2025 pendiente de aplicación
+2006	Para arrendadores de viviendas vacías (información adicional en el anexo B.13)
+2007	Por inversiones en la rehabilitación de viviendas en zonas rurales para ser destinadas a su alquiler
+2008	Por donaciones de dinero a entidades culturales, artísticas y para patrocinio a deportistas
+2009	Para contribuyentes que trasladen su residencia habitual a Extremadura
+2010	Por la obtención de ayudas o subvenciones otorgadas por la C. A. de Extremadura a las personas con ELA
+2011	Destinadas a los enfermos de ELA y sus familiares
+2012	Importe generado en 2024 pendiente de aplicación
+2013	Importe generado en 2023 pendiente de aplicación
+2014	Importe generado en 2024 pendiente de aplicación
+2015	Importe generado en 2024 pendiente de aplicación
+2016	Código Cuenta de Cotización
+2017	Precio de adquisición/cantidades invertidas
+2018	Año de adquisición
+2019	Fecha de efectos título de familia numerosa
+2020	Por incremento de los costes de la financiación ajena para la inversión en vivienda habitual derivado del alza de los tipos de interés
+2021	Por el arrendamiento de viviendas vacías(información adicional en el anexo B.13)
+2022	Importe generado en 2024 pendiente de aplicación
+2023	Importe generado en 2024 pendiente de aplicación
+2024	Ejercicio 2021: Pendiente de aplicación al principio del periodo
+2025	Ejercicio 2021: Aplicado en esta declaración
+2026	Por cambio de residencia a un municipio en riesgo de despoblación
+2027	Por adquisición de vivienda habitual en municipios en riesgo de despoblación
+2028	Precio de adquisición/cantidades invertidas
+2029	Año de adquisición
+2030	Por inversiones de nuevos contribuyentes procedentes del extranjero
+2031	Importe generado en 2025
+2032	Importe generado en 2025 pendiente de aplicación
+2033	Por conciliación. Ascendientes mayores de 65 años
+2034	Código cuenta de cotización
+2035	Por familia monoparental
+2036	Por gastos de enseñanza de idiomas
+2037	Por gastos de acceso a Internet
+2038	Importe generado en 2025
+2039	Importe generado en 2025 pendiente de aplicación
+2040	NIF de la guardería autorizada 1
+2041	Importe abonado 1
+2042	NIF de la guardería autorizada 1
+2043	Importe abonado 2
+2044	NIF/NIE 1
+2045	NIF/NIE 3
+2046	NIF/NIE 3
+2047	NIF/NIE 4
+2048	Ejercicio 2022: Pendiente de aplicación en ejercicios futuros
+2049	Por gastos derivados de la adecuación de un inmueble con destino al arrendamiento como vivienda habitual
+2050	Por la puesta de viviendas en el mercado de arrendamiento de viviendas habituales (información adicional en el anexo B.13)
+2051	Por cuotas satisfechas a la Seguridad Social por la contratación de empleados o empleadas de hogar
+2052	NIF/NIE 1
+2053	NIF/NIE 3
+2054	NIF/NIE 3
+2055	NIF/NIE 4
+2056	De cuotas satisfechas a organizaciones profesionales agrarias
+2057	Para fomentar la fijación de población ocupada en el medio rural
+2058	Importe generado en 2025
+2059	Importe generado en 2025 pendiente de aplicación
+2060	"Barcelona 2026 Capital Mundial de la Arquitectura": Aplicado en esta declaración
+2061	"Rally Islas Canarias": Aplicado en esta declaración
+2062	NIF/NIE del arrendador 1
+2063	Marque una "X" si en la casilla [2062] ha consignado un NIF de otro país
+2064	Referencia catastral 1
+2065	Si no tiene referencia catastral, marque con una 'X' esta casilla
+2066	NIF del Colegio Mayor/Menor/Residencia de estudiantes 1
+2067	NIF/NIE del arrendador 2
+2068	Marque una "X" si en la casilla [2067] ha consignado un NIF de otro país
+2069	Referencia catastral 2
+2070	Si no tiene referencia catastral, marque con una 'X' esta casilla
+2071	NIF del Colegio Mayor/Menor/Residencia de estudiantes 2
+2072	Referencia catastral 1
+2073	Si no tiene referencia catastral, marque con una 'X' esta casilla
+2074	Referencia catastral 2
+2075	Si no tiene referencia catastral, marque con una 'X' esta casilla
+2076	Referencia catastral 3
+2077	Si no tiene referencia catastral, marque con una 'X' esta casilla
+2078	NIF de la entidad 1
+2079	Importe de la inversión con derecho a deducción
+2080	NIF de la entidad 2
+2081	Importe de la inversión con derecho a deducción
+2082	Importe total de las cantidades invertidas con derecho a deducción
+2083	Importe total de la deducción
+2084	Contribuyente con derecho a deducción
+2085	NIF prestador del servicio médico o sanitario 1
+2086	Importe anual satisfecho
+2087	NIF prestador del servicio médico o sanitario 2
+2088	Importe anual satisfecho
+2089	NIF prestador del servicio médico o sanitario 3
+2090	Importe anual satisfecho
+2091	NIF prestador del servicio médico o sanitario 4
+2092	Importe anual satisfecho
+2093	NIF prestador del servicio médico o sanitario 5
+2094	Importe anual satisfecho
+2095	NIF prestador del servicio médico o sanitario 6
+2096	Importe anual satisfecho
+2097	NIF prestador del servicio médico o sanitario 7
+2098	Importe anual satisfecho
+2099	NIF prestador del servicio médico o sanitario 8
+2100	Importe anual satisfecho
+2101	Importe anual satisfecho por adquisición de aparatos y complementos destinados a suplir deficiencias físicas
+2102	Importe total de las cantidades invertidas con derecho a deducción
+2103	Importe total de la deducción
+2104	Contribuyente con derecho a deducción
+2105	NIF prestador del servicio 1
+2106	Importe anual satisfecho
+2107	NIF prestador del servicio 2
+2108	Importe anual satisfecho
+2109	NIF prestador del servicio 3
+2110	Importe anual satisfecho
+2111	NIF prestador del servicio 4
+2112	Importe anual satisfecho
+2113	NIF prestador del servicio 5
+2114	Importe anual satisfecho
+2115	NIF prestador del servicio 6
+2116	Importe anual satisfecho
+2117	NIF prestador del servicio 7
+2118	Importe anual satisfecho
+2119	NIF prestador del servicio 8
+2120	Importe anual satisfecho
+2121	Importe total de las cantidades invertidas con derecho a deducción
+2122	Importe total de la deducción
+2123	Contribuyente con derecho a deducción
+2124	NIF prestador del servicio de reparación y conservación 1
+2125	Importe anual satisfecho
+2126	NIF prestador del servicio de reparación y conservación 2
+2127	Importe anual satisfecho
+2128	NIF prestador del servicio de reparación y conservación 3
+2129	Importe anual satisfecho
+2130	NIF prestador del servicio de reparación y conservación 4
+2131	Importe anual satisfecho
+2132	NIF prestador del servicio de reparación y conservación 5
+2133	Importe anual satisfecho
+2134	NIF prestador del servicio de reparación y conservación 6
+2135	Importe anual satisfecho
+2136	NIF prestador del servicio de reparación y conservación 7
+2137	Importe anual satisfecho
+2138	NIF prestador del servicio de reparación y conservación 8
+2139	Importe anual satisfecho
+2140	Importe anual satisfecho de otros gastos
+2141	Importe total de las cantidades invertidas con derecho a deducción
+2142	Importe total de la deducción
+2143	NIF de la entidad 1
+2144	Importe de la inversión con derecho a deducción
+2145	NIF de la entidad 2
+2146	Importe de la inversión con derecho a deducción
+2147	Importe total de las cantidades invertidas con derecho a deducción
+2148	Importe total de la deducción
+2149	Por cristales graduados, lentes de contacto y soluciones de limpieza
+2150	Por gastos asociados a la práctica del deporte y actividades saludables
+2151	Por gastos asociados a las Enfermedades Raras
+2152	Por inversión en entidades de economía social
+2153	Por gastos veterinarios
+2154	Número de matrícula del vehículo
+2155	Importe de la deducción
+2156	Importe generado en 2025
+2157	Por gastos en la instalación de infraestructuras de recarga de vehículos eléctricos
+2158	Referencia catastral
+2159	Si no tiene referencia catastral, marque con una 'X' esta casilla
+2162	Importe generado en 2025
+2163	Importe generado en 2024 pendiente de aplicación
+2164	Importe generado en 2025 pendiente de aplicación
+2165	Importe generado en 2025 pendiente de aplicación
+2166	Importe generado en 2024 pendiente de aplicación
+2167	NIF de la entidad 1
+2168	Importe de la inversión con derecho a deducción
+2169	NIF de la entidad 2
+2170	Importe de la inversión con derecho a deducción
+2171	Importe total de las cantidades invertidas con derecho a deducción
+2172	Importe total de la deducción
+2173	Referencia catastral 1
+2174	Si no tiene referencia catastral, marque con una 'X' esta casilla
+2175	Importe de la inversión con derecho a deducción
+2176	Referencia catastral 2
+2177	Si no tiene referencia catastral, marque con una 'X' esta casilla
+2178	Importe de la inversión con derecho a deducción
+2179	NIF de la entidad 1
+2180	Importe de la inversión con derecho a deducción
+2181	NIF de la entidad 2
+2182	Importe de la inversión con derecho a deducción
+2183	Importe total de las cantidades invertidas con derecho a deducción
+2184	Importe total de la deducción
+2185	Contribuyente con derecho a deducción
+2186	NIF prestador del servicio 1
+2187	Importe anual satisfecho
+2188	NIF prestador del servicio 2
+2189	Importe anual satisfecho
+2190	NIF prestador del servicio 3
+2191	Importe anual satisfecho
+2192	NIF prestador del servicio 4
+2193	Importe anual satisfecho
+2194	NIF prestador del servicio 5
+2195	Importe anual satisfecho
+2196	NIF prestador del servicio 6
+2197	Importe anual satisfecho
+2198	NIF prestador del servicio 7
+2199	Importe anual satisfecho
+2200	NIF prestador del servicio 8
+2201	Importe anual satisfecho
+2202	Importe total satisfecho en 2025
+2203	Importe satisfecho que se aplica en el ejercicio
+2204	Importe satisfecho en 2025 pendiente de aplicación en ejercicios futuros
+2205	NIF/NIE del arrendador 1
+2206	Marque una 'X' si en la casilla [2205] ha consignado un NIF de otro país
+2207	Cantidades satisfechas
+2208	NIF/NIE del arrendador 2
+2209	Marque una 'X' si en la casilla [2208] ha consignado un NIF de otro país
+2210	Cantidades satisfechas
+2211	Importe total satisfecho
+2212	Cantidades satisfechas con derecho a deducción
+2213	Importe de la deducción autonómica por arrendamiento
+2214	Titular de la cuenta
+2215	Fecha de apertura
+2216	Identificación de la cuenta
+2217	Marque una "X" si se trata de cuenta abierta en el extranjero
+2218	Incremento del saldo en el ejercicio
+2219	Titular de la cuenta
+2220	Fecha de apertura
+2221	Identificación de la cuenta
+2222	Marque una "X" si se trata de cuenta abierta en el extranjero
+2223	Incremento del saldo en el ejercicio
+2224	Contribuyente titular de las acciones o participaciones
+2225	NIF de la sociedad o fondo de inversión
+2226	Denominación de los valores transmitidos
+2227	Importe global de las transmisiones efectuadas en 2025
+2228	Valor de transmisión destinado a constituir una renta vitalicia
+2229	Importe global de las adquisiciones
+2230	Ganancias patrimoniales
+2231	Ganancias exentas por reinversión de rentas vitalicias
+2232	Ganancias patrimoniales no exentas
+2233	Pérdidas patrimoniales
+2234	Pérdidas patrimoniales imputables a 2025
+2235	Suma de ganancias patrimoniales derivadas de transmisiones o reembolsos de acciones o participaciones emitidas por instituciones de inversión colectiva, a que se refiere el artículo 75.3.j) del Reglamento del Impuesto
+2236	Suma de pérdidas patrimoniales derivadas de transmisiones o reembolsos de acciones o participaciones emitidas por instituciones de inversión colectiva, a que se refiere el artículo 75.3.j) del Reglamento del Impuesto
+2237	Para compensar los gastos derivados de una vivienda ocupada ilegalmente o por razón de suspensión del lanzamiento (no aplicable a contribuyentes fallecidos con anterioridad al 25 de julio de 2025)
+2238	Por las subvenciones y/o ayudas obtenidas como consecuencia de los daños causados por los incendios forestales que provocaron la activación del PEIFOGA en Situación 2 ocurridos en Galicia en 2025
+2239	Por las ayudas y subvenciones recibidas por personas con diagnóstico de esclerosis lateral amiotrófica o con sus fenotipos
+2240	Por la adquisición de libros de texto y material escolar
+2241	Por las ayudas recibidas por las personas afectadas por la talidomida en España durante el período 1950-1985
+2242	Por gastos derivados de la enfermedad celíaca diagnosticada
+2243	Referencia castastral 4
+2244	Nº de colegiado / Código Numérico Personal del médico
+2245	Nº de colegiado / Código Numérico Personal del médico
+2246	Por inversión en la adquisición de acciones y participaciones sociales de nuevas entidades o de reciente creación
+2247	Nº de colegiado / Código Numérico Personal del médico
+2248	Por enfermedad celíaca diagnosticada

@@ -1,0 +1,915 @@
+# Year-aware aliases for real Modelo 100 (IRPF) filings, tax years 2012-2025.
+# Box numbers come from AEAT's published record layouts (2012-2019) and box dictionaries (2020-2025):
+#   https://sede.agenciatributaria.gob.es/Sede/ayuda/disenos-registro/modelos-100-199.html
+# Matched by official description; confirm against your own forms before relying on them.
+# Years after 2025 are left unmapped on purpose: add them once their dictionary is checked.
+# Synthetic samples, tests and eval use casilla_aliases.demo.yaml instead.
+
+# Box numbers are reused with other meanings across years, so there is no per-number label catalogue
+# (answers show the name read from that year's filing) and no redirecting between numbers.
+remap: false
+# official AEAT box names per year (scripts/build_casilla_labels.py), relative to this file
+labels: casilla_labels
+casillas: {}
+
+# The synthetic base rules are left out: a real general or savings base has many more components.
+reconcile:
+  - net_tax_not_above_gross_tax_state
+  - net_tax_not_above_gross_tax_regional
+  - result_equals_net_tax_minus_withholdings
+
+aliases:
+  work_income_gross:
+    terms: ["ingresos del trabajo", "salario", "sueldo", "salary", "gross salary", "annual salary", "salario bruto", "sueldo bruto", "work income", "wages", "rendimientos del trabajo"]
+    maps:
+      - {casilla: "009", from: 2012, to: 2013}
+      - {casilla: "010", from: 2014, to: 2016}
+      - {casilla: "0011", from: 2017, to: 2017}
+      - {casilla: "0012", from: 2018, to: 2025}
+  # deductible expense: social security, civil servant funds and similar
+  social_security:
+    terms: ["cotizaciones a la seguridad social", "seguridad social", "social security"]
+    maps:
+      - {casilla: "010", from: 2012, to: 2013}
+      - {casilla: "011", from: 2014, to: 2016}
+      - {casilla: "0012", from: 2017, to: 2017}
+      - {casilla: "0013", from: 2018, to: 2025}
+  work_net_income:
+    terms: ["rendimiento neto del trabajo", "net work income", "net salary"]
+    maps:
+      - {casilla: "015", from: 2012, to: 2013}
+      - {casilla: "016", from: 2014, to: 2014}
+      - {casilla: "019", from: 2015, to: 2016}
+      - {casilla: "0021", from: 2017, to: 2017}
+      - {casilla: "0022", from: 2018, to: 2025}
+  # after the work income reductions: this is what enters the general base
+  work_net_income_reduced:
+    terms: ["rendimiento neto reducido del trabajo", "rendimiento neto reducido", "reduced net work income", "reduced net salary"]
+    maps:
+      - {casilla: "021", from: 2012, to: 2012}
+      - {casilla: "020", from: 2013, to: 2013}
+      - {casilla: "021", from: 2014, to: 2014}
+      - {casilla: "022", from: 2015, to: 2015}
+      - {casilla: "021", from: 2016, to: 2016}
+      - {casilla: "0023", from: 2017, to: 2017}
+      - {casilla: "0025", from: 2018, to: 2025}
+  # all payments on account, not only salary withholding
+  withholdings_total:
+    terms: ["retenciones", "withholdings", "withheld tax", "pagos a cuenta", "withholding", "retencion"]
+    maps:
+      - {casilla: "754", from: 2012, to: 2012}
+      - {casilla: "524", from: 2013, to: 2013}
+      - {casilla: "601", from: 2014, to: 2014}
+      - {casilla: "544", from: 2015, to: 2015}
+      - {casilla: "549", from: 2016, to: 2016}
+      - {casilla: "0569", from: 2017, to: 2017}
+      - {casilla: "0609", from: 2018, to: 2025}
+  # withheld from work income only
+  salary_withholding:
+    terms: ["retenciones del trabajo", "retenciones por rendimientos del trabajo", "salary withholding", "salary withholdings", "withholding on salary"]
+    maps:
+      - {casilla: "742", from: 2012, to: 2012}
+      - {casilla: "512", from: 2013, to: 2013}
+      - {casilla: "590", from: 2014, to: 2014}
+      - {casilla: "533", from: 2015, to: 2015}
+      - {casilla: "538", from: 2016, to: 2016}
+      - {casilla: "0558", from: 2017, to: 2017}
+      - {casilla: "0596", from: 2018, to: 2025}
+  cd_interest:
+    terms: ["intereses", "depositos", "depósitos", "cd", "cds", "certificados de deposito", "time deposits", "interest", "bank interest", "savings interest", "intereses bancarios"]
+    maps:
+      - {casilla: "022", from: 2012, to: 2012}
+      - {casilla: "021", from: 2013, to: 2013}
+      - {casilla: "022", from: 2014, to: 2014}
+      - {casilla: "023", from: 2015, to: 2015}
+      - {casilla: "022", from: 2016, to: 2016}
+      - {casilla: "0025", from: 2017, to: 2017}
+      - {casilla: "0027", from: 2018, to: 2025}
+  # no single box for coupons or for futures/derivatives: left unmapped rather than approximated
+  bond_income:
+    terms: ["bonos", "bonds", "cupones", "coupons"]
+    maps: []
+  futures_result:
+    terms: ["futuros", "futures", "derivados", "derivatives"]
+    maps: []
+  tbill_income:
+    terms: ["letras del tesoro", "treasury bills", "t-bills", "tbills", "letras"]
+    maps:
+      - {casilla: "025", from: 2012, to: 2012}
+      - {casilla: "024", from: 2013, to: 2013}
+      - {casilla: "025", from: 2014, to: 2014}
+      - {casilla: "026", from: 2015, to: 2015}
+      - {casilla: "025", from: 2016, to: 2016}
+      - {casilla: "0028", from: 2017, to: 2017}
+      - {casilla: "0030", from: 2018, to: 2025}
+  # listed shares have separate gain and loss totals (from 2017), so the generic term is ambiguous
+  equities_gain:
+    terms: ["acciones", "equities", "stocks", "shares"]
+    maps:
+      - {casilla: "0321", from: 2017, to: 2017}
+      - {casilla: "0339", from: 2018, to: 2025}
+      - {casilla: "0322", from: 2017, to: 2017}
+      - {casilla: "0340", from: 2018, to: 2025}
+  equities_gains_total:
+    terms: ["ganancias en acciones", "share gains"]
+    maps:
+      - {casilla: "0321", from: 2017, to: 2017}
+      - {casilla: "0339", from: 2018, to: 2025}
+  equities_losses_total:
+    terms: ["perdidas en acciones", "pérdidas en acciones", "share losses"]
+    maps:
+      - {casilla: "0322", from: 2017, to: 2017}
+      - {casilla: "0340", from: 2018, to: 2025}
+  base_general:
+    terms: ["base imponible general", "general base"]
+    maps:
+      - {casilla: "455", from: 2012, to: 2012}
+      - {casilla: "366", from: 2013, to: 2013}
+      - {casilla: "430", from: 2014, to: 2014}
+      - {casilla: "380", from: 2015, to: 2015}
+      - {casilla: "392", from: 2016, to: 2016}
+      - {casilla: "0415", from: 2017, to: 2017}
+      - {casilla: "0435", from: 2018, to: 2025}
+  base_ahorro:
+    terms: ["base imponible del ahorro", "savings base", "base del ahorro"]
+    maps:
+      - {casilla: "465", from: 2012, to: 2012}
+      - {casilla: "374", from: 2013, to: 2013}
+      - {casilla: "445", from: 2014, to: 2014}
+      - {casilla: "395", from: 2015, to: 2015}
+      - {casilla: "405", from: 2016, to: 2016}
+      - {casilla: "0435", from: 2017, to: 2017}
+      - {casilla: "0460", from: 2018, to: 2025}
+  # the form has a state and a regional gross tax, no total: the generic term is ambiguous
+  cuota_integra:
+    terms: ["cuota integra", "cuota íntegra", "gross tax"]
+    maps:
+      - {casilla: "698", from: 2012, to: 2012}
+      - {casilla: "465", from: 2013, to: 2013}
+      - {casilla: "545", from: 2014, to: 2014}
+      - {casilla: "490", from: 2015, to: 2015}
+      - {casilla: "499", from: 2016, to: 2016}
+      - {casilla: "0514", from: 2017, to: 2017}
+      - {casilla: "0545", from: 2018, to: 2025}
+      - {casilla: "699", from: 2012, to: 2012}
+      - {casilla: "466", from: 2013, to: 2013}
+      - {casilla: "546", from: 2014, to: 2014}
+      - {casilla: "491", from: 2015, to: 2015}
+      - {casilla: "500", from: 2016, to: 2016}
+      - {casilla: "0515", from: 2017, to: 2017}
+      - {casilla: "0546", from: 2018, to: 2025}
+  cuota_integra_estatal:
+    terms: ["cuota integra estatal", "state gross tax"]
+    maps:
+      - {casilla: "698", from: 2012, to: 2012}
+      - {casilla: "465", from: 2013, to: 2013}
+      - {casilla: "545", from: 2014, to: 2014}
+      - {casilla: "490", from: 2015, to: 2015}
+      - {casilla: "499", from: 2016, to: 2016}
+      - {casilla: "0514", from: 2017, to: 2017}
+      - {casilla: "0545", from: 2018, to: 2025}
+  cuota_integra_autonomica:
+    terms: ["cuota integra autonomica", "cuota íntegra autonómica", "regional gross tax"]
+    maps:
+      - {casilla: "699", from: 2012, to: 2012}
+      - {casilla: "466", from: 2013, to: 2013}
+      - {casilla: "546", from: 2014, to: 2014}
+      - {casilla: "491", from: 2015, to: 2015}
+      - {casilla: "500", from: 2016, to: 2016}
+      - {casilla: "0515", from: 2017, to: 2017}
+      - {casilla: "0546", from: 2018, to: 2025}
+  # 'cuota liquida incrementada total'
+  cuota_liquida:
+    terms: ["cuota liquida", "cuota líquida", "net tax"]
+    maps:
+      - {casilla: "732", from: 2012, to: 2012}
+      - {casilla: "504", from: 2013, to: 2013}
+      - {casilla: "582", from: 2014, to: 2014}
+      - {casilla: "527", from: 2015, to: 2015}
+      - {casilla: "532", from: 2016, to: 2016}
+      - {casilla: "0552", from: 2017, to: 2017}
+      - {casilla: "0587", from: 2018, to: 2025}
+  cuota_resultante:
+    terms: ["cuota resultante", "cuota resultante de la autoliquidacion"]
+    maps:
+      - {casilla: "741", from: 2012, to: 2012}
+      - {casilla: "511", from: 2013, to: 2013}
+      - {casilla: "589", from: 2014, to: 2014}
+      - {casilla: "532", from: 2015, to: 2015}
+      - {casilla: "537", from: 2016, to: 2016}
+      - {casilla: "0557", from: 2017, to: 2017}
+      - {casilla: "0595", from: 2018, to: 2025}
+  cuota_diferencial:
+    terms: ["cuota diferencial", "balance due"]
+    maps:
+      - {casilla: "755", from: 2012, to: 2012}
+      - {casilla: "525", from: 2013, to: 2013}
+      - {casilla: "605", from: 2014, to: 2014}
+      - {casilla: "545", from: 2015, to: 2015}
+      - {casilla: "550", from: 2016, to: 2016}
+      - {casilla: "0570", from: 2017, to: 2017}
+      - {casilla: "0610", from: 2018, to: 2025}
+  cuota:
+    terms: ["cuota", "tax due", "tax paid", "how much tax", "impuestos pagados", "cuanto pague"]
+    maps:
+      - {casilla: "732", from: 2012, to: 2012}
+      - {casilla: "504", from: 2013, to: 2013}
+      - {casilla: "582", from: 2014, to: 2014}
+      - {casilla: "527", from: 2015, to: 2015}
+      - {casilla: "532", from: 2016, to: 2016}
+      - {casilla: "0552", from: 2017, to: 2017}
+      - {casilla: "0587", from: 2018, to: 2025}
+      - {casilla: "741", from: 2012, to: 2012}
+      - {casilla: "511", from: 2013, to: 2013}
+      - {casilla: "589", from: 2014, to: 2014}
+      - {casilla: "532", from: 2015, to: 2015}
+      - {casilla: "537", from: 2016, to: 2016}
+      - {casilla: "0557", from: 2017, to: 2017}
+      - {casilla: "0595", from: 2018, to: 2025}
+  # --- everyday words (boxes checked against config/casilla_labels) ---
+  tax_result:
+    terms: ["resultado de la declaracion", "tax return result", "declaration result", "tax result", "final result", "tax refund", "refund", "refunded", "devolucion", "a devolver", "a ingresar"]
+    note: "result of the return: positive = to pay, negative = refunded"
+    maps:
+      - {casilla: "760", from: 2012, to: 2012}
+      - {casilla: "530", from: 2013, to: 2013}
+      - {casilla: "610", from: 2014, to: 2014}
+      - {casilla: "595", from: 2015, to: 2015}
+      - {casilla: "600", from: 2016, to: 2016}
+      - {casilla: "0620", from: 2017, to: 2017}
+      - {casilla: "0670", from: 2018, to: 2018}
+      - {casilla: "0670", from: 2019, to: 2025}
+  dividend_income:
+    terms: ["dividendos", "dividendo", "dividends", "dividend"]
+    maps:
+      - {casilla: "024", from: 2012, to: 2012}
+      - {casilla: "023", from: 2013, to: 2013}
+      - {casilla: "024", from: 2014, to: 2014}
+      - {casilla: "025", from: 2015, to: 2015}
+      - {casilla: "024", from: 2016, to: 2016}
+      - {casilla: "0027", from: 2017, to: 2017}
+      - {casilla: "0029", from: 2018, to: 2018}
+      - {casilla: "0029", from: 2019, to: 2025}
+  rental_net_income:
+    terms: ["rental income", "rental profit", "rent received", "ingresos por alquiler", "ingresos por alquileres", "rendimiento de alquileres", "rendimiento neto de inmuebles"]
+    note: "net reduced total for all let property, not gross rent"
+    maps:
+      - {casilla: "085", from: 2012, to: 2012}
+      - {casilla: "068", from: 2013, to: 2013}
+      - {casilla: "071", from: 2014, to: 2014}
+      - {casilla: "071", from: 2015, to: 2015}
+      - {casilla: "076", from: 2016, to: 2016}
+      - {casilla: "0085", from: 2017, to: 2017}
+      - {casilla: "0095", from: 2018, to: 2018}
+      - {casilla: "0156", from: 2019, to: 2025}
+  pension_reduction:
+    terms: ["pension plan contributions", "pension contributions", "pension plans", "planes de pensiones", "plan de pensiones", "aportaciones a planes de pensiones", "pension reduction", "aportaciones a sistemas de prevision social", "reducciones por aportaciones a sistemas de prevision social", "reduccion por prevision social"]
+    note: "reduction allowed for own contributions (general scheme), not necessarily the amount paid in"
+    maps:
+      - {casilla: "500", from: 2012, to: 2012}
+      - {casilla: "381", from: 2013, to: 2013}
+      - {casilla: "458", from: 2014, to: 2014}
+      - {casilla: "406", from: 2015, to: 2015}
+      - {casilla: "416", from: 2016, to: 2016}
+      - {casilla: "0443", from: 2017, to: 2017}
+      - {casilla: "0468", from: 2018, to: 2018}
+      - {casilla: "0468", from: 2019, to: 2025}
+  self_employment_income:
+    terms: ["self employment income", "business income", "freelance income", "actividades economicas", "ingresos de autonomo"]
+    maps:
+      - {casilla: "140", from: 2012, to: 2012}
+      - {casilla: "125", from: 2013, to: 2013}
+      - {casilla: "125", from: 2014, to: 2014}
+      - {casilla: "125", from: 2015, to: 2015}
+      - {casilla: "130", from: 2016, to: 2016}
+      - {casilla: "0140", from: 2017, to: 2017}
+      - {casilla: "0155", from: 2018, to: 2018}
+      - {casilla: "0235", from: 2019, to: 2025}
+      - {casilla: "170", from: 2012, to: 2012}
+      - {casilla: "150", from: 2013, to: 2013}
+      - {casilla: "150", from: 2014, to: 2014}
+      - {casilla: "150", from: 2015, to: 2015}
+      - {casilla: "155", from: 2016, to: 2016}
+      - {casilla: "0165", from: 2017, to: 2017}
+      - {casilla: "0180", from: 2018, to: 2018}
+      - {casilla: "1484", from: 2019, to: 2025}
+      - {casilla: "197", from: 2012, to: 2012}
+      - {casilla: "180", from: 2013, to: 2013}
+      - {casilla: "180", from: 2014, to: 2014}
+      - {casilla: "180", from: 2015, to: 2015}
+      - {casilla: "185", from: 2016, to: 2016}
+      - {casilla: "0194", from: 2017, to: 2017}
+      - {casilla: "0206", from: 2018, to: 2018}
+      - {casilla: "1560", from: 2019, to: 2025}
+  self_employment_direct:
+    terms: ["direct estimation income", "estimacion directa"]
+    maps:
+      - {casilla: "140", from: 2012, to: 2012}
+      - {casilla: "125", from: 2013, to: 2013}
+      - {casilla: "125", from: 2014, to: 2014}
+      - {casilla: "125", from: 2015, to: 2015}
+      - {casilla: "130", from: 2016, to: 2016}
+      - {casilla: "0140", from: 2017, to: 2017}
+      - {casilla: "0155", from: 2018, to: 2018}
+      - {casilla: "0235", from: 2019, to: 2025}
+  self_employment_objective:
+    terms: ["objective estimation income", "estimacion objetiva", "modulos"]
+    maps:
+      - {casilla: "170", from: 2012, to: 2012}
+      - {casilla: "150", from: 2013, to: 2013}
+      - {casilla: "150", from: 2014, to: 2014}
+      - {casilla: "150", from: 2015, to: 2015}
+      - {casilla: "155", from: 2016, to: 2016}
+      - {casilla: "0165", from: 2017, to: 2017}
+      - {casilla: "0180", from: 2018, to: 2018}
+      - {casilla: "1484", from: 2019, to: 2025}
+  farming_income:
+    terms: ["farming income", "actividades agricolas"]
+    maps:
+      - {casilla: "197", from: 2012, to: 2012}
+      - {casilla: "180", from: 2013, to: 2013}
+      - {casilla: "180", from: 2014, to: 2014}
+      - {casilla: "180", from: 2015, to: 2015}
+      - {casilla: "185", from: 2016, to: 2016}
+      - {casilla: "0194", from: 2017, to: 2017}
+      - {casilla: "0206", from: 2018, to: 2018}
+      - {casilla: "1560", from: 2019, to: 2025}
+  personal_minimum:
+    terms: ["personal and family minimum", "personal minimum", "family allowance", "minimo personal y familiar", "minimo personal"]
+    maps:
+      - {casilla: "679", from: 2012, to: 2012}
+      - {casilla: "433", from: 2013, to: 2013}
+      - {casilla: "515", from: 2014, to: 2014}
+      - {casilla: "463", from: 2015, to: 2015}
+      - {casilla: "473", from: 2016, to: 2016}
+      - {casilla: "0489", from: 2017, to: 2017}
+      - {casilla: "0519", from: 2018, to: 2018}
+      - {casilla: "0519", from: 2019, to: 2025}
+      - {casilla: "516", from: 2014, to: 2014}
+      - {casilla: "464", from: 2015, to: 2015}
+      - {casilla: "474", from: 2016, to: 2016}
+      - {casilla: "0490", from: 2017, to: 2017}
+      - {casilla: "0520", from: 2018, to: 2018}
+      - {casilla: "0520", from: 2019, to: 2025}
+  personal_minimum_state:
+    terms: ["state personal minimum", "minimo personal estatal"]
+    maps:
+      - {casilla: "679", from: 2012, to: 2012}
+      - {casilla: "433", from: 2013, to: 2013}
+      - {casilla: "515", from: 2014, to: 2014}
+      - {casilla: "463", from: 2015, to: 2015}
+      - {casilla: "473", from: 2016, to: 2016}
+      - {casilla: "0489", from: 2017, to: 2017}
+      - {casilla: "0519", from: 2018, to: 2018}
+      - {casilla: "0519", from: 2019, to: 2025}
+  personal_minimum_regional:
+    terms: ["regional personal minimum", "minimo personal autonomico"]
+    maps:
+      - {casilla: "516", from: 2014, to: 2014}
+      - {casilla: "464", from: 2015, to: 2015}
+      - {casilla: "474", from: 2016, to: 2016}
+      - {casilla: "0490", from: 2017, to: 2017}
+      - {casilla: "0520", from: 2018, to: 2018}
+      - {casilla: "0520", from: 2019, to: 2025}
+  base_total:
+    terms: ["base imponible", "bases imponibles", "taxable base", "taxable income", "tax base"]
+    maps:
+      - {casilla: "455", from: 2012, to: 2012}
+      - {casilla: "366", from: 2013, to: 2013}
+      - {casilla: "430", from: 2014, to: 2014}
+      - {casilla: "380", from: 2015, to: 2015}
+      - {casilla: "392", from: 2016, to: 2016}
+      - {casilla: "0415", from: 2017, to: 2017}
+      - {casilla: "0435", from: 2018, to: 2018}
+      - {casilla: "0435", from: 2019, to: 2025}
+      - {casilla: "465", from: 2012, to: 2012}
+      - {casilla: "374", from: 2013, to: 2013}
+      - {casilla: "445", from: 2014, to: 2014}
+      - {casilla: "395", from: 2015, to: 2015}
+      - {casilla: "405", from: 2016, to: 2016}
+      - {casilla: "0435", from: 2017, to: 2017}
+      - {casilla: "0460", from: 2018, to: 2018}
+      - {casilla: "0460", from: 2019, to: 2025}
+  # --- capital mobiliario ---
+  interest_subsidised:
+    terms: ["intereses bonificados", "subsidised interest"]
+    maps:
+      - {casilla: "023", from: 2012, to: 2012}
+      - {casilla: "022", from: 2013, to: 2013}
+      - {casilla: "023", from: 2014, to: 2014}
+      - {casilla: "024", from: 2015, to: 2015}
+      - {casilla: "023", from: 2016, to: 2016}
+      - {casilla: "0026", from: 2017, to: 2017}
+      - {casilla: "0028", from: 2018, to: 2018}
+      - {casilla: "0028", from: 2019, to: 2025}
+  other_financial_assets:
+    terms: ["otros activos financieros", "other financial assets"]
+    note: "sale or redemption of other financial assets, not only bonds"
+    maps:
+      - {casilla: "026", from: 2012, to: 2012}
+      - {casilla: "025", from: 2013, to: 2013}
+      - {casilla: "026", from: 2014, to: 2014}
+      - {casilla: "027", from: 2015, to: 2015}
+      - {casilla: "026", from: 2016, to: 2016}
+      - {casilla: "0029", from: 2017, to: 2017}
+      - {casilla: "0031", from: 2018, to: 2018}
+      - {casilla: "0031", from: 2019, to: 2025}
+  life_insurance_income:
+    terms: ["seguros de vida", "life insurance income", "life insurance"]
+    maps:
+      - {casilla: "027", from: 2012, to: 2012}
+      - {casilla: "026", from: 2013, to: 2013}
+      - {casilla: "027", from: 2014, to: 2014}
+      - {casilla: "028", from: 2015, to: 2015}
+      - {casilla: "027", from: 2016, to: 2016}
+      - {casilla: "0030", from: 2017, to: 2017}
+      - {casilla: "0032", from: 2018, to: 2018}
+      - {casilla: "0032", from: 2019, to: 2025}
+  annuity_income:
+    terms: ["imposicion de capitales", "rentas vitalicias", "annuity income", "annuities"]
+    maps:
+      - {casilla: "028", from: 2012, to: 2012}
+      - {casilla: "027", from: 2013, to: 2013}
+      - {casilla: "028", from: 2014, to: 2014}
+      - {casilla: "030", from: 2015, to: 2015}
+      - {casilla: "028", from: 2016, to: 2016}
+      - {casilla: "0031", from: 2017, to: 2017}
+      - {casilla: "0033", from: 2018, to: 2018}
+      - {casilla: "0033", from: 2019, to: 2025}
+  subordinated_debt_income:
+    terms: ["deuda subordinada", "participaciones preferentes", "subordinated debt income", "preferred shares income"]
+    maps:
+      - {casilla: "031", from: 2015, to: 2015}
+      - {casilla: "029", from: 2016, to: 2016}
+      - {casilla: "0032", from: 2017, to: 2017}
+      - {casilla: "0034", from: 2018, to: 2018}
+      - {casilla: "0034", from: 2019, to: 2025}
+  savings_plan_income:
+    terms: ["planes de ahorro a largo plazo", "long term savings plan income"]
+    maps:
+      - {casilla: "032", from: 2015, to: 2015}
+      - {casilla: "030", from: 2016, to: 2016}
+      - {casilla: "0033", from: 2017, to: 2017}
+      - {casilla: "0035", from: 2018, to: 2018}
+      - {casilla: "0035", from: 2019, to: 2025}
+  capital_income_savings_gross:
+    terms: ["gross savings capital income", "ingresos integros del capital mobiliario"]
+    note: "savings base only"
+    maps:
+      - {casilla: "029", from: 2012, to: 2012}
+      - {casilla: "028", from: 2013, to: 2013}
+      - {casilla: "031", from: 2014, to: 2014}
+      - {casilla: "033", from: 2015, to: 2015}
+      - {casilla: "031", from: 2016, to: 2016}
+      - {casilla: "0034", from: 2017, to: 2017}
+      - {casilla: "0036", from: 2018, to: 2018}
+      - {casilla: "0036", from: 2019, to: 2025}
+  capital_expenses:
+    terms: ["gastos deducibles del capital mobiliario", "gastos de administracion y deposito", "deductible capital expenses", "custody fees"]
+    note: "savings base only"
+    maps:
+      - {casilla: "030", from: 2012, to: 2012}
+      - {casilla: "029", from: 2013, to: 2013}
+      - {casilla: "032", from: 2014, to: 2014}
+      - {casilla: "034", from: 2015, to: 2015}
+      - {casilla: "032", from: 2016, to: 2016}
+      - {casilla: "0035", from: 2017, to: 2017}
+      - {casilla: "0037", from: 2018, to: 2018}
+      - {casilla: "0037", from: 2019, to: 2025}
+  capital_income_savings:
+    terms: ["rendimientos del capital mobiliario del ahorro", "savings capital income"]
+    maps:
+      - {casilla: "035", from: 2012, to: 2012}
+      - {casilla: "032", from: 2013, to: 2013}
+      - {casilla: "035", from: 2014, to: 2014}
+      - {casilla: "037", from: 2015, to: 2015}
+      - {casilla: "035", from: 2016, to: 2016}
+      - {casilla: "0039", from: 2017, to: 2017}
+      - {casilla: "0041", from: 2018, to: 2018}
+      - {casilla: "0041", from: 2019, to: 2025}
+  capital_income_general:
+    terms: ["rendimientos del capital mobiliario general", "general capital income"]
+    maps:
+      - {casilla: "050", from: 2012, to: 2012}
+      - {casilla: "042", from: 2013, to: 2013}
+      - {casilla: "045", from: 2014, to: 2014}
+      - {casilla: "047", from: 2015, to: 2015}
+      - {casilla: "048", from: 2016, to: 2016}
+      - {casilla: "0054", from: 2017, to: 2017}
+      - {casilla: "0060", from: 2018, to: 2018}
+      - {casilla: "0060", from: 2019, to: 2025}
+  capital_withholding:
+    terms: ["retenciones del capital mobiliario", "capital income withholding", "withholding on interest", "withholding on dividends"]
+    maps:
+      - {casilla: "743", from: 2012, to: 2012}
+      - {casilla: "513", from: 2013, to: 2013}
+      - {casilla: "591", from: 2014, to: 2014}
+      - {casilla: "534", from: 2015, to: 2015}
+      - {casilla: "539", from: 2016, to: 2016}
+      - {casilla: "0559", from: 2017, to: 2017}
+      - {casilla: "0597", from: 2018, to: 2018}
+      - {casilla: "0597", from: 2019, to: 2025}
+  capital_income:
+    terms: ["rendimientos del capital mobiliario", "capital mobiliario", "capital income", "investment income"]
+    expand: [capital_income_savings, capital_income_general]
+    maps: []
+  # --- ganancias y perdidas patrimoniales ---
+  fund_gains:
+    terms: ["ganancias en fondos", "fondos de inversion", "fund gains"]
+    maps:
+      - {casilla: "329", from: 2012, to: 2012}
+      - {casilla: "0306", from: 2017, to: 2017}
+      - {casilla: "0324", from: 2018, to: 2018}
+      - {casilla: "0324", from: 2019, to: 2025}
+  fund_losses:
+    terms: ["perdidas en fondos", "fund losses"]
+    maps:
+      - {casilla: "330", from: 2012, to: 2012}
+      - {casilla: "0307", from: 2017, to: 2017}
+      - {casilla: "0325", from: 2018, to: 2018}
+      - {casilla: "0325", from: 2019, to: 2025}
+  rights_gains:
+    terms: ["derechos de suscripcion", "subscription rights gains"]
+    maps:
+      - {casilla: "0336", from: 2017, to: 2017}
+      - {casilla: "0354", from: 2018, to: 2018}
+      - {casilla: "0354", from: 2019, to: 2025}
+  other_asset_gains:
+    terms: ["ganancias en otros elementos patrimoniales", "other asset gains"]
+    note: "assets not used in a business"
+    maps:
+      - {casilla: "0369", from: 2017, to: 2017}
+      - {casilla: "0386", from: 2018, to: 2018}
+      - {casilla: "0386", from: 2019, to: 2025}
+  other_asset_losses:
+    terms: ["perdidas en otros elementos patrimoniales", "other asset losses"]
+    maps:
+      - {casilla: "0368", from: 2017, to: 2017}
+      - {casilla: "0385", from: 2018, to: 2018}
+      - {casilla: "0385", from: 2019, to: 2025}
+  real_estate_gains:
+    terms: ["ganancias en inmuebles", "venta de vivienda", "real estate gains", "property gains"]
+    maps:
+      - {casilla: "1845", from: 2022, to: 2025}
+  real_estate_losses:
+    terms: ["perdidas en inmuebles", "real estate losses", "property losses"]
+    maps:
+      - {casilla: "1844", from: 2022, to: 2025}
+  crypto_gains:
+    terms: ["monedas virtuales", "criptomonedas", "crypto gains", "crypto"]
+    maps:
+      - {casilla: "1814", from: 2022, to: 2025}
+  crypto_losses:
+    terms: ["perdidas en criptomonedas", "crypto losses"]
+    maps:
+      - {casilla: "1813", from: 2022, to: 2025}
+  gambling_gains:
+    terms: ["premios de juegos", "ganancias en juegos", "gambling gains"]
+    maps:
+      - {casilla: "0274", from: 2017, to: 2017}
+      - {casilla: "0290", from: 2018, to: 2018}
+      - {casilla: "0290", from: 2019, to: 2025}
+  prize_gains:
+    terms: ["premios publicitarios", "concursos", "prize gains"]
+    maps:
+      - {casilla: "0281", from: 2017, to: 2017}
+      - {casilla: "0297", from: 2018, to: 2018}
+      - {casilla: "0297", from: 2019, to: 2025}
+  capital_gains_savings:
+    terms: ["ganancias patrimoniales del ahorro", "savings capital gains"]
+    note: "a net loss leaves the box empty: it is then the gains total minus the losses total"
+    maps:
+      - {casilla: "457", from: 2012, to: 2012}
+      - {casilla: "368", from: 2013, to: 2013}
+      - {casilla: "402", from: 2014, to: 2014}
+      - {casilla: "370", from: 2015, to: 2015}
+      - {casilla: "384", from: 2016, to: 2016}
+      - {casilla: "0406", from: 2017, to: 2017}
+      - {casilla: "0424", from: 2018, to: 2018}
+      - {casilla: "0424", from: 2019, to: 2025}
+  capital_gains_general:
+    terms: ["ganancias patrimoniales de la base general", "general capital gains"]
+    note: "a net negative balance leaves the box empty: not found is not zero"
+    maps:
+      - {casilla: "450", from: 2012, to: 2012}
+      - {casilla: "361", from: 2013, to: 2013}
+      - {casilla: "398", from: 2014, to: 2014}
+      - {casilla: "366", from: 2015, to: 2015}
+      - {casilla: "380", from: 2016, to: 2016}
+      - {casilla: "0402", from: 2017, to: 2017}
+      - {casilla: "0420", from: 2018, to: 2018}
+      - {casilla: "0420", from: 2019, to: 2025}
+  capital_gains:
+    terms: ["ganancias patrimoniales", "ganancia patrimonial", "incremento patrimonial", "incrementos patrimoniales", "incremento de patrimonio", "ganancias y perdidas patrimoniales", "capital gains", "capital gain"]
+    expand: [capital_gains_savings, capital_gains_general]
+    maps: []
+  capital_income_savings_net:
+    terms: ["rendimiento neto del capital mobiliario", "net savings capital income"]
+    note: "savings base, before reductions"
+    maps:
+      - {casilla: "031", from: 2012, to: 2012}
+      - {casilla: "030", from: 2013, to: 2013}
+      - {casilla: "033", from: 2014, to: 2014}
+      - {casilla: "035", from: 2015, to: 2015}
+      - {casilla: "033", from: 2016, to: 2016}
+      - {casilla: "0036", from: 2017, to: 2017}
+      - {casilla: "0038", from: 2018, to: 2018}
+      - {casilla: "0038", from: 2019, to: 2025}
+  capital_income_balance:
+    terms: ["saldo del capital mobiliario", "capital income balance"]
+    note: "positive balance taken to the savings base"
+    maps:
+      - {casilla: "460", from: 2012, to: 2012}
+      - {casilla: "371", from: 2013, to: 2013}
+      - {casilla: "415", from: 2014, to: 2014}
+      - {casilla: "372", from: 2015, to: 2015}
+      - {casilla: "386", from: 2016, to: 2016}
+      - {casilla: "0409", from: 2017, to: 2017}
+      - {casilla: "0429", from: 2018, to: 2018}
+      - {casilla: "0429", from: 2019, to: 2025}
+  capital_gains_withholding:
+    terms: ["retenciones de ganancias patrimoniales", "retenciones de premios", "capital gains withholding"]
+    maps:
+      - {casilla: "749", from: 2012, to: 2012}
+      - {casilla: "519", from: 2013, to: 2013}
+      - {casilla: "597", from: 2014, to: 2014}
+      - {casilla: "540", from: 2015, to: 2015}
+      - {casilla: "545", from: 2016, to: 2016}
+      - {casilla: "0565", from: 2017, to: 2017}
+      - {casilla: "0603", from: 2018, to: 2018}
+      - {casilla: "0603", from: 2019, to: 2025}
+  savings_gains_sum:
+    terms: ["suma de ganancias patrimoniales", "total savings gains"]
+    note: "savings base, before offsetting losses"
+    maps:
+      - {casilla: "443", from: 2012, to: 2012}
+      - {casilla: "358", from: 2013, to: 2013}
+      - {casilla: "400", from: 2014, to: 2014}
+      - {casilla: "368", from: 2015, to: 2015}
+      - {casilla: "382", from: 2016, to: 2016}
+      - {casilla: "0404", from: 2017, to: 2017}
+      - {casilla: "0422", from: 2018, to: 2018}
+      - {casilla: "0422", from: 2019, to: 2025}
+  savings_losses_sum:
+    terms: ["suma de perdidas patrimoniales", "perdidas patrimoniales", "total savings losses", "capital losses"]
+    note: "savings base, before offsetting gains"
+    maps:
+      - {casilla: "444", from: 2012, to: 2012}
+      - {casilla: "359", from: 2013, to: 2013}
+      - {casilla: "401", from: 2014, to: 2014}
+      - {casilla: "369", from: 2015, to: 2015}
+      - {casilla: "383", from: 2016, to: 2016}
+      - {casilla: "0405", from: 2017, to: 2017}
+      - {casilla: "0423", from: 2018, to: 2018}
+      - {casilla: "0423", from: 2019, to: 2025}
+  # --- prevision social ---
+  pension_own_contributions:
+    terms: ["aportaciones del trabajador", "own pension contributions", "pension contributions paid"]
+    note: "contributions entered for the year; from 2022 other boxes hold employer-plan amounts"
+    maps:
+      - {casilla: "482", from: 2012, to: 2012}
+      - {casilla: "378", from: 2013, to: 2013}
+      - {casilla: "455", from: 2014, to: 2014}
+      - {casilla: "403", from: 2015, to: 2015}
+      - {casilla: "413", from: 2016, to: 2016}
+      - {casilla: "0440", from: 2017, to: 2017}
+      - {casilla: "0465", from: 2018, to: 2018}
+      - {casilla: "0465", from: 2019, to: 2020}
+      - {casilla: "0465", from: 2022, to: 2025}
+  pension_company_contributions:
+    terms: ["contribuciones empresariales", "employer pension contributions"]
+    maps:
+      - {casilla: "0427", from: 2021, to: 2025}
+  pension_eligible_amount:
+    terms: ["importes con derecho a reduccion", "pension eligible amount"]
+    note: "before the legal limit"
+    maps:
+      - {casilla: "483", from: 2012, to: 2012}
+      - {casilla: "380", from: 2013, to: 2013}
+      - {casilla: "457", from: 2014, to: 2014}
+      - {casilla: "405", from: 2015, to: 2015}
+      - {casilla: "415", from: 2016, to: 2016}
+      - {casilla: "0442", from: 2017, to: 2017}
+      - {casilla: "0467", from: 2018, to: 2018}
+      - {casilla: "0467", from: 2019, to: 2025}
+  pension_spouse:
+    terms: ["aportaciones al conyuge", "spouse pension contributions"]
+    maps:
+      - {casilla: "505", from: 2012, to: 2012}
+      - {casilla: "382", from: 2013, to: 2013}
+      - {casilla: "459", from: 2014, to: 2014}
+      - {casilla: "407", from: 2015, to: 2015}
+      - {casilla: "417", from: 2016, to: 2016}
+      - {casilla: "0444", from: 2017, to: 2017}
+      - {casilla: "0469", from: 2018, to: 2018}
+      - {casilla: "0469", from: 2019, to: 2025}
+  joint_filing_reduction:
+    terms: ["tributacion conjunta", "joint filing reduction"]
+    maps:
+      - {casilla: "470", from: 2012, to: 2012}
+      - {casilla: "375", from: 2013, to: 2013}
+      - {casilla: "451", from: 2014, to: 2014}
+      - {casilla: "399", from: 2015, to: 2015}
+      - {casilla: "409", from: 2016, to: 2016}
+      - {casilla: "0436", from: 2017, to: 2017}
+      - {casilla: "0461", from: 2018, to: 2018}
+      - {casilla: "0461", from: 2019, to: 2025}
+  # --- bases y cuotas ---
+  base_liquidable_general:
+    terms: ["base liquidable general", "general net taxable base"]
+    maps:
+      - {casilla: "618", from: 2012, to: 2012}
+      - {casilla: "411", from: 2013, to: 2013}
+      - {casilla: "488", from: 2014, to: 2014}
+      - {casilla: "435", from: 2015, to: 2015}
+      - {casilla: "445", from: 2016, to: 2016}
+      - {casilla: "0473", from: 2017, to: 2017}
+      - {casilla: "0500", from: 2018, to: 2018}
+      - {casilla: "0500", from: 2019, to: 2025}
+  base_liquidable_ahorro:
+    terms: ["base liquidable del ahorro", "savings net taxable base"]
+    maps:
+      - {casilla: "630", from: 2012, to: 2012}
+      - {casilla: "419", from: 2013, to: 2013}
+      - {casilla: "495", from: 2014, to: 2014}
+      - {casilla: "445", from: 2015, to: 2015}
+      - {casilla: "455", from: 2016, to: 2016}
+      - {casilla: "0480", from: 2017, to: 2017}
+      - {casilla: "0510", from: 2018, to: 2018}
+      - {casilla: "0510", from: 2019, to: 2025}
+  base_liquidable:
+    terms: ["base liquidable", "net taxable base"]
+    expand: [base_liquidable_general, base_liquidable_ahorro]
+    maps: []
+  cuota_liquida_estatal:
+    terms: ["cuota liquida estatal", "state net tax"]
+    maps:
+      - {casilla: "720", from: 2012, to: 2012}
+      - {casilla: "492", from: 2013, to: 2013}
+      - {casilla: "570", from: 2014, to: 2014}
+      - {casilla: "515", from: 2015, to: 2015}
+      - {casilla: "520", from: 2016, to: 2016}
+      - {casilla: "0535", from: 2017, to: 2017}
+      - {casilla: "0570", from: 2018, to: 2018}
+      - {casilla: "0570", from: 2019, to: 2025}
+  cuota_liquida_autonomica:
+    terms: ["cuota liquida autonomica", "regional net tax"]
+    maps:
+      - {casilla: "721", from: 2012, to: 2012}
+      - {casilla: "493", from: 2013, to: 2013}
+      - {casilla: "571", from: 2014, to: 2014}
+      - {casilla: "516", from: 2015, to: 2015}
+      - {casilla: "521", from: 2016, to: 2016}
+      - {casilla: "0536", from: 2017, to: 2017}
+      - {casilla: "0571", from: 2018, to: 2018}
+      - {casilla: "0571", from: 2019, to: 2025}
+  # --- minimo personal y familiar, por componente ---
+  taxpayer_minimum_state:
+    terms: ["minimo contribuyente estatal", "state taxpayer minimum"]
+    maps:
+      - {casilla: "675", from: 2012, to: 2012}
+      - {casilla: "429", from: 2013, to: 2013}
+      - {casilla: "505", from: 2014, to: 2014}
+      - {casilla: "455", from: 2015, to: 2015}
+      - {casilla: "465", from: 2016, to: 2016}
+      - {casilla: "0481", from: 2017, to: 2017}
+      - {casilla: "0511", from: 2018, to: 2018}
+      - {casilla: "0511", from: 2019, to: 2025}
+  taxpayer_minimum_regional:
+    terms: ["minimo contribuyente autonomico", "regional taxpayer minimum"]
+    maps:
+      - {casilla: "635", from: 2012, to: 2012}
+      - {casilla: "434", from: 2013, to: 2013}
+      - {casilla: "506", from: 2014, to: 2014}
+      - {casilla: "456", from: 2015, to: 2015}
+      - {casilla: "466", from: 2016, to: 2016}
+      - {casilla: "0482", from: 2017, to: 2017}
+      - {casilla: "0512", from: 2018, to: 2018}
+      - {casilla: "0512", from: 2019, to: 2025}
+  taxpayer_minimum:
+    terms: ["minimo contribuyente", "minimo del contribuyente", "minimo por contribuyente", "taxpayer minimum"]
+    expand: [taxpayer_minimum_state, taxpayer_minimum_regional]
+    maps: []
+  descendants_minimum_state:
+    terms: ["minimo descendientes estatal", "state descendants minimum"]
+    maps:
+      - {casilla: "676", from: 2012, to: 2012}
+      - {casilla: "430", from: 2013, to: 2013}
+      - {casilla: "507", from: 2014, to: 2014}
+      - {casilla: "457", from: 2015, to: 2015}
+      - {casilla: "467", from: 2016, to: 2016}
+      - {casilla: "0483", from: 2017, to: 2017}
+      - {casilla: "0513", from: 2018, to: 2018}
+      - {casilla: "0513", from: 2019, to: 2025}
+  descendants_minimum_regional:
+    terms: ["minimo descendientes autonomico", "regional descendants minimum"]
+    maps:
+      - {casilla: "636", from: 2012, to: 2012}
+      - {casilla: "435", from: 2013, to: 2013}
+      - {casilla: "508", from: 2014, to: 2014}
+      - {casilla: "458", from: 2015, to: 2015}
+      - {casilla: "468", from: 2016, to: 2016}
+      - {casilla: "0484", from: 2017, to: 2017}
+      - {casilla: "0514", from: 2018, to: 2018}
+      - {casilla: "0514", from: 2019, to: 2025}
+  descendants_minimum:
+    terms: ["minimo descendientes", "minimo del descendientes", "minimo por descendientes", "descendants minimum"]
+    expand: [descendants_minimum_state, descendants_minimum_regional]
+    maps: []
+  ascendants_minimum_state:
+    terms: ["minimo ascendientes estatal", "state ascendants minimum"]
+    maps:
+      - {casilla: "677", from: 2012, to: 2012}
+      - {casilla: "431", from: 2013, to: 2013}
+      - {casilla: "509", from: 2014, to: 2014}
+      - {casilla: "459", from: 2015, to: 2015}
+      - {casilla: "469", from: 2016, to: 2016}
+      - {casilla: "0485", from: 2017, to: 2017}
+      - {casilla: "0515", from: 2018, to: 2018}
+      - {casilla: "0515", from: 2019, to: 2025}
+  ascendants_minimum_regional:
+    terms: ["minimo ascendientes autonomico", "regional ascendants minimum"]
+    maps:
+      - {casilla: "637", from: 2012, to: 2012}
+      - {casilla: "436", from: 2013, to: 2013}
+      - {casilla: "510", from: 2014, to: 2014}
+      - {casilla: "460", from: 2015, to: 2015}
+      - {casilla: "470", from: 2016, to: 2016}
+      - {casilla: "0486", from: 2017, to: 2017}
+      - {casilla: "0516", from: 2018, to: 2018}
+      - {casilla: "0516", from: 2019, to: 2025}
+  ascendants_minimum:
+    terms: ["minimo ascendientes", "minimo del ascendientes", "minimo por ascendientes", "ascendants minimum"]
+    expand: [ascendants_minimum_state, ascendants_minimum_regional]
+    maps: []
+  disability_minimum_state:
+    terms: ["minimo discapacidad estatal", "state disability minimum"]
+    maps:
+      - {casilla: "678", from: 2012, to: 2012}
+      - {casilla: "432", from: 2013, to: 2013}
+      - {casilla: "511", from: 2014, to: 2014}
+      - {casilla: "461", from: 2015, to: 2015}
+      - {casilla: "471", from: 2016, to: 2016}
+      - {casilla: "0487", from: 2017, to: 2017}
+      - {casilla: "0517", from: 2018, to: 2018}
+      - {casilla: "0517", from: 2019, to: 2025}
+  disability_minimum_regional:
+    terms: ["minimo discapacidad autonomico", "regional disability minimum"]
+    maps:
+      - {casilla: "638", from: 2012, to: 2012}
+      - {casilla: "437", from: 2013, to: 2013}
+      - {casilla: "512", from: 2014, to: 2014}
+      - {casilla: "462", from: 2015, to: 2015}
+      - {casilla: "472", from: 2016, to: 2016}
+      - {casilla: "0488", from: 2017, to: 2017}
+      - {casilla: "0518", from: 2018, to: 2018}
+      - {casilla: "0518", from: 2019, to: 2025}
+  disability_minimum:
+    terms: ["minimo discapacidad", "minimo del discapacidad", "minimo por discapacidad", "disability minimum"]
+    expand: [disability_minimum_state, disability_minimum_regional]
+    maps: []
+  # --- tipos medios (porcentajes; 2012-2014 sin numero de casilla) ---
+  average_rate_state:
+    terms: ["tipo medio estatal general", "state average rate"]
+    maps:
+      - {casilla: "478", from: 2015, to: 2015}
+      - {casilla: "488", from: 2016, to: 2016}
+      - {casilla: "0504", from: 2017, to: 2017}
+      - {casilla: "0534", from: 2018, to: 2018}
+      - {casilla: "0534", from: 2019, to: 2025}
+  average_rate_regional:
+    terms: ["tipo medio autonomico general", "regional average rate"]
+    maps:
+      - {casilla: "479", from: 2015, to: 2015}
+      - {casilla: "489", from: 2016, to: 2016}
+      - {casilla: "0505", from: 2017, to: 2017}
+      - {casilla: "0535", from: 2018, to: 2018}
+      - {casilla: "0535", from: 2019, to: 2025}
+  average_rate_state_savings:
+    terms: ["tipo medio estatal del ahorro", "state average savings rate"]
+    maps:
+      - {casilla: "486", from: 2015, to: 2015}
+      - {casilla: "496", from: 2016, to: 2016}
+      - {casilla: "0512", from: 2017, to: 2017}
+      - {casilla: "0542", from: 2018, to: 2018}
+      - {casilla: "0542", from: 2019, to: 2025}
+  average_rate_regional_savings:
+    terms: ["tipo medio autonomico del ahorro", "regional average savings rate"]
+    maps:
+      - {casilla: "487", from: 2015, to: 2015}
+      - {casilla: "497", from: 2016, to: 2016}
+      - {casilla: "0513", from: 2017, to: 2017}
+      - {casilla: "0543", from: 2018, to: 2018}
+      - {casilla: "0543", from: 2019, to: 2025}
+  average_rate_state_all:
+    terms: ["tipo medio estatal", "tipos medios estatales"]
+    expand: [average_rate_state, average_rate_state_savings]
+    maps: []
+  average_rate_regional_all:
+    terms: ["tipo medio autonomico", "tipos medios autonomicos"]
+    expand: [average_rate_regional, average_rate_regional_savings]
+    maps: []
+  average_rate_all:
+    terms: ["tipo medio", "tipos medios", "tipo medio de gravamen", "average rate", "average tax rate"]
+    expand: [average_rate_state, average_rate_regional, average_rate_state_savings, average_rate_regional_savings]
+    maps: []

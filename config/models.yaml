@@ -1,0 +1,21 @@
+# LiteLLM model aliases. Model names change often — verify against provider docs.
+modes:
+  public:
+    alias: public-free
+    requires_redaction: true
+  local:
+    alias: local-fast
+    requires_redaction: false
+
+aliases:
+  public-free:
+    model: gemini/gemini-3.8-flash
+    api_key_env: GEMINI_API_KEY
+    max_tokens: 1024
+  local-fast:
+    model: ollama_chat/qwen2.5:3b
+    api_base_env: OLLAMA_API_BASE
+    api_base_default: http://localhost:11434
+    num_ctx: 8192            # context window; larger prompts are refused, not truncated
+    temperature: 0
+    max_tokens: 1024

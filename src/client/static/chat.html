@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="{lang}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>rag-tax chat</title>
+  <link rel="stylesheet" href="/static/chat.css">
+</head>
+<body>
+  <main id="log" aria-live="polite"></main>
+  <form id="form">
+    <textarea id="question" rows="2" maxlength="1000" required></textarea>
+    <div class="bar">
+      <label><input type="checkbox" id="local" checked> <span data-text="local"></span></label>
+      <span id="where"></span>
+      <button id="send" type="submit" data-text="send"></button>
+    </div>
+  </form>
+  <script src="/static/chat.js"></script>
+</body>
+</html>

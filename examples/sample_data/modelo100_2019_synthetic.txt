@@ -1,0 +1,42 @@
+MODELO 100 - IMPUESTO SOBRE LA RENTA DE LAS PERSONAS FISICAS
+EJERCICIO 2019 - DECLARACION ORIGINAL
+*** SYNTHETIC SAMPLE - FICTIONAL PERSON AND DATA - NOT A REAL FILING ***
+
+DATOS IDENTIFICATIVOS
+Apellidos y nombre: PEREZ MUESTRA, ANA
+NIF: 00000000T
+Domicilio: Calle Ficticia 1, 28000 Madrid
+Telefono: 600 000 000
+IBAN devolucion: ES91 2100 0418 4502 0005 1332
+
+RENDIMIENTOS DEL TRABAJO
+[0003] Ingresos integros del trabajo .............................    40.500,00
+[0022] Rendimiento neto reducido del trabajo .....................    35.235,00
+[0596] Retenciones e ingresos a cuenta ...........................     7.290,00
+
+RENDIMIENTOS DEL CAPITAL MOBILIARIO
+[0027] Intereses de cuentas y depositos (CDs) ....................       250,00
+[0029] Cupones de bonos corporativos y soberanos .................       420,00
+[0033] Rendimiento de Letras del Tesoro ..........................       120,00
+GANANCIAS Y PERDIDAS PATRIMONIALES
+[0338] Resultado neto de transmision de acciones .................     (400,00)
+[0347] Resultado neto de futuros y derivados .....................       200,00
+
+LIQUIDACION
+[0435] Base imponible general ....................................    35.235,00
+[0460] Base imponible del ahorro .................................       590,00
+[0595] Cuota integra .............................................     8.600,00
+[0610] Cuota liquida .............................................     8.350,00
+[0695] Cuota diferencial (resultado) .............................     1.060,00
+
+OTROS DATOS PARA LOS GRAFICOS
+[0030] Dividendos ................................................       180,00
+[0422] Suma de ganancias patrimoniales ...........................       200,00
+[0423] Suma de perdidas patrimoniales ............................       400,00
+[0054] Reduccion por planes de pensiones .........................     1.500,00
+[0511] Minimo personal estatal ...................................     5.550,00
+[0041] Rendimientos del capital mobiliario del ahorro ............       970,00
+[0013] Cotizaciones a la Seguridad Social ........................     2.572,00
+[0038] Rendimiento neto del capital mobiliario ...................       970,00
+[0597] Retenciones del capital mobiliario ........................       184,30
+[0603] Retenciones de ganancias patrimoniales ....................         0,00

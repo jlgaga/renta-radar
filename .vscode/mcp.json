@@ -1,0 +1,10 @@
+{
+  "servers": {
+    "tax-rag": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "python", "-m", "src.mcp_servers.tax_rag_server"],
+      "cwd": "${workspaceFolder}"
+    }
+  }
+}

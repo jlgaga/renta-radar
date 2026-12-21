@@ -1,0 +1,46 @@
+name: Bug or suggestion
+description: Report a problem or propose an improvement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Never attach or paste a real tax filing, or anything taken from one.** Issues are public.
+        That includes PDFs, screenshots of your dashboards, amounts, names, NIF/NIE, IBAN, addresses,
+        file names, your `.env`, and anything in `data/` or `outputs/`.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, or what would you like?
+      description: For a bug, say what you expected too. Reproduce it with the synthetic samples if you can.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The commands you ran. Say whether you used `make` or `./renta-radar.sh`.
+  - type: input
+    id: system
+    attributes:
+      label: System
+      placeholder: Ubuntu, or Windows 11 with WSL 2
+  - type: input
+    id: year
+    attributes:
+      label: Tax year of the form (parsing problems only)
+  - type: textarea
+    id: output
+    attributes:
+      label: Masked diagnostics or error message
+      description: >-
+        For a filing that is rejected or misread, paste the output of `make inspect` (or
+        `./renta-radar.sh inspect`). Read it, and any error message, before posting: errors can
+        quote file names or content.
+      render: text
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I have read what I am posting, and it holds no real tax data or personal details.
+          required: true

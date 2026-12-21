@@ -1,0 +1,389 @@
+# Spanish wording (Modelo 100 vocabulary) and the tooltips of every figure.
+meanings:
+  social_security: {en: "Contributions deducted from your pay, plus similar deductible funds.", es: "Cotizaciones descontadas de la nómina y conceptos similares deducibles."}
+  net_work: {en: "Gross salary minus social security and the tax withheld in payroll. Before the yearly settlement. Calculated, not a box.", es: "Sueldo íntegro menos Seguridad Social y retenciones de la nómina. Antes de la declaración. Calculado, no es una casilla."}
+  net_capital: {en: "Net capital income of the savings base minus the tax already withheld on it. Calculated, not a box.", es: "Rendimiento neto del capital mobiliario del ahorro menos sus retenciones. Calculado, no es una casilla."}
+  net_gains: {en: "Net capital gains minus the tax withheld on them. Below zero is a loss. Calculated, not a box.", es: "Saldo de ganancias menos sus retenciones. Bajo cero es pérdida. Calculado, no es una casilla."}
+  net_total: {en: "Salary, capital income and gains minus social security and the whole tax of the year. Calculated, not a box. It differs from the sum of the other three by the yearly settlement.", es: "Trabajo, capital y ganancias menos Seguridad Social y el IRPF total del año. Calculado, no es una casilla. Difiere de la suma de los otros tres por el resultado de la declaración."}
+  work_income_gross: {en: "All pay from employment before expenses or withholding.", es: "Todo lo percibido por el trabajo antes de gastos y retenciones."}
+  work_net_income: {en: "Work income after deductible expenses such as social security.", es: "Rendimientos del trabajo tras los gastos deducibles, como las cotizaciones."}
+  work_net_income_reduced: {en: "Net work income after the legal reductions; this enters the general base.", es: "Rendimiento neto tras las reducciones legales; es lo que entra en la base general."}
+  salary_withholding: {en: "Tax your employer already paid for you out of your salary.", es: "Impuesto que el pagador ya ingresó por ti descontándolo de la nómina."}
+  self_employment_income: {en: "Net income from self-employed activity.", es: "Rendimiento de las actividades por cuenta propia."}
+  self_employment_direct: {en: "Self-employment profit worked out from actual income and costs.", es: "Rendimiento de la actividad calculado con ingresos y gastos reales."}
+  self_employment_objective: {en: "Self-employment profit set by fixed indicators (modules).", es: "Rendimiento de la actividad calculado por módulos."}
+  farming_income: {en: "Net income from farming, livestock and forestry.", es: "Rendimiento de actividades agrícolas, ganaderas y forestales."}
+  cd_interest: {en: "Interest from bank accounts, deposits and similar assets.", es: "Intereses de cuentas bancarias, depósitos y activos similares."}
+  bond_income: {en: "Income from bonds and similar debt.", es: "Rendimientos de obligaciones, bonos y deuda similar."}
+  tbill_income: {en: "Gain from selling or redeeming Treasury bills.", es: "Rendimiento por transmisión o amortización de Letras del Tesoro."}
+  dividend_income: {en: "Dividends and other income from owning shares of companies.", es: "Dividendos y otros rendimientos por participar en sociedades."}
+  rental_net_income: {en: "Net income from letting property, after reductions.", es: "Rendimiento neto reducido de los inmuebles arrendados."}
+  interest_subsidised: {en: "Interest from certain subsidised company loans under a transitional rule.", es: "Intereses de ciertas emisiones bonificadas según un régimen transitorio."}
+  other_financial_assets: {en: "Income from selling or redeeming other financial assets.", es: "Rendimientos por transmisión o amortización de otros activos financieros."}
+  life_insurance_income: {en: "Income from life or disability insurance and capitalisation contracts.", es: "Rendimientos de seguros de vida o invalidez y capitalización."}
+  annuity_income: {en: "Income from annuities that invest capital.", es: "Rendimientos de rentas que tienen por causa la imposición de capitales."}
+  subordinated_debt_income: {en: "Income from subordinated debt or preference shares.", es: "Rendimientos de deuda subordinada o participaciones preferentes."}
+  savings_plan_income: {en: "Income from long-term savings plans.", es: "Rendimientos de Planes de Ahorro a Largo Plazo."}
+  capital_income_savings_gross: {en: "All savings income from capital before expenses.", es: "Total de ingresos del capital mobiliario del ahorro antes de gastos."}
+  capital_expenses: {en: "Custody and administration fees that can be deducted.", es: "Gastos de administración y depósito de valores que se pueden deducir."}
+  capital_income_savings: {en: "Capital income taxed in the savings base, after reductions.", es: "Rendimientos del capital mobiliario que van a la base del ahorro."}
+  capital_income_general: {en: "Capital income taxed in the general base.", es: "Rendimientos del capital mobiliario que van a la base general."}
+  capital_withholding: {en: "Tax already withheld on interest, dividends and similar.", es: "Retenciones ya practicadas sobre intereses, dividendos y similares."}
+  capital_income: {en: "Income from capital such as interest and dividends.", es: "Rendimientos como intereses y dividendos."}
+  capital_income_savings_net: {en: "Savings capital income after deductible expenses.", es: "Rendimientos del capital del ahorro tras los gastos deducibles."}
+  capital_income_balance: {en: "Balance of capital income carried to the savings base.", es: "Saldo de rendimientos del capital que se integra en la base del ahorro."}
+  capital_gains_savings: {en: "Net result of selling assets, taxed in the savings base. Below zero is a loss.", es: "Resultado neto de vender elementos patrimoniales, base del ahorro. Bajo cero es pérdida."}
+  capital_gains_general: {en: "Net gains that are not from a sale, taxed in the general base.", es: "Ganancias y pérdidas que no derivan de transmisiones; van a la base general."}
+  capital_gains: {en: "Changes in wealth from selling or receiving assets.", es: "Variaciones del patrimonio por vender u obtener elementos."}
+  savings_gains_sum: {en: "All gains on sales before subtracting losses.", es: "Todas las ganancias por transmisiones antes de restar pérdidas."}
+  savings_losses_sum: {en: "All losses on sales.", es: "Todas las pérdidas por transmisiones."}
+  equities_gain: {en: "Gains and losses from listed shares.", es: "Ganancias y pérdidas por acciones cotizadas."}
+  equities_gains_total: {en: "Total gains from selling listed shares.", es: "Suma de ganancias por vender acciones cotizadas."}
+  equities_losses_total: {en: "Total losses from selling listed shares.", es: "Suma de pérdidas por vender acciones cotizadas."}
+  futures_result: {en: "Result of futures and similar contracts.", es: "Resultado de futuros y contratos similares."}
+  fund_gains: {en: "Gains from redeeming or selling investment funds or SOCIMI.", es: "Ganancias por reembolsar o vender fondos de inversión o SOCIMI."}
+  fund_losses: {en: "Losses from redeeming or selling investment funds or SOCIMI.", es: "Pérdidas por reembolsar o vender fondos de inversión o SOCIMI."}
+  rights_gains: {en: "Gains from selling subscription rights of shares.", es: "Ganancias por vender derechos de suscripción de acciones."}
+  real_estate_gains: {en: "Gains from selling property not used for a business.", es: "Ganancias por transmitir inmuebles no afectos a actividades."}
+  real_estate_losses: {en: "Losses from selling property not used for a business.", es: "Pérdidas por transmitir inmuebles no afectos a actividades."}
+  crypto_gains: {en: "Gains from selling or swapping cryptocurrency.", es: "Ganancias por vender o permutar monedas virtuales."}
+  crypto_losses: {en: "Losses from selling or swapping cryptocurrency.", es: "Pérdidas por vender o permutar monedas virtuales."}
+  gambling_gains: {en: "Net gains from gambling and betting.", es: "Ganancias netas derivadas de juegos y apuestas."}
+  prize_gains: {en: "Gains from prizes in contests and draws.", es: "Ganancias derivadas de premios en concursos y sorteos."}
+  other_asset_gains: {en: "Gains from selling other assets.", es: "Ganancias por transmitir otros elementos patrimoniales."}
+  other_asset_losses: {en: "Losses from selling other assets.", es: "Pérdidas por transmitir otros elementos patrimoniales."}
+  capital_gains_withholding: {en: "Tax already withheld on gains and prizes.", es: "Retenciones ya practicadas sobre ganancias y premios."}
+  pension_reduction: {en: "Amount of pension contributions that lowers your taxable base.", es: "Importe de aportaciones a previsión social que reduce la base imponible."}
+  pension_own_contributions: {en: "Pension contributions you made yourself.", es: "Aportaciones a previsión social hechas por ti."}
+  pension_company_contributions: {en: "Pension contributions your employer made for you.", es: "Contribuciones de la empresa a tu previsión social."}
+  pension_eligible_amount: {en: "Contributions that qualify for the reduction, within the legal limit.", es: "Aportaciones con derecho a reducción, dentro del límite legal."}
+  pension_spouse: {en: "Reduction for contributions to a spouse’s pension.", es: "Reducción por aportaciones al sistema de previsión del cónyuge."}
+  base_general: {en: "Income taxed on the general (progressive) scale.", es: "Rentas que tributan por la escala general progresiva."}
+  base_ahorro: {en: "Savings income and gains, taxed on the savings scale.", es: "Rentas del ahorro y ganancias, que tributan por la escala del ahorro."}
+  base_total: {en: "General and savings bases together.", es: "Bases general y del ahorro."}
+  base_liquidable_general: {en: "General base after reductions; the scale applies to this.", es: "Base general tras las reducciones; sobre ella se aplica la escala."}
+  base_liquidable_ahorro: {en: "Savings base after reductions.", es: "Base del ahorro tras las reducciones."}
+  base_liquidable: {en: "Taxable base after reductions.", es: "Base imponible tras las reducciones."}
+  joint_filing_reduction: {en: "Reduction for families that file together.", es: "Reducción para unidades familiares que tributan conjuntamente."}
+  personal_minimum: {en: "Income that is not taxed, according to personal and family circumstances.", es: "Parte de la renta que no tributa según las circunstancias personales y familiares."}
+  personal_minimum_state: {en: "Untaxed personal and family amount used for the state share. Before 2014 there was a single figure.", es: "Mínimo personal y familiar para la parte estatal. Antes de 2014 había una sola cifra."}
+  personal_minimum_regional: {en: "Untaxed personal and family amount used for the regional share.", es: "Mínimo personal y familiar para la parte autonómica."}
+  taxpayer_minimum: {en: "The basic untaxed amount for the taxpayer.", es: "Mínimo que corresponde al propio contribuyente."}
+  taxpayer_minimum_state: {en: "Basic untaxed amount, state share.", es: "Mínimo del contribuyente, parte estatal."}
+  taxpayer_minimum_regional: {en: "Basic untaxed amount, regional share.", es: "Mínimo del contribuyente, parte autonómica."}
+  descendants_minimum: {en: "Untaxed amount for children.", es: "Mínimo por hijos y otros descendientes."}
+  descendants_minimum_state: {en: "Untaxed amount for children, state share.", es: "Mínimo por descendientes, parte estatal."}
+  descendants_minimum_regional: {en: "Untaxed amount for children, regional share.", es: "Mínimo por descendientes, parte autonómica."}
+  ascendants_minimum: {en: "Untaxed amount for dependent parents or grandparents.", es: "Mínimo por ascendientes a cargo."}
+  ascendants_minimum_state: {en: "Untaxed amount for dependent parents, state share.", es: "Mínimo por ascendientes, parte estatal."}
+  ascendants_minimum_regional: {en: "Untaxed amount for dependent parents, regional share.", es: "Mínimo por ascendientes, parte autonómica."}
+  disability_minimum: {en: "Extra untaxed amount for disability.", es: "Mínimo adicional por discapacidad."}
+  disability_minimum_state: {en: "Extra untaxed amount for disability, state share.", es: "Mínimo por discapacidad, parte estatal."}
+  disability_minimum_regional: {en: "Extra untaxed amount for disability, regional share.", es: "Mínimo por discapacidad, parte autonómica."}
+  tax_result: {en: "What is left to pay (positive) or to be refunded (negative).", es: "Lo que queda por ingresar (positivo) o a devolver (negativo)."}
+  cuota_diferencial: {en: "Tax due minus what was already withheld and paid on account.", es: "Cuota menos las retenciones y pagos a cuenta ya hechos."}
+  withholdings_total: {en: "Everything already paid in advance: withholding and instalments.", es: "Todo lo ya adelantado: retenciones, ingresos a cuenta y pagos fraccionados."}
+  cuota_integra: {en: "Tax from applying the scales, before deductions.", es: "Impuesto resultante de aplicar las escalas, antes de deducciones."}
+  cuota_integra_estatal: {en: "State share of the tax before deductions.", es: "Parte estatal de la cuota antes de deducciones."}
+  cuota_integra_autonomica: {en: "Regional share of the tax before deductions.", es: "Parte autonómica de la cuota antes de deducciones."}
+  cuota_liquida: {en: "Tax after deductions.", es: "Cuota tras las deducciones."}
+  cuota_liquida_estatal: {en: "State share of the tax after deductions.", es: "Parte estatal de la cuota tras deducciones."}
+  cuota_liquida_autonomica: {en: "Regional share of the tax after deductions.", es: "Parte autonómica de la cuota tras deducciones."}
+  cuota_resultante: {en: "Final tax for the year before subtracting advance payments.", es: "Impuesto final del ejercicio antes de restar los pagos a cuenta."}
+  cuota: {en: "The tax amount.", es: "Importe del impuesto."}
+  average_rate_state: {en: "Average state rate on the general base.", es: "Tipo medio de gravamen estatal sobre la base general."}
+  average_rate_regional: {en: "Average regional rate on the general base.", es: "Tipo medio de gravamen autonómico sobre la base general."}
+  average_rate_state_savings: {en: "Average state rate on the savings base.", es: "Tipo medio de gravamen estatal sobre la base del ahorro."}
+  average_rate_regional_savings: {en: "Average regional rate on the savings base.", es: "Tipo medio de gravamen autonómico sobre la base del ahorro."}
+  average_rate_state_all: {en: "Average state rate.", es: "Tipo medio de gravamen estatal."}
+  average_rate_regional_all: {en: "Average regional rate.", es: "Tipo medio de gravamen autonómico."}
+  average_rate_all: {en: "Average tax rate.", es: "Tipo medio de gravamen."}
+  result: {en: "Positive: paid with the return. Negative: refunded.", es: "Positivo: a ingresar. Negativo: a devolver."}
+  effective_rate_on_taxable_base: {en: "Total net tax as a share of the taxable base. Calculated here, not a box on the form.", es: "Cuota total como porcentaje de la base imponible. Calculado aquí; no es una casilla."}
+  withholding_rate_on_gross_work_income: {en: "Salary withholding as a share of gross work income. Calculated here.", es: "Retenciones del trabajo como porcentaje de los ingresos íntegros. Calculado aquí."}
+es:
+  titles:
+    social_security: "Cotizaciones a la Seguridad Social"
+    net_work: "Neto en el bolsillo: trabajo"
+    net_capital: "Neto en el bolsillo: capital mobiliario"
+    net_gains: "Neto en el bolsillo: ganancias"
+    net_total: "Neto en el bolsillo: total"
+    work_income_gross: "Rendimientos del trabajo (íntegros)"
+    work_net_income: "Rendimiento neto del trabajo"
+    work_net_income_reduced: "Rendimiento neto reducido del trabajo"
+    salary_withholding: "Retenciones del trabajo"
+    self_employment_income: "Actividades económicas"
+    self_employment_direct: "Actividades en estimación directa"
+    self_employment_objective: "Actividades en estimación objetiva"
+    farming_income: "Actividades agrícolas, ganaderas y forestales"
+    cd_interest: "Intereses de cuentas y depósitos"
+    bond_income: "Rendimientos de obligaciones y bonos"
+    tbill_income: "Letras del Tesoro"
+    dividend_income: "Dividendos"
+    rental_net_income: "Rendimientos del capital inmobiliario"
+    interest_subsidised: "Intereses de préstamos bonificados"
+    other_financial_assets: "Otros activos financieros"
+    life_insurance_income: "Seguros de vida e invalidez"
+    annuity_income: "Rentas vitalicias y temporales"
+    subordinated_debt_income: "Deuda subordinada y participaciones preferentes"
+    savings_plan_income: "Planes de Ahorro a Largo Plazo"
+    capital_income_savings_gross: "Ingresos íntegros del capital mobiliario"
+    capital_expenses: "Gastos deducibles del capital mobiliario"
+    capital_income_savings: "Rendimientos del capital mobiliario (ahorro)"
+    capital_income_general: "Rendimientos del capital mobiliario (general)"
+    capital_withholding: "Retenciones del capital mobiliario"
+    capital_income: "Rendimientos del capital mobiliario"
+    capital_income_savings_net: "Rendimiento neto del capital mobiliario"
+    capital_income_balance: "Saldo de rendimientos del capital mobiliario"
+    capital_gains_savings: "Saldo de ganancias y pérdidas (ahorro)"
+    capital_gains_general: "Saldo de ganancias y pérdidas (general)"
+    capital_gains: "Ganancias y pérdidas patrimoniales"
+    savings_gains_sum: "Suma de ganancias patrimoniales"
+    savings_losses_sum: "Suma de pérdidas patrimoniales"
+    equities_gain: "Acciones negociadas"
+    equities_gains_total: "Ganancias por acciones negociadas"
+    equities_losses_total: "Pérdidas por acciones negociadas"
+    futures_result: "Resultado de futuros"
+    fund_gains: "Ganancias por fondos de inversión"
+    fund_losses: "Pérdidas por fondos de inversión"
+    rights_gains: "Ganancias por derechos de suscripción"
+    real_estate_gains: "Ganancias por inmuebles"
+    real_estate_losses: "Pérdidas por inmuebles"
+    crypto_gains: "Ganancias por monedas virtuales"
+    crypto_losses: "Pérdidas por monedas virtuales"
+    gambling_gains: "Ganancias por juegos"
+    prize_gains: "Ganancias por premios"
+    other_asset_gains: "Ganancias por otros elementos patrimoniales"
+    other_asset_losses: "Pérdidas por otros elementos patrimoniales"
+    capital_gains_withholding: "Retenciones de ganancias patrimoniales"
+    pension_reduction: "Reducción por previsión social"
+    pension_own_contributions: "Aportaciones del trabajador"
+    pension_company_contributions: "Contribuciones empresariales"
+    pension_eligible_amount: "Importes con derecho a reducción"
+    pension_spouse: "Aportaciones a favor del cónyuge"
+    base_general: "Base imponible general"
+    base_ahorro: "Base imponible del ahorro"
+    base_total: "Base imponible total"
+    base_liquidable_general: "Base liquidable general"
+    base_liquidable_ahorro: "Base liquidable del ahorro"
+    base_liquidable: "Base liquidable"
+    joint_filing_reduction: "Reducción por tributación conjunta"
+    personal_minimum: "Mínimo personal y familiar"
+    personal_minimum_state: "Mínimo personal y familiar (estatal)"
+    personal_minimum_regional: "Mínimo personal y familiar (autonómico)"
+    taxpayer_minimum: "Mínimo del contribuyente"
+    taxpayer_minimum_state: "Mínimo del contribuyente (estatal)"
+    taxpayer_minimum_regional: "Mínimo del contribuyente (autonómico)"
+    descendants_minimum: "Mínimo por descendientes"
+    descendants_minimum_state: "Mínimo por descendientes (estatal)"
+    descendants_minimum_regional: "Mínimo por descendientes (autonómico)"
+    ascendants_minimum: "Mínimo por ascendientes"
+    ascendants_minimum_state: "Mínimo por ascendientes (estatal)"
+    ascendants_minimum_regional: "Mínimo por ascendientes (autonómico)"
+    disability_minimum: "Mínimo por discapacidad"
+    disability_minimum_state: "Mínimo por discapacidad (estatal)"
+    disability_minimum_regional: "Mínimo por discapacidad (autonómico)"
+    tax_result: "Resultado de la declaración"
+    cuota_diferencial: "Cuota diferencial"
+    withholdings_total: "Total pagos a cuenta"
+    cuota_integra: "Cuota íntegra"
+    cuota_integra_estatal: "Cuota íntegra estatal"
+    cuota_integra_autonomica: "Cuota íntegra autonómica"
+    cuota_liquida: "Cuota líquida"
+    cuota_liquida_estatal: "Cuota líquida estatal"
+    cuota_liquida_autonomica: "Cuota líquida autonómica"
+    cuota_resultante: "Cuota resultante de la autoliquidación"
+    cuota: "Cuota"
+    average_rate_state: "Tipo medio, base general (estatal)"
+    average_rate_regional: "Tipo medio, base general (autonómico)"
+    average_rate_state_savings: "Tipo medio, base del ahorro (estatal)"
+    average_rate_regional_savings: "Tipo medio, base del ahorro (autonómico)"
+    average_rate_state_all: "Tipo medio (estatal)"
+    average_rate_regional_all: "Tipo medio (autonómico)"
+    average_rate_all: "Tipo medio de gravamen"
+    result: "Resultado de la declaración"
+    effective_rate_on_taxable_base: "Tipo efectivo sobre la base"
+    withholding_rate_on_gross_work_income: "Tipo de retención sobre el salario"
+  phrases:
+    "Tax overview": "Resumen de la declaración"
+    "Compare years": "Comparar ejercicios"
+    "Operations": "Funcionamiento"
+    "Work and activities": "Trabajo y actividades económicas"
+    "Capital income": "Capital mobiliario"
+    "Capital gains": "Ganancias y pérdidas patrimoniales"
+    "Pensions": "Previsión social"
+    "Bases and minimums": "Bases y mínimos"
+    "Tax and result": "Cuotas y resultado"
+    "Salary over the years": "Rendimientos del trabajo, por años"
+    "Capital income over the years": "Capital mobiliario, por años"
+    "Capital gains over the years": "Ganancias patrimoniales, por años"
+    "Tax rates over the years": "Tipos de gravamen, por años"
+    "Salary": "Trabajo"
+    "Interest": "Intereses"
+    "Dividends": "Dividendos"
+    "Effective rate": "Tipo efectivo"
+    "Withholding rate": "Tipo de retención"
+    "Salary, latest year (€)": "Trabajo, último año (€)"
+    "Capital income, latest year (€)": "Capital mobiliario, último año (€)"
+    "Capital gains, latest year (€)": "Ganancias, último año (€)"
+    "Result of the return, latest year (€)": "Resultado, último año (€)"
+    "Salary, vs year before (€)": "Trabajo, frente al anterior (€)"
+    "Capital income, vs year before (€)": "Capital, frente al anterior (€)"
+    "Capital gains, vs year before (€)": "Ganancias, frente al anterior (€)"
+    "Result, vs year before (€)": "Resultado, frente al anterior (€)"
+    "Each year: to pay or refunded (€)": "Cada año: a ingresar o a devolver (€)"
+    "Investment income by year": "Rendimientos del ahorro por año"
+    "Latest year: where the income came from": "Último año: origen de las rentas"
+    "Effective rate, latest year": "Tipo efectivo, último año"
+    "Withholding rate, latest year": "Tipo de retención, último año"
+    "Refund or payment by year": "Resultado por año"
+    "Result": "Resultado"
+    "Income by year": "Rentas por año"
+    "What changed from the previous year": "Cambios respecto al año anterior"
+    "Which years have each figure": "Qué años tienen cada concepto"
+    "Where the figures come from, and gaps": "Origen de las cifras y huecos"
+    "All boxes of one year": "Todas las casillas de un año"
+    "All boxes of $year": "Todas las casillas de $year"
+    "Year (all boxes)": "Ejercicio (casillas)"
+    "Dashboards": "Paneles"
+    "Figure": "Concepto"
+    "Figures": "Conceptos"
+    "From": "Desde"
+    "To": "Hasta"
+    "Before": "Antes"
+    "After": "Después"
+    "Difference": "Diferencia"
+    "Change %": "Variación %"
+    "Status": "Estado"
+    "Year": "Ejercicio"
+    "Box": "Casilla"
+    "Page": "Página"
+    "Value": "Importe"
+    "Note": "Nota"
+    "Name": "Nombre"
+    "Coverage": "Cobertura"
+    "Meaning": "Significado"
+    "Sources": "Origen"
+    "Which figures have data": "Qué conceptos tienen datos"
+    "Coverage and sources": "Cobertura y origen"
+    "Interest, capital gains and dividends, without salary.": "Intereses, ganancias y dividendos, sin el trabajo."
+    "Positive: paid with the return. Negative: refunded.": "Positivo: a ingresar. Negativo: a devolver."
+    "Net capital losses show below zero.": "Las pérdidas netas aparecen por debajo de cero."
+    "Net losses are left out of the ring.": "Las pérdidas netas no entran en el anillo."
+    "no value": "sin dato"
+    "no earlier value": "sin dato anterior"
+    "—": "—"
+    "SYNTHETIC SAMPLE DATA": "DATOS DE EJEMPLO INVENTADOS"
+    " ": " "
+    "Questions per day, by mode": "Preguntas por día y modo"
+    "Response time": "Tiempo de respuesta"
+    "Response time of each run, oldest first": "Tiempo de cada ejecución, de más antigua a más reciente"
+    "Outcomes": "Resultados de las ejecuciones"
+    "Models used": "Modelos usados"
+    "Tool calls per run": "Llamadas a herramientas por ejecución"
+    "Data health: reconciliation": "Calidad de los datos: cuadre"
+    "Check": "Comprobación"
+    "Last export": "Última exportación"
+    "Exported (UTC)": "Exportado (UTC)"
+    "Ledger schema": "Esquema del libro"
+    "Data": "Datos"
+    "Runs per day, by model": "Ejecuciones por día y modelo"
+    "Day": "Día"
+    "Model": "Modelo"
+    "Runs": "Ejecuciones"
+    "At a glance": "De un vistazo"
+    "Net tax": "Cuota líquida"
+    "Net tax, latest year (€)": "Cuota líquida, último año (€)"
+    "Salary, change (%)": "Trabajo, variación (%)"
+    "Capital income, change (%)": "Capital mobiliario, variación (%)"
+    "Capital gains, change (%)": "Ganancias, variación (%)"
+    "Net tax, change (%)": "Cuota líquida, variación (%)"
+    "Change on the year before, in percent.": "Variación respecto al año anterior, en porcentaje."
+    "Effective rate (%)": "Tipo efectivo (%)"
+    "Savings income over the years": "Rentas del ahorro, por años"
+    "Capital income and net capital gains. Below zero is a loss.": "Capital mobiliario y saldo de ganancias patrimoniales. Bajo cero es pérdida."
+    "Change on the year before (%)": "Variación respecto al año anterior (%)"
+    "How much each grew or fell. Capital gains swing too much to share this scale; see the heatmap.": "Cuánto subió o bajó cada concepto. Las ganancias varían demasiado para esta escala; ver el mapa de calor."
+    "Effective rate, every year": "Tipo efectivo, todos los años"
+    "Losses are left out.": "Las pérdidas no se incluyen."
+    "All years together": "Todos los años juntos"
+    "Each source over every year held. Losses are left out.": "Cada origen sumando todos los años. Las pérdidas no se incluyen."
+    "Share of income by source (%)": "Peso de cada origen de renta (%)"
+    "Share of the positive amounts declared each year.": "Porcentaje sobre los importes positivos declarados cada año."
+    "Latest year: state and regional tax": "Último año: cuota estatal y autonómica"
+    "The two halves of the net tax.": "Las dos partes de la cuota líquida."
+    "State": "Estatal"
+    "Regional": "Autonómica"
+    "Heatmap: change on the year before (%)": "Mapa de calor: variación anual (%)"
+    "Blue rose, orange fell, grey moved less than 5 %. A dash means there is no earlier value.": "Azul sube, naranja baja, gris varía menos del 5 %. Un guion indica que no hay dato anterior."
+    "Heatmap: share of income (%)": "Mapa de calor: peso de cada renta (%)"
+    "Latest year: the two tax bases": "Último año: las dos bases imponibles"
+    "Income taxed on the general scale and on the savings scale.": "Rentas que tributan por la escala general y por la del ahorro."
+    "General": "General"
+    "Savings": "Ahorro"
+    "Salary, $year (€)": "Trabajo, $year (€)"
+    "Capital income, $year (€)": "Capital mobiliario, $year (€)"
+    "Capital gains, $year (€)": "Ganancias, $year (€)"
+    "Net tax, $year (€)": "Cuota líquida, $year (€)"
+    "Salary vs $base (%)": "Trabajo frente a $base (%)"
+    "Capital income vs $base (%)": "Capital frente a $base (%)"
+    "Capital gains vs $base (%)": "Ganancias frente a $base (%)"
+    "Net tax vs $base (%)": "Cuota frente a $base (%)"
+    "Rate, $year (%)": "Tipo, $year (%)"
+    "Rate vs $base (points)": "Tipo frente a $base (puntos)"
+    "How the chosen year differs from the year compared with, in percent.": "Diferencia del año elegido respecto al año de comparación, en porcentaje."
+    "Effective rate of the chosen year minus that of the year compared with.": "Tipo efectivo del año elegido menos el del año de comparación."
+    "nothing to compare": "sin comparación"
+    "$year against $base": "$year frente a $base"
+    "Compared with": "Comparado"
+    "Chosen year": "Año elegido"
+    "Every key figure of the chosen year beside the year compared with.": "Cada cifra principal del año elegido junto a la del año de comparación."
+    "$year: where the income came from": "$year: origen de las rentas"
+    "$base: where the income came from": "$base: origen de las rentas"
+    "$year: the two tax bases": "$year: las dos bases imponibles"
+    "Compare with": "Comparar con"
+    "Kept from salary, $year (€)": "Neto del trabajo, $year (€)"
+    "Kept from capital income, $year (€)": "Neto del capital, $year (€)"
+    "Kept from capital gains, $year (€)": "Neto de ganancias, $year (€)"
+    "Kept in total, $year (€)": "Neto total, $year (€)"
+    "Salary kept vs $base (%)": "Neto trabajo frente a $base (%)"
+    "Capital income kept vs $base (%)": "Neto capital frente a $base (%)"
+    "Capital gains kept vs $base (%)": "Neto ganancias frente a $base (%)"
+    "Total kept vs $base (%)": "Neto total frente a $base (%)"
+    "How the money kept differs from the year compared with, in percent.": "Diferencia del neto en el bolsillo respecto al año de comparación, en porcentaje."
+    "Money kept over the years": "Neto en el bolsillo, por años"
+    "Total": "Total"
+    "Money kept by source, and in total after the tax of the year. Calculated.": "Neto por origen y total tras el IRPF del año. Calculado."
+    "Share of income kept (%)": "Porcentaje que te quedas (%)"
+    "Money kept as a percentage of the income of that source.": "Neto como porcentaje de los ingresos de cada origen."
+    "Money kept, year by year": "Neto en el bolsillo, año a año"
+    "$year compared with $base": "$year comparado con $base"
+    "Ask": "Preguntar"
+    "Details": "Detalle"
+    "Topic": "Tema"
+    "The whole return": "Toda la declaración"
+    "Over the years": "A lo largo de los años"
+    "Kept: salary": "Neto trabajo"
+    "Kept: capital income": "Neto capital"
+    "Kept: capital gains": "Neto ganancias"
+    "Kept: total": "Neto total"
+    "Total income": "Ingresos totales"
+    "Social security and tax": "Seguridad Social e IRPF"
+    "Kept %": "% que te quedas"
+    "Calculated from boxes of each return. Social security and tax is what was taken from the total income.": "Calculado a partir de las casillas de cada declaración. Seguridad Social e IRPF es lo descontado de los ingresos totales."
+  words:
+    "value": "con dato"
+    "below zero": "negativo"
+    "zero": "cero"
+    "gap": "sin dato"
+    "ambiguous": "ambiguo"
+    "ok": "correcto"
+    "not_found": "no encontrado"
+    "values": "con datos"
+    "No value": "Sin dato"
+    "To pay": "A ingresar"
+    "Refunded": "A devolver"
+    "Nothing due": "Sin importe"
+    "calculated: gains minus losses": "calculado: ganancias menos pérdidas"
+    "declared by you: no sales": "declarado por ti: sin ventas"
+    "from the form: no sales": "deducido del impreso: sin ventas"

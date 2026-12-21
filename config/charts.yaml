@@ -1,0 +1,155 @@
+# What the Grafana dashboards show. Every alias of both catalogues sits in exactly one topic.
+# Colours are validated for colour-blind separation on Grafana's light and dark panels.
+topics:
+  work:
+    title: Work and activities
+    colour: "#257de0"
+    metrics: [work_income_gross, social_security, work_net_income, work_net_income_reduced, salary_withholding,
+              self_employment_income, self_employment_direct, self_employment_objective, farming_income]
+  capital_income:
+    title: Capital income
+    colour: "#00a888"
+    metrics: [cd_interest, bond_income, tbill_income, dividend_income, rental_net_income, interest_subsidised,
+              other_financial_assets, life_insurance_income, annuity_income, subordinated_debt_income,
+              savings_plan_income, capital_income_savings_gross, capital_expenses, capital_income_savings,
+              capital_income_general, capital_withholding, capital_income, capital_income_savings_net,
+              capital_income_balance]
+  capital_gains:
+    title: Capital gains
+    colour: "#e76624"
+    metrics: [capital_gains_savings, capital_gains_general, capital_gains, savings_gains_sum,
+              savings_losses_sum, equities_gain, equities_gains_total, equities_losses_total, futures_result,
+              fund_gains, fund_losses, rights_gains, real_estate_gains, real_estate_losses, crypto_gains,
+              crypto_losses, gambling_gains, prize_gains, other_asset_gains, other_asset_losses,
+              capital_gains_withholding]
+  pensions:
+    title: Pensions
+    colour: "#8a70ea"
+    metrics: [pension_reduction, pension_own_contributions, pension_company_contributions,
+              pension_eligible_amount, pension_spouse]
+  bases:
+    title: Bases and minimums
+    colour: "#e24d8b"
+    metrics: [base_general, base_ahorro, base_total, base_liquidable_general, base_liquidable_ahorro,
+              base_liquidable, joint_filing_reduction, personal_minimum, personal_minimum_state,
+              personal_minimum_regional, taxpayer_minimum, taxpayer_minimum_state, taxpayer_minimum_regional,
+              descendants_minimum, descendants_minimum_state, descendants_minimum_regional,
+              ascendants_minimum, ascendants_minimum_state, ascendants_minimum_regional,
+              disability_minimum, disability_minimum_state, disability_minimum_regional]
+  tax:
+    title: Tax and result
+    colour: "#d28e05"
+    metrics: [tax_result, cuota_diferencial, withholdings_total, cuota_integra, cuota_integra_estatal,
+              cuota_integra_autonomica, cuota_liquida, cuota_liquida_estatal, cuota_liquida_autonomica,
+              cuota_resultante, cuota, average_rate_state, average_rate_regional, average_rate_state_savings,
+              average_rate_regional_savings, average_rate_state_all, average_rate_regional_all,
+              average_rate_all]
+income_mix:
+  work_income_gross: "#257de0"
+  cd_interest: "#00a888"
+  capital_gains_savings: "#e76624"
+  dividend_income: "#8a70ea"
+result: [tax_result, cuota_diferencial]
+refund_colour: "#00a888"
+due_colour: "#e5484d"
+# left off the dashboards: several boxes from 2014 on, and the state and regional ones are charted
+hidden: [personal_minimum]
+# rows of the "change on the year before" heatmap on the at-a-glance page
+highlights: [work_income_gross, work_net_income, salary_withholding, capital_income_savings, cd_interest,
+             dividend_income, capital_gains_savings, base_general, base_ahorro, cuota_liquida]
+# plain-language names shown on the dashboards
+titles:
+  work_income_gross: "Gross salary"
+  social_security: "Social security contributions"
+  work_net_income: "Net work income"
+  work_net_income_reduced: "Net work income after reductions"
+  salary_withholding: "Tax withheld on salary"
+  self_employment_income: "Self-employment income"
+  self_employment_direct: "Self-employment (direct estimation)"
+  self_employment_objective: "Self-employment (objective estimation)"
+  farming_income: "Farming income"
+  cd_interest: "Deposit interest"
+  bond_income: "Bond income"
+  tbill_income: "Treasury bill income"
+  dividend_income: "Dividends"
+  rental_net_income: "Net rental income"
+  interest_subsidised: "Subsidised company interest"
+  other_financial_assets: "Other financial assets"
+  life_insurance_income: "Life insurance income"
+  annuity_income: "Annuity income"
+  subordinated_debt_income: "Subordinated debt income"
+  savings_plan_income: "Savings plan income"
+  capital_income_savings_gross: "Gross capital income (savings)"
+  capital_expenses: "Capital income expenses"
+  capital_income_savings: "Capital income (savings)"
+  capital_income_general: "Capital income (general)"
+  capital_withholding: "Tax withheld on capital income"
+  capital_income: "Capital income"
+  capital_income_savings_net: "Net capital income (savings)"
+  capital_income_balance: "Capital income balance"
+  capital_gains_savings: "Net capital gains (savings)"
+  capital_gains_general: "Net capital gains (general)"
+  capital_gains: "Capital gains"
+  savings_gains_sum: "Total gains (savings)"
+  savings_losses_sum: "Total losses (savings)"
+  equities_gain: "Share gains"
+  equities_gains_total: "Total share gains"
+  equities_losses_total: "Total share losses"
+  futures_result: "Futures result"
+  fund_gains: "Fund gains"
+  fund_losses: "Fund losses"
+  rights_gains: "Subscription rights gains"
+  real_estate_gains: "Property gains"
+  real_estate_losses: "Property losses"
+  crypto_gains: "Crypto gains"
+  crypto_losses: "Crypto losses"
+  gambling_gains: "Gambling gains"
+  prize_gains: "Prize gains"
+  other_asset_gains: "Other asset gains"
+  other_asset_losses: "Other asset losses"
+  capital_gains_withholding: "Tax withheld on capital gains"
+  pension_reduction: "Pension plan reduction"
+  pension_own_contributions: "Own pension contributions"
+  pension_company_contributions: "Company pension contributions"
+  pension_eligible_amount: "Eligible pension contributions"
+  pension_spouse: "Spouse pension contributions"
+  base_general: "General tax base"
+  base_ahorro: "Savings tax base"
+  base_total: "Total tax base"
+  base_liquidable_general: "General net taxable base"
+  base_liquidable_ahorro: "Savings net taxable base"
+  base_liquidable: "Net taxable base"
+  joint_filing_reduction: "Joint filing reduction"
+  personal_minimum: "Personal and family minimum"
+  personal_minimum_state: "Personal and family minimum (state)"
+  personal_minimum_regional: "Personal and family minimum (regional)"
+  taxpayer_minimum: "Taxpayer minimum"
+  taxpayer_minimum_state: "Taxpayer minimum (state)"
+  taxpayer_minimum_regional: "Taxpayer minimum (regional)"
+  descendants_minimum: "Children minimum"
+  descendants_minimum_state: "Children minimum (state)"
+  descendants_minimum_regional: "Children minimum (regional)"
+  ascendants_minimum: "Parents minimum"
+  ascendants_minimum_state: "Parents minimum (state)"
+  ascendants_minimum_regional: "Parents minimum (regional)"
+  disability_minimum: "Disability minimum"
+  disability_minimum_state: "Disability minimum (state)"
+  disability_minimum_regional: "Disability minimum (regional)"
+  tax_result: "Result of the return"
+  cuota_diferencial: "Tax due after withholding"
+  withholdings_total: "Total tax withheld"
+  cuota_integra: "Gross tax"
+  cuota_integra_estatal: "Gross tax (state)"
+  cuota_integra_autonomica: "Gross tax (regional)"
+  cuota_liquida: "Net tax"
+  cuota_liquida_estatal: "Net tax (state)"
+  cuota_liquida_autonomica: "Net tax (regional)"
+  cuota_resultante: "Tax after deductions"
+  cuota: "Tax amount"
+  average_rate_state: "Average rate, general (state)"
+  average_rate_regional: "Average rate, general (regional)"
+  average_rate_state_savings: "Average rate, savings (state)"
+  average_rate_regional_savings: "Average rate, savings (regional)"
+  average_rate_state_all: "Average rate (state)"
+  average_rate_regional_all: "Average rate (regional)"
+  average_rate_all: "Average rate"

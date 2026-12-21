@@ -1,0 +1,6 @@
+# Nothing reaches an image build unless listed here: no filings, ledger, outputs or .env.
+*
+!pyproject.toml
+!uv.lock
+!src
+**/__pycache__

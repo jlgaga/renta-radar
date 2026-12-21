@@ -1,0 +1,43 @@
+MODELO 100 - IMPUESTO SOBRE LA RENTA DE LAS PERSONAS FISICAS
+EJERCICIO 2022 - DECLARACION ORIGINAL
+*** SYNTHETIC SAMPLE - FICTIONAL PERSON AND DATA - NOT A REAL FILING ***
+
+DATOS IDENTIFICATIVOS
+Apellidos y nombre: PEREZ MUESTRA, ANA
+NIF: 00000000T
+Domicilio: Calle Ficticia 1, 28000 Madrid
+Telefono: 600 000 000
+IBAN devolucion: ES91 2100 0418 4502 0005 1332
+
+RENDIMIENTOS DEL TRABAJO
+[0003] Ingresos integros del trabajo .............................    52.340,00
+[0022] Rendimiento neto reducido del trabajo .....................    45.535,80
+[0596] Retenciones e ingresos a cuenta ...........................     9.944,60
+
+RENDIMIENTOS DEL CAPITAL MOBILIARIO
+[0027] Intereses de cuentas y depositos (CDs) ....................     1.215,00
+[0029] Cupones de bonos corporativos y soberanos .................       905,25
+[0033] Rendimiento de Letras del Tesoro ..........................       640,00
+GANANCIAS Y PERDIDAS PATRIMONIALES
+[0338] Resultado neto de transmision de acciones .................     3.780,00
+[0347] Resultado neto de futuros y derivados .....................   (1.250,00)
+
+LIQUIDACION
+[0435] Base imponible general ....................................    45.535,80
+[0460] Base imponible del ahorro .................................     5.290,25
+[0595] Cuota integra .............................................    11.933,74
+[0610] Cuota liquida .............................................    11.575,73
+[0695] Cuota diferencial (resultado) .............................     1.631,13
+
+OTROS DATOS PARA LOS GRAFICOS
+[0030] Dividendos ................................................       340,00
+[0422] Suma de ganancias patrimoniales ...........................     3.780,00
+[0423] Suma de perdidas patrimoniales ............................     1.250,00
+[0424] Saldo neto de ganancias y perdidas ........................     2.530,00
+[0054] Reduccion por planes de pensiones .........................     1.500,00
+[0511] Minimo personal estatal ...................................     5.550,00
+[0041] Rendimientos del capital mobiliario del ahorro ............     3.100,25
+[0013] Cotizaciones a la Seguridad Social ........................     3.324,00
+[0038] Rendimiento neto del capital mobiliario ...................     3.100,25
+[0597] Retenciones del capital mobiliario ........................       589,05
+[0603] Retenciones de ganancias patrimoniales ....................         0,00

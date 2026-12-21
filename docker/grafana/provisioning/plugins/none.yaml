@@ -1,0 +1,1 @@
+apiVersion: 1  # nothing provisioned; keeps Grafana from logging a missing folder

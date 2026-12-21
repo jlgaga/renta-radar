@@ -1,0 +1,52 @@
+# Local working documents (product spec), not published
+private/
+
+# Personal / runtime data — never commit
+data/
+outputs/
+*.[Pp][Dd][Ff]
+*.db
+*.pdf
+*.db-*
+*.db.*
+*.sqlite*
+*.log
+*.csv
+*.xls
+*.xlsx
+.env
+.env.*
+!.env.example
+
+# Certificates, exports and screenshots that can carry filing data
+*.[Pp]12
+*.[Pp][Ff][Xx]
+*.[Pp][Ee][Mm]
+*.[Kk][Ee][Yy]
+*.[Zz][Ii][Pp]
+*.[Pp][Nn][Gg]
+*.[Jj][Pp][Gg]
+*.[Jj][Pp][Ee][Gg]
+*.[Dd][Bb]
+*.[Cc][Ss][Vv]
+*.[Xx][Ll][Ss]
+*.[Xx][Ll][Ss][Xx]
+# README screenshots, taken from the synthetic demo only (make charts DEMO=1)
+!docs/screenshots/*.png
+*:Zone.Identifier
+/*.txt
+
+# Personal Claude Code settings
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Python / tooling
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+dist/
+build/

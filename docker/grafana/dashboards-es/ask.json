@@ -1,0 +1,120 @@
+{
+  "uid": "ask",
+  "id": null,
+  "title": "Preguntar",
+  "tags": [
+    "rag-tax"
+  ],
+  "editable": false,
+  "schemaVersion": 41,
+  "graphTooltip": 1,
+  "timezone": "utc",
+  "time": {
+    "from": "2012-01-01T00:00:00Z",
+    "to": "now"
+  },
+  "timepicker": {
+    "hidden": true
+  },
+  "links": [
+    {
+      "type": "dashboards",
+      "title": "Paneles",
+      "tags": [
+        "rag-tax"
+      ],
+      "asDropdown": true,
+      "includeVars": false,
+      "keepTime": true,
+      "targetBlank": false
+    }
+  ],
+  "panels": [
+    {
+      "type": "stat",
+      "title": "",
+      "datasource": {
+        "type": "frser-sqlite-datasource",
+        "uid": "rag_tax"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 2
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "frser-sqlite-datasource",
+            "uid": "rag_tax"
+          },
+          "refId": "A",
+          "queryText": "SELECT dataset FROM meta",
+          "rawQueryText": "SELECT dataset FROM meta",
+          "queryType": "table"
+        }
+      ],
+      "options": {
+        "reduceOptions": {
+          "values": false,
+          "calcs": [
+            "last"
+          ],
+          "fields": "/^dataset$/"
+        },
+        "graphMode": "none",
+        "colorMode": "background",
+        "textMode": "value",
+        "justifyMode": "center",
+        "orientation": "auto",
+        "text": {
+          "valueSize": 22
+        }
+      },
+      "fieldConfig": {
+        "defaults": {
+          "mappings": [
+            {
+              "type": "value",
+              "options": {
+                "synthetic": {
+                  "text": "DATOS DE EJEMPLO INVENTADOS",
+                  "color": "#8a70ea",
+                  "index": 0
+                },
+                "real": {
+                  "text": " ",
+                  "color": "transparent",
+                  "index": 1
+                }
+              }
+            }
+          ]
+        },
+        "overrides": []
+      },
+      "transparent": true,
+      "id": 1
+    },
+    {
+      "type": "text",
+      "title": "",
+      "transparent": true,
+      "gridPos": {
+        "x": 0,
+        "y": 2,
+        "w": 24,
+        "h": 20
+      },
+      "options": {
+        "mode": "html",
+        "content": "<p style=\"margin:0 0 8px\">¿En blanco? <code>make charts</code> arranca el chat.</p><iframe src=\"http://127.0.0.1:8000/?lang=es\" title=\"chat\" style=\"width:100%;height:calc(100% - 32px);border:0\"></iframe>"
+      },
+      "id": 2
+    }
+  ],
+  "templating": {
+    "list": []
+  }
+}

@@ -1,0 +1,9 @@
+apiVersion: 1
+providers:
+  - name: rag_tax
+    folder: Renta Radar
+    type: file
+    allowUiUpdates: false
+    disableDeletion: false   # the files are the truth: a removed page goes
+    options:
+      path: /etc/grafana/dashboards

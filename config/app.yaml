@@ -1,0 +1,33 @@
+# Application settings. Paths are relative to the repo root. Env vars override (see .env.example).
+paths:
+  db: data/ledger.db
+  demo_db: data/demo/ledger.db
+  raw_pdfs: data/raw_pdfs
+  sample_data: examples/sample_data
+  outputs: outputs
+  casilla_aliases: config/casilla_aliases.yaml
+  demo_casilla_aliases: config/casilla_aliases.demo.yaml
+  models: config/models.yaml
+
+adapter: modelo_100_es
+default_mode: local          # local | public  (RAG_TAX_MODE / --mode override)
+
+qdrant:
+  url: http://localhost:6333
+  collection: rag_tax_chunks
+  timeout_s: 3
+
+embeddings:
+  provider: fastembed        # fastembed | hash (RAG_TAX_EMBEDDINGS override)
+  model: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+  dim: 384
+  batch_size: 16             # bounded batches keep memory predictable
+  cache_dir: data/model_cache  # downloaded once (FASTEMBED_CACHE_PATH overrides)
+
+retrieval:
+  top_k: 5
+  rrf_k: 60
+
+ingestion:
+  chunk_max_chars: 1200
+  accepted_extensions: [".pdf", ".txt"]

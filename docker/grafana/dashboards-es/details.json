@@ -1,0 +1,485 @@
+{
+  "uid": "details",
+  "id": null,
+  "title": "Detalle",
+  "tags": [
+    "rag-tax"
+  ],
+  "editable": false,
+  "schemaVersion": 41,
+  "graphTooltip": 1,
+  "timezone": "utc",
+  "time": {
+    "from": "2012-01-01T00:00:00Z",
+    "to": "now"
+  },
+  "timepicker": {
+    "hidden": true
+  },
+  "links": [
+    {
+      "type": "dashboards",
+      "title": "Paneles",
+      "tags": [
+        "rag-tax"
+      ],
+      "asDropdown": true,
+      "includeVars": false,
+      "keepTime": true,
+      "targetBlank": false
+    }
+  ],
+  "panels": [
+    {
+      "type": "stat",
+      "title": "",
+      "datasource": {
+        "type": "frser-sqlite-datasource",
+        "uid": "rag_tax"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 2
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "frser-sqlite-datasource",
+            "uid": "rag_tax"
+          },
+          "refId": "A",
+          "queryText": "SELECT dataset FROM meta",
+          "rawQueryText": "SELECT dataset FROM meta",
+          "queryType": "table"
+        }
+      ],
+      "options": {
+        "reduceOptions": {
+          "values": false,
+          "calcs": [
+            "last"
+          ],
+          "fields": "/^dataset$/"
+        },
+        "graphMode": "none",
+        "colorMode": "background",
+        "textMode": "value",
+        "justifyMode": "center",
+        "orientation": "auto",
+        "text": {
+          "valueSize": 22
+        }
+      },
+      "fieldConfig": {
+        "defaults": {
+          "mappings": [
+            {
+              "type": "value",
+              "options": {
+                "synthetic": {
+                  "text": "DATOS DE EJEMPLO INVENTADOS",
+                  "color": "#8a70ea",
+                  "index": 0
+                },
+                "real": {
+                  "text": " ",
+                  "color": "transparent",
+                  "index": 1
+                }
+              }
+            }
+          ]
+        },
+        "overrides": []
+      },
+      "transparent": true,
+      "id": 1
+    },
+    {
+      "type": "row",
+      "title": "Conceptos",
+      "gridPos": {
+        "x": 0,
+        "y": 2,
+        "w": 24,
+        "h": 1
+      },
+      "collapsed": false,
+      "panels": [],
+      "options": {},
+      "id": 2
+    },
+    {
+      "type": "barchart",
+      "title": "${metric:text}",
+      "datasource": {
+        "type": "frser-sqlite-datasource",
+        "uid": "rag_tax"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 3,
+        "w": 8,
+        "h": 8
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "frser-sqlite-datasource",
+            "uid": "rag_tax"
+          },
+          "refId": "A",
+          "queryText": "SELECT CAST(year AS TEXT) AS year, value FROM tax_points WHERE metric = (SELECT metric FROM figures WHERE meaning = '$metric') ORDER BY year",
+          "rawQueryText": "SELECT CAST(year AS TEXT) AS year, value FROM tax_points WHERE metric = (SELECT metric FROM figures WHERE meaning = '$metric') ORDER BY year",
+          "queryType": "table"
+        }
+      ],
+      "options": {
+        "xField": "year",
+        "stacking": "none",
+        "showValue": "never",
+        "barWidth": 0.7,
+        "groupWidth": 0.75,
+        "barRadius": 0.05,
+        "xTickLabelSpacing": 0,
+        "legend": {
+          "showLegend": false,
+          "placement": "bottom",
+          "displayMode": "list"
+        },
+        "tooltip": {
+          "mode": "single"
+        }
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "locale",
+          "decimals": 2,
+          "custom": {
+            "fillOpacity": 90,
+            "lineWidth": 0
+          },
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "#257de0"
+          }
+        },
+        "overrides": [
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "year"
+            },
+            "properties": [
+              {
+                "id": "unit",
+                "value": "string"
+              }
+            ]
+          }
+        ]
+      },
+      "description": "${metric}",
+      "repeat": "metric",
+      "repeatDirection": "h",
+      "maxPerRow": 3,
+      "id": 3
+    },
+    {
+      "type": "row",
+      "title": "Cobertura y origen",
+      "gridPos": {
+        "x": 0,
+        "y": 11,
+        "w": 24,
+        "h": 1
+      },
+      "collapsed": false,
+      "panels": [],
+      "options": {},
+      "id": 4
+    },
+    {
+      "type": "table",
+      "title": "Qué conceptos tienen datos",
+      "datasource": {
+        "type": "frser-sqlite-datasource",
+        "uid": "rag_tax"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 12,
+        "w": 24,
+        "h": 10
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "frser-sqlite-datasource",
+            "uid": "rag_tax"
+          },
+          "refId": "A",
+          "queryText": "SELECT title AS \"Concepto\", coverage AS \"Cobertura\", meaning AS \"Significado\" FROM figures WHERE topic = '$topic' ORDER BY has_data DESC, position",
+          "rawQueryText": "SELECT title AS \"Concepto\", coverage AS \"Cobertura\", meaning AS \"Significado\" FROM figures WHERE topic = '$topic' ORDER BY has_data DESC, position",
+          "queryType": "table"
+        }
+      ],
+      "options": {
+        "showHeader": true,
+        "cellHeight": "sm"
+      },
+      "fieldConfig": {
+        "defaults": {
+          "custom": {
+            "align": "auto",
+            "filterable": true
+          }
+        },
+        "overrides": []
+      },
+      "id": 5
+    },
+    {
+      "type": "table",
+      "title": "Origen",
+      "datasource": {
+        "type": "frser-sqlite-datasource",
+        "uid": "rag_tax"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 22,
+        "w": 24,
+        "h": 14
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "frser-sqlite-datasource",
+            "uid": "rag_tax"
+          },
+          "refId": "A",
+          "queryText": "SELECT p.year AS \"Ejercicio\", p.title AS \"Concepto\", s.casilla AS \"Casilla\", s.page AS \"Página\", p.value_text AS \"Importe\", p.status AS \"Estado\", p.note AS \"Nota\" FROM tax_points p LEFT JOIN tax_sources s ON s.year = p.year AND s.metric = p.metric WHERE p.topic = '$topic' ORDER BY p.year DESC, p.title, s.casilla",
+          "rawQueryText": "SELECT p.year AS \"Ejercicio\", p.title AS \"Concepto\", s.casilla AS \"Casilla\", s.page AS \"Página\", p.value_text AS \"Importe\", p.status AS \"Estado\", p.note AS \"Nota\" FROM tax_points p LEFT JOIN tax_sources s ON s.year = p.year AND s.metric = p.metric WHERE p.topic = '$topic' ORDER BY p.year DESC, p.title, s.casilla",
+          "queryType": "table"
+        }
+      ],
+      "options": {
+        "showHeader": true,
+        "cellHeight": "sm"
+      },
+      "fieldConfig": {
+        "defaults": {
+          "custom": {
+            "align": "auto",
+            "filterable": true
+          }
+        },
+        "overrides": []
+      },
+      "id": 6
+    },
+    {
+      "type": "row",
+      "title": "Toda la declaración",
+      "gridPos": {
+        "x": 0,
+        "y": 36,
+        "w": 24,
+        "h": 1
+      },
+      "collapsed": false,
+      "panels": [],
+      "options": {},
+      "id": 7
+    },
+    {
+      "type": "table",
+      "title": "Qué años tienen cada concepto",
+      "datasource": {
+        "type": "frser-sqlite-datasource",
+        "uid": "rag_tax"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 37,
+        "w": 24,
+        "h": 27
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "frser-sqlite-datasource",
+            "uid": "rag_tax"
+          },
+          "refId": "A",
+          "queryText": "SELECT * FROM grid",
+          "rawQueryText": "SELECT * FROM grid",
+          "queryType": "table"
+        }
+      ],
+      "options": {
+        "showHeader": true,
+        "cellHeight": "sm"
+      },
+      "fieldConfig": {
+        "defaults": {
+          "custom": {
+            "align": "center",
+            "cellOptions": {
+              "type": "color-background"
+            }
+          },
+          "mappings": [
+            {
+              "type": "value",
+              "options": {
+                "con dato": {
+                  "color": "#00a888",
+                  "index": 0
+                },
+                "negativo": {
+                  "color": "#e76624",
+                  "index": 1
+                },
+                "cero": {
+                  "color": "#8e8e8e",
+                  "index": 2
+                },
+                "sin dato": {
+                  "color": "#4a4d55",
+                  "index": 3
+                },
+                "ambiguo": {
+                  "color": "#d28e05",
+                  "index": 4
+                }
+              }
+            }
+          ]
+        },
+        "overrides": [
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "Concepto"
+            },
+            "properties": [
+              {
+                "id": "custom.cellOptions",
+                "value": {
+                  "type": "auto"
+                }
+              },
+              {
+                "id": "custom.width",
+                "value": 320
+              }
+            ]
+          }
+        ]
+      },
+      "id": 8
+    },
+    {
+      "type": "table",
+      "title": "Todas las casillas de $year",
+      "datasource": {
+        "type": "frser-sqlite-datasource",
+        "uid": "rag_tax"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 64,
+        "w": 24,
+        "h": 16
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "frser-sqlite-datasource",
+            "uid": "rag_tax"
+          },
+          "refId": "A",
+          "queryText": "SELECT casilla AS \"Casilla\", official_name AS \"Nombre\", value_text AS \"Importe\", page AS \"Página\" FROM boxes WHERE year = $year ORDER BY casilla",
+          "rawQueryText": "SELECT casilla AS \"Casilla\", official_name AS \"Nombre\", value_text AS \"Importe\", page AS \"Página\" FROM boxes WHERE year = $year ORDER BY casilla",
+          "queryType": "table"
+        }
+      ],
+      "options": {
+        "showHeader": true,
+        "cellHeight": "sm"
+      },
+      "fieldConfig": {
+        "defaults": {
+          "custom": {
+            "align": "auto",
+            "filterable": true
+          }
+        },
+        "overrides": []
+      },
+      "id": 9
+    }
+  ],
+  "templating": {
+    "list": [
+      {
+        "type": "query",
+        "name": "topic",
+        "label": "Tema",
+        "datasource": {
+          "type": "frser-sqlite-datasource",
+          "uid": "rag_tax"
+        },
+        "query": "SELECT title AS __text, topic AS __value FROM topics ORDER BY position",
+        "definition": "SELECT title AS __text, topic AS __value FROM topics ORDER BY position",
+        "refresh": 1,
+        "sort": 0,
+        "multi": false,
+        "includeAll": false,
+        "hide": 0,
+        "current": {}
+      },
+      {
+        "type": "query",
+        "name": "metric",
+        "label": "Concepto",
+        "datasource": {
+          "type": "frser-sqlite-datasource",
+          "uid": "rag_tax"
+        },
+        "query": "SELECT title AS __text, meaning AS __value FROM figures WHERE topic = '$topic' AND has_data = 1 ORDER BY position",
+        "definition": "SELECT title AS __text, meaning AS __value FROM figures WHERE topic = '$topic' AND has_data = 1 ORDER BY position",
+        "refresh": 1,
+        "sort": 0,
+        "multi": true,
+        "includeAll": true,
+        "hide": 2,
+        "current": {
+          "text": "All",
+          "value": "$__all"
+        }
+      },
+      {
+        "type": "query",
+        "name": "year",
+        "label": "Ejercicio (casillas)",
+        "datasource": {
+          "type": "frser-sqlite-datasource",
+          "uid": "rag_tax"
+        },
+        "query": "SELECT DISTINCT year FROM boxes ORDER BY year DESC",
+        "definition": "SELECT DISTINCT year FROM boxes ORDER BY year DESC",
+        "refresh": 1,
+        "sort": 0,
+        "multi": false,
+        "includeAll": false,
+        "hide": 0,
+        "current": {}
+      }
+    ]
+  }
+}
